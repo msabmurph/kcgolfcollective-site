@@ -4,7 +4,11 @@ Website for golf consulting
 
 The website for kcgolfcollective.com, home of The Golf Collective by Murphy Strategy.
 
-First page up: Singles Golf Social, an indoor golf league at Crossroads Golf KC, Winter 2027.
+## Pages
+
+- `/` (public/index.html): Walk the course, the scrolling front page.
+- `/singles` (public/singles.html): Singles Golf Social at Crossroads Golf KC, Winter 2027.
+- `/club` (public/club.html): leagues and application, Sunday Funday (`#sunday`), Hilton Head (`#hiltonhead`) and consulting (`#consulting`).
 
 Find a wingman. Find a date. Maybe a business link. Make it what you want.
 Only requirement: you're single and you know golf.

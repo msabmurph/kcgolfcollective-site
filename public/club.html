@@ -1,0 +1,818 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>The KC Golf Collective | Leagues, trips and consulting</title>
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<meta name="claude:search" content="Website for The KC Golf Collective, a Kansas City golf league matchmaker. Visitors say who they hope to meet and where they like to play, get matched to a league, and draft an application email. A Singles Golf Social page explains an indoor golf league for singles, drawn as a dark green yardage book, with FAQ and a survey link. A Sunday Funday page sells a four-week social simulator league as a vinyl record with a putter tonearm, in olive and burnt orange. A Hilton Head page shows photos and a sunset clip and collects interest in a group golf trip. Another page covers golf consulting, with a tappable golf hole of business hazards. Blue, green, yellow and hot pink with chunky vintage headlines.">
+<meta name="description" content="Your golf league matchmaker in Kansas City. Find the right league, and maybe your next best friend, business partner or love interest.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&family=Shrikhand&family=Gelasio:ital,wght@0,400;1,400&family=DM+Sans:opsz,wght@9..40,400..800&display=swap">
+<style>
+/* Plan: the hole is the one loud thing. Its own brand: pond blue leads, rough-green ink, range-ball yellow, and flag pink for action only. Caprasimo headlines, DM Sans body. */
+:root{color-scheme:light;--water:#8fd6f0;--ink:#0b3324;--deep:#072419;--turf:#14663f;--flag:#d81e5b;--yel:#f8e750;--pk:#ffc3da;--paper:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 "DM Sans",Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p,dl,dd,ol{margin:0;padding:0}
+h1,h2,.logo,.lie h3,.card h3,.pickl h3{font-family:Caprasimo,"Archivo Black",Georgia,serif;font-weight:400}
+h1,h2{line-height:1.03;letter-spacing:-.01em;text-wrap:balance}
+h1{font-size:clamp(44px,6.3vw,92px)}h2{font-size:clamp(36px,5.2vw,72px)}
+h3{font-size:21px;font-weight:700;line-height:1.2}
+a{color:inherit;text-underline-offset:4px}
+.in{width:min(1240px,100%);margin:auto;padding:clamp(60px,8vw,116px) clamp(18px,4vw,48px)}
+.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;background:var(--flag);color:#fff;border:0;border-radius:4px;font:700 17px "DM Sans",Arial,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:#a8123f}
+:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px var(--ink)}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:9;background:#fff;padding:12px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<style>
+header{position:sticky;top:0;z-index:5;background:var(--ink);color:#fff}
+header>div{display:flex;align-items:center;gap:28px;height:68px;padding:0 clamp(18px,4vw,48px)}
+.logo{margin-right:auto;text-decoration:none;line-height:1.1;font-size:21px}
+.logo small{display:block;font:400 14px "DM Sans",Arial,sans-serif;margin-top:3px;color:var(--water)}
+nav{display:flex}nav span{display:flex;gap:28px}nav a{text-decoration:none;padding:12px 0}nav a:hover{text-decoration:underline}
+#mb{display:none}
+@media(max-width:1080px){
+ #mb{display:block;background:none;border:1.5px solid var(--water);border-radius:4px;color:#fff;font:600 16px "DM Sans",Arial,sans-serif;min-height:44px;padding:0 16px}
+ nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--ink);flex-direction:column;gap:0;padding:4px 18px 20px}
+ nav.open{display:flex}nav span{flex-direction:column;gap:0}nav a{font-size:22px;font-weight:700;padding:13px 0;border-top:1px solid #ffffff2e}
+}
+</style>
+<header><div>
+ <a class="logo" href="/">The KC Golf Collective<small>by Murphy Strategy</small></a>
+ <button id="mb" aria-expanded="false" aria-controls="nav">Menu</button>
+ <nav id="nav"><span id="nL"><a href="#leagues">Winter leagues</a><a href="#singles">Singles</a><a href="#sunday">Sunday Funday</a><a href="#outside">Friday Night Lights</a><a href="#girlypop">Girly Pop</a><a href="#hiltonhead">Hilton Head</a><a href="#apply">Apply</a><a href="#consulting">Consulting</a></span><span id="nH" hidden><a href="#leagues">Leagues</a><a href="#work">What I do</a><a href="#proof">The league story</a><a href="#abby">Meet Abby</a><a href="#talk">Let's talk</a></span><span id="nS" hidden><a href="#singles-how">How it works</a><a href="#singles-who">Who can play</a><a href="#singles-venue">Venue</a><a href="#singles-faq">FAQ</a><a href="#main">All leagues</a></span><span id="nF" hidden><a href="#sunday-dates">Dates</a><a href="#sunday-who">Who fits in</a><a href="#sunday-rules">House rules</a><a href="#sunday-faq">Questions</a><a href="#sunday-join">Join</a><a href="#main">All leagues</a></span></nav>
+</div></header>
+
+<style>
+.bar{display:block;background:var(--flag);color:#fff;text-align:center;padding:13px 18px;font-weight:650;line-height:1.35}
+[hidden]{display:none!important}
+</style>
+<main id="main">
+</div>
+<div id="vL">
+<style>
+.mm{background:var(--yel);display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,1fr);grid-template-rows:auto 1fr}
+.mm .a{padding:clamp(28px,3.2vw,60px) clamp(18px,4vw,48px) 0}
+.mm h1{font-size:clamp(42px,5vw,84px)}
+.mm .a p{margin-top:16px;max-width:32em;font-size:18px}
+.mm .q{padding:22px clamp(18px,4vw,48px) 36px}
+.mm .side{grid-column:2;grid-row:1/3;display:flex;flex-direction:column;background:var(--ink)}
+.mm .cart{display:block;width:100%;height:auto;aspect-ratio:640/470;background:var(--water)}
+.mm fieldset{border:0;margin:0;padding:0}.mm fieldset+fieldset{margin-top:20px}
+.mm legend{padding:0;margin-bottom:9px;font-weight:700;font-size:18px}
+.ch{display:flex;flex-wrap:wrap;gap:9px}
+.ch button{min-height:48px;padding:0 17px;border:0;border-radius:3px;background:#fff;color:var(--ink);font:700 16px "DM Sans",Arial,sans-serif;cursor:pointer}
+.ch button:hover{background:var(--water)}.ch button[aria-pressed=true]{background:var(--ink);color:#fff}
+.res{background:var(--ink);color:#fff;padding:24px clamp(18px,3vw,40px) 30px;flex:1}
+.res h2{font-size:clamp(30px,3.1vw,46px)}.res p{margin:8px 0 18px;max-width:34em}
+.res small{display:block;font-size:16px;margin-bottom:6px;color:var(--water);font-weight:700}
+.res .also{margin:16px 0 0}
+@media(max-width:820px){.mm{display:flex;flex-direction:column}.mm .side{display:contents}.mm .a{padding-bottom:20px}.mm .cart{order:1}.mm .q{order:2;padding-top:20px;padding-bottom:26px}.mm .res{order:3}.ch button{padding:0 14px}}
+</style>
+<section class="mm" id="match" aria-label="League matchmaker">
+ <div class="a">
+  <h1>Consider me your golf league matchmaker.</h1>
+  <p>Your next best friend, business partner or maybe a new love interest is out there looking for a group too. I'll help you find the right league.</p>
+ </div>
+ <div class="side">
+  <svg class="cart" viewBox="0 0 640 470" role="img" aria-label="A golf cart with a driver and a passenger who changes with your answer">
+   <circle cx="540" cy="86" r="40" fill="#f8e750"/>
+   <path d="M0 268C110 214 210 232 320 250S540 226 640 254V470H0Z" fill="#3f9355"/><path d="M0 312C160 276 300 300 420 304S580 290 640 300V470H0Z" fill="#14663f"/>
+   <path d="M196 470C216 420 226 380 232 330H408C414 380 424 420 444 470Z" fill="#7cc46b"/>
+   <g fill="#0f4530"><circle cx="48" cy="246" r="42"/><circle cx="104" cy="262" r="30"/><circle cx="598" cy="250" r="38"/></g><g fill="#246f3d"><circle cx="38" cy="236" r="25"/><circle cx="98" cy="255" r="17"/><circle cx="590" cy="242" r="22"/></g>
+   <ellipse cx="320" cy="424" rx="212" ry="17" fill="#0b3324" opacity=".55"/>
+   <rect x="142" y="342" width="52" height="82" rx="15" fill="#072419"/><rect x="446" y="342" width="52" height="82" rx="15" fill="#072419"/><rect x="154" y="356" width="28" height="54" rx="8" fill="#355a4c"/><rect x="458" y="356" width="28" height="54" rx="8" fill="#355a4c"/>
+   <rect x="164" y="186" width="312" height="128" rx="16" fill="#dba06a"/><path d="M320 186V314" stroke="#b97c48" stroke-width="5"/><path d="M164 296H476V318H164Z" fill="#b97c48"/>
+   <path d="M160 74L146 312M480 74L494 312" stroke="#0b3324" stroke-width="11"/>
+   <g id="drv" transform="translate(242 214)"><circle r="54" fill="#fff"/><path d="M20-50A54 54 0 0 1-8 53 64 64 0 0 0 20-50Z" fill="#d9dfe0"/><g fill="#c6d0d0"><circle cx="-24" cy="14" r="4"/><circle cx="-8" cy="24" r="4"/><circle cx="-26" cy="32" r="4"/><circle cx="10" cy="16" r="4"/><circle cx="-6" cy="42" r="4"/></g><path d="M-54-10C-50-44-26-58 0-58S50-44 54-10C30-20-30-20-54-10Z" fill="#14663f"/><path d="M-60-6C-40-24 40-24 60-6 66 4 40 6 0 4S-66 4-60-6Z" fill="#0f4530"/></g>
+   <g transform="translate(398 214)"><g id="pas"></g></g>
+   <path d="M134 326C140 300 160 290 190 288H450C480 290 500 300 506 326L516 382C518 396 508 402 496 402H144C132 402 122 396 124 382Z" fill="#d81e5b"/>
+   <path d="M450 288C480 290 500 300 506 326L516 382C518 396 508 402 496 402H430C470 380 470 320 450 288Z" fill="#a8123f"/>
+   <path d="M124 384H516C518 396 508 404 496 404H144C132 404 122 396 124 384Z" fill="#fff"/>
+   <g fill="#f8e750" stroke="#fff" stroke-width="6"><circle cx="176" cy="346" r="19"/><circle cx="464" cy="346" r="19"/></g>
+   <rect x="262" y="330" width="116" height="38" rx="4" fill="#fff"/><text x="320" y="356" text-anchor="middle" font-family="DM Sans,Arial" font-weight="800" font-size="20" fill="#0b3324">MATCHED</text>
+   <ellipse cx="242" cy="284" rx="35" ry="13" fill="none" stroke="#072419" stroke-width="9"/>
+   <g transform="translate(398 284)"><g id="dash"></g></g>
+   <path d="M108 74C112 48 128 40 152 38H488C512 40 528 48 532 74 534 86 526 90 516 90H124C114 90 106 86 108 74Z" fill="#fff"/><path d="M107 78H533C534 87 526 92 516 92H124C114 92 106 87 107 78Z" fill="#d81e5b"/>
+  </svg>
+  <div class="res" id="res" aria-live="polite"></div>
+ </div>
+ <div class="q">
+  <fieldset><legend>Who are you hoping to meet?</legend><div class="ch" id="q1"></div></fieldset>
+  <fieldset><legend>Where are you happiest?</legend><div class="ch" id="q2"></div></fieldset>
+ </div>
+</section>
+<style>
+.xr{background:var(--ink);color:#fff}
+.xr .top{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);align-items:stretch}
+.xr h2{font-size:clamp(40px,5vw,72px)}
+.xr .tx{padding:clamp(36px,5vw,80px) clamp(18px,4vw,48px)}
+.xr .tx p{margin-top:20px;font-size:18px;max-width:32em}
+.xr .tx .btn{margin-top:28px}
+.xr svg{display:block;width:100%;height:100%;min-height:320px}
+@media(max-width:820px){.xr .top{display:block}.xr svg{height:auto;min-height:0}}
+.pickl{display:grid;grid-template-columns:1fr 1fr}
+.pickl>div{padding:clamp(28px,4vw,56px) clamp(18px,4vw,48px)}
+.pickl .s{background:var(--yel);color:var(--ink)}.pickl .g{background:#d81e5b;color:#fff}
+.pickl h3{font-size:clamp(30px,3.8vw,48px);line-height:1.02}
+.pickl p{margin:14px 0 22px;max-width:30em;font-size:18px}
+.pickl .btn{background:var(--ink)}.pickl .btn:hover{background:#000}
+@media(max-width:700px){.pickl{grid-template-columns:1fr}}
+</style>
+<section class="xr" id="leagues">
+ <div class="top">
+  <div class="tx">
+   <h2>It's winter.<br>Come play inside.</h2>
+   <p>I'm running two simulator leagues at Crossroads Golf KC, downtown in the Crossroads. Applications are open for both.</p>
+   <a class="btn" href="#apply">Apply for a spot</a>
+  </div>
+  <svg viewBox="0 0 800 640" preserveAspectRatio="xMidYMid slice" role="img" aria-label="A golf simulator bay with a course glowing on the screen">
+   <defs>
+    <linearGradient id="sk" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f08a7d"/><stop offset="1" stop-color="#f9d3b0"/></linearGradient>
+    <linearGradient id="fl" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#3f9355"/><stop offset="1" stop-color="#17593c"/></linearGradient>
+    <linearGradient id="wl" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#0e4a5c"/><stop offset="1" stop-color="#1f7d98"/></linearGradient>
+    <linearGradient id="lt" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffd9a0" stop-opacity=".5"/><stop offset="1" stop-color="#ffd9a0" stop-opacity="0"/></linearGradient>
+    <clipPath id="sc"><path d="M130 96H670V424H130Z"/></clipPath>
+   </defs>
+   <rect width="800" height="640" fill="#062530"/>
+   <path d="M0 0L130 96V424L0 560Z" fill="url(#wl)"/><path d="M800 0L670 96V424L800 560Z" fill="url(#wl)" transform="translate(800) scale(-1 1) translate(0)"/><path d="M800 0L670 96V424L800 560Z" fill="#0e4a5c"/>
+   <path d="M0 0H800L670 96H130Z" fill="#041a22"/>
+   <g clip-path="url(#sc)">
+    <rect x="130" y="96" width="540" height="328" fill="url(#sk)"/>
+    <circle cx="545" cy="196" r="40" fill="#fff0d2"/>
+    <path d="M100 262C200 206 270 232 360 246S560 204 700 250V440H100Z" fill="#5c8f6d"/>
+    <path d="M100 292C220 248 330 292 430 278S620 262 700 290V440H100Z" fill="#2b7a4c"/>
+    <path d="M330 440C340 380 430 356 420 322 416 306 452 296 480 300 520 306 520 330 512 352 500 384 540 410 560 440Z" fill="#7cc46b"/>
+    <ellipse cx="478" cy="306" rx="52" ry="11" fill="#b6e594"/>
+    <path d="M486 306V214" stroke="#fff" stroke-width="5"/><path d="M488 214c18-8 28 8 50 2-6 11-6 18 2 28-22 8-34-8-52 0Z" fill="#d81e5b"/>
+    <path d="M555 330c20-12 54-10 62 4s-18 22-38 18-40-12-24-22Z" fill="#f3ddb0"/>
+    <g fill="#114a34"><circle cx="170" cy="286" r="34"/><circle cx="214" cy="298" r="26"/><circle cx="640" cy="280" r="36"/><circle cx="262" cy="300" r="18"/></g>
+    <g fill="#246f3d"><circle cx="160" cy="280" r="20"/><circle cx="208" cy="292" r="15"/><circle cx="630" cy="272" r="20"/></g>
+   </g>
+   <path d="M130 96H670V424H130Z" fill="none" stroke="#03141a" stroke-width="10"/>
+   <path d="M130 424H670L800 560V640H0V560Z" fill="url(#fl)"/>
+   <path d="M130 424H670L712 468H88Z" fill="#f9d3b0" opacity=".28"/>
+   <path d="M318 500H482L520 600H280Z" fill="#8fd07b"/><path d="M318 500H482L487 513H313Z" fill="#b6e594"/>
+   <ellipse cx="418" cy="560" rx="22" ry="6" fill="#17593c" opacity=".6"/><path d="M400 556v-14" stroke="#d81e5b" stroke-width="6"/><circle cx="400" cy="530" r="15" fill="#fff"/><path d="M407 517a15 15 0 0 1-2 27 17 17 0 0 0 2-27Z" fill="#d6cfd2"/>
+   <path d="M400 512C404 440 440 380 480 330" stroke="#fff" stroke-width="4" stroke-dasharray="3 13" stroke-linecap="round" fill="none"/>
+   <g><path d="M70 0V120M730 0V120" stroke="#03141a" stroke-width="5"/><path d="M34 150c0-24 16-36 36-36s36 12 36 36ZM694 150c0-24 16-36 36-36s36 12 36 36Z" fill="#d81e5b"/><path d="M38 150H102L150 420H-10ZM698 150H762L810 420H650Z" fill="url(#lt)"/></g>
+   <g><path d="M640 640V540M740 640V540" stroke="#041a22" stroke-width="10"/><ellipse cx="690" cy="536" rx="82" ry="17" fill="#e9b98a"/><path d="M608 536a82 17 0 0 0 164 0v9a82 17 0 0 1-164 0Z" fill="#a8714a"/><path d="M664 474h44l-6 58h-32Z" fill="#fbe6e8" opacity=".55"/><path d="M667 492h38l-4 38h-30Z" fill="#f08a7d"/><path d="M700 488L716 454" stroke="#fff" stroke-width="4"/></g>
+  </svg>
+ </div>
+ <div class="pickl">
+  <div class="s"><h3>Sunday Funday</h3><p>Golf, a drink, and nobody keeping track of how many swings that took. A loose Sunday league for people who came to hang out.</p><a class="btn" href="#sunday">Meet Sunday Funday</a></div>
+  <div class="g"><h3>Singles League</h3><p>Dating is a wild animal. Golf gives us something to talk about. Everyone's single, partners rotate, and wingmen are welcome.</p><a class="btn" href="#singles">Meet the Singles League</a></div>
+ </div>
+</section>
+
+<style>
+.lg .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,5vw,80px);align-items:center;padding-block:clamp(48px,6vw,88px)}
+.lg svg{width:100%;height:auto;display:block}.lg p{margin-top:18px;max-width:33em;font-size:18px}.lg p a{font-weight:700}
+.mg{background:var(--turf);color:#fff}.gp{background:var(--pk)}
+@media(max-width:760px){.lg .in{grid-template-columns:1fr}.lg svg{max-width:420px}}
+</style>
+<section class="lg mg" id="outside"><div class="in">
+ <svg viewBox="0 0 560 360" role="img" aria-label="A skateboard with a golf ball teed up on the deck">
+  <ellipse cx="290" cy="322" rx="236" ry="16" fill="#0f4530"/>
+  <g transform="rotate(-6 280 240)">
+   <path d="M150 262h60l-10 26h-40ZM350 262h60l-10 26h-40Z" fill="#c9ced0"/>
+   <g fill="#f3ddb0"><circle cx="180" cy="296" r="27"/><circle cx="380" cy="296" r="27"/></g><g fill="#cda76c"><path d="M180 269a27 27 0 0 1 0 54 32 32 0 0 0 0-54ZM380 269a27 27 0 0 1 0 54 32 32 0 0 0 0-54Z"/></g><circle cx="180" cy="296" r="9" fill="#0b3324"/><circle cx="380" cy="296" r="9" fill="#0b3324"/>
+   <path d="M36 204c-14-6-6-24 12-18 34 12 48 44 96 44h272c48 0 62-32 96-44 18-6 26 12 12 18-34 16-52 60-104 60H140c-52 0-70-44-104-60Z" fill="#d81e5b"/>
+   <path d="M36 204c-14-6-6-24 12-18 34 12 48 44 96 44h272c48 0 62-32 96-44 18-6 26 12 12 18-2-8-10-6-18-2-28 14-46 40-88 40H142c-42 0-60-26-88-40-8-4-16-6-18 2Z" fill="#0b3324"/>
+   <path d="M268 230h24l-7-12 3-36h-16l3 36Z" fill="#f7c6cb"/>
+   <circle cx="280" cy="124" r="60" fill="#fff"/><path d="M302 68a60 60 0 0 1-30 116 68 68 0 0 0 30-116Z" fill="#d9dfe0"/>
+   <g fill="#cfd6d7"><circle cx="252" cy="100" r="5"/><circle cx="274" cy="92" r="5"/><circle cx="246" cy="122" r="5"/><circle cx="268" cy="115" r="5"/><circle cx="290" cy="108" r="5"/><circle cx="256" cy="145" r="5"/><circle cx="279" cy="138" r="5"/></g>
+  </g>
+ </svg>
+ <div><h2>Friday Night Lights</h2>
+  <p>A coed league with Mulligan's Country Club, which is a vintage golf shop and not a country club at all. It's for skaters, misfits and anyone who assumed golf wasn't for them.</p>
+  <p>Come as you are. The clothes are better anyway.</p>
+  <p><a class="btn" href="#apply" data-l="Friday Night Lights">Get on the list</a></p>
+  <p><a href="https://mulliganscountryclub.com">Visit Mulligan's</a></p></div>
+</div></section>
+<section class="lg gp" id="girlypop"><div class="in">
+ <div><h2>Girly Pop Golf</h2>
+  <p>An unhinged, classy group of women who happen to golf. Most are beginners. Nobody cares.</p>
+  <p>Golf is the excuse. The rest of the calendar is why they stay.</p>
+  <p><a href="https://girlypopgolf.com">Visit Girly Pop Golf</a></p></div>
+ <svg viewBox="0 0 560 400" role="img" aria-label="A cocktail glass with a golf ball garnish on a flag pick">
+  <ellipse cx="290" cy="374" rx="120" ry="12" fill="#ee8db3"/>
+  <path d="M272 236h16v112h-16Z" fill="#fff"/><path d="M282 236h6v112h-6Z" fill="#f3c9d8"/>
+  <path d="M206 366c6-16 44-22 74-22s68 6 74 22c-20 8-128 8-148 0Z" fill="#fff"/>
+  <path d="M120 96H440C436 190 370 246 280 246S124 190 120 96Z" fill="#fff" opacity=".75"/>
+  <path d="M138 134H422C408 196 352 230 280 230S152 196 138 134Z" fill="#d81e5b"/><path d="M342 134H422C408 196 352 230 280 230 320 214 344 180 342 134Z" fill="#a8123f"/>
+  <ellipse cx="280" cy="134" rx="142" ry="17" fill="#f0588a"/>
+  <path d="M196 158L384 22" stroke="#0b3324" stroke-width="7" stroke-linecap="round"/><path d="M384 22c26-6 34 16 64 14-10 12-12 22-4 36-26 4-34-14-58-12Z" fill="#17593c"/>
+  <circle cx="276" cy="102" r="40" fill="#fff"/><path d="M292 65a40 40 0 0 1-22 77 46 46 0 0 0 22-77Z" fill="#dcd3d6"/><g fill="#d5cbce"><circle cx="258" cy="88" r="4"/><circle cx="274" cy="82" r="4"/><circle cx="254" cy="104" r="4"/><circle cx="270" cy="98" r="4"/><circle cx="262" cy="118" r="4"/></g>
+ </svg>
+</div></section>
+<style>.hht{background:var(--water);display:grid;grid-template-columns:.8fr 1.2fr}.hht>div{padding:clamp(40px,6vw,96px) clamp(18px,4vw,48px);align-self:center}.hht p{margin:16px 0 24px;font-size:20px;max-width:24em}.hht img{display:block;width:100%;height:100%;min-height:280px;object-fit:cover;object-position:50% 80%}@media(max-width:760px){.hht{display:block}.hht img{height:280px}}</style>
+<section class="hht"><div><h2>Then we all go to Hilton Head.</h2><p>November 2027. A golf trip with a Kansas City crew. Golf optional.</p><a class="btn" href="#hiltonhead">See the trip</a></div><img src="img/hh-pines.jpg" width="1900" height="1183" loading="lazy" alt="Tall pines and a lagoon along a Hilton Head golf course"></section>
+<style>
+.apx{background:#fff}.apx .in{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,6vw,96px)}
+.apx select,.apx textarea,.apx input:not([type=radio]){box-shadow:inset 0 0 0 1.5px #5b7a6d}
+.apx .l{margin-top:20px;max-width:28em}.apx .nx{margin-top:26px;padding-top:20px;border-top:2px solid var(--ink);max-width:28em}
+.apx fieldset{border:0;margin:0;padding:0}.apx legend{font-weight:650;margin-bottom:8px;padding:0}
+.rr{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.rr label{position:relative;display:block;font-weight:700}
+.rr input{position:absolute;opacity:0;inset:0;min-height:0}
+.rr span{display:flex;align-items:center;justify-content:center;text-align:center;min-height:58px;padding:8px;border-radius:4px;box-shadow:inset 0 0 0 1.5px #5b7a6d;line-height:1.15;cursor:pointer}
+.rr input:checked+span{background:var(--ink);color:#fff;box-shadow:none}.rr input:focus-visible+span{outline:3px solid var(--flag);outline-offset:2px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.apx .go .btn.alt{color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}#ast{min-height:1.6em;font-weight:600;color:var(--ink)}
+@media(max-width:760px){.apx .in{grid-template-columns:1fr}}@media(max-width:480px){.pair{grid-template-columns:1fr}.rr span{font-size:15px}}
+</style>
+<section class="apx" id="apply"><div class="in">
+ <div><h2>Tell me who you are.</h2>
+  <p class="l">Two minutes, no handicap required. I read every one of these myself, then point you to the right people.</p>
+  <p class="nx"><b>Why an application?</b> Spots are limited, and a good league is about the mix of people. I'm building the room on purpose.</p>
+  <p class="nx"><b>What happens next?</b> Crossroads leagues are taking applications now. For Friday Night Lights, you're on my list for when sign-ups open.</p>
+  <p class="nx"><b>Where the winter leagues play</b><br>Crossroads Golf KC<br>1656 Washington St, Suite 100<br>Kansas City, Missouri</p></div>
+ <form id="af" novalidate>
+  <fieldset><legend>Which league?</legend><div class="rr">
+   <label><input type="radio" name="lg" id="lg1" value="Sunday Funday League" checked><span>Sunday Funday</span></label>
+   <label><input type="radio" name="lg" id="lg3" value="Friday Night Lights"><span>Friday Night Lights</span></label>
+   <label><input type="radio" name="lg" id="lg4" value="Match me"><span>Match me</span></label></div><p style="margin-top:12px">Here for the Singles League? <a href="#singles">It has its own application.</a></p></fieldset>
+  <div class="pair"><label for="an">Name<input id="an" autocomplete="name"></label><label for="ap">Phone<input id="ap" type="tel" autocomplete="tel"></label></div>
+  <label for="ae">Email<input id="ae" type="email" autocomplete="email"></label>
+  <label for="hm">Who are you hoping to meet?<select id="hm"></select></label>
+  <div class="pair"><label for="al">How's your golf?<select id="al"><option>Never touched a club</option><option>Beginner</option><option>I get around the course</option><option>Pretty solid</option></select></label>
+  <label for="ac">Got clubs?<select id="ac"><option>Yes, I'll bring mine</option><option>No, I'd need to borrow some</option></select></label></div>
+  <label for="aw">What should I know about you?<textarea id="aw" placeholder="Terrible putter. Excellent playlist."></textarea></label>
+  <div class="go"><a class="btn" id="am" href="mailto:murphystrategy@gmail.com">Email my application</a><button class="btn alt" id="aq" type="button">Copy it instead</button></div>
+  <p id="ast" role="status"></p>
+ </form>
+</div></section>
+
+<section class="tk"><div class="in" style="display:block"><h2>Run a league or a course?</h2><p style="margin:18px 0 26px;max-width:34em">Matchmaking works both ways. If your league belongs on this page, or needs some help first, that's my other job.</p><a class="btn" href="#consulting">See my consulting work</a></div></section>
+</div>
+<div id="vH" hidden>
+<a class="bar" href="#leagues">Now taking applications: two simulator leagues at Crossroads Golf KC</a>
+<style>
+.hero{background:var(--water);color:var(--ink);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);grid-template-rows:auto 1fr}
+.say{padding:clamp(34px,4.6vw,72px) clamp(18px,4vw,48px) 0}
+.say p{margin:22px 0 26px;max-width:33em;font-size:19px}
+.hole{grid-column:2;grid-row:1/3;position:relative;aspect-ratio:8/8.6;overflow:hidden;background:var(--turf)}
+.hole svg{position:absolute;inset:0;width:100%;height:100%}
+.hz{position:absolute;transform:translate(-50%,-50%);left:var(--x);top:var(--y);min-height:44px;padding:0 13px;border:0;border-radius:3px;background:#fff;color:var(--ink);font:700 clamp(14px,1.25vw,17px)/1.1 "DM Sans",Arial,sans-serif;cursor:pointer;white-space:nowrap}
+.hz:hover{background:var(--yel)}
+.hz[aria-pressed=true]{background:var(--flag);color:#fff}
+#ball,#shade{transition:transform .75s cubic-bezier(.3,.1,.3,1)}
+.low{padding:0 clamp(18px,4vw,48px) 32px}.lie{padding-top:20px;border-top:3px solid var(--ink);min-height:212px}
+.lie h3{font-size:25px;margin-bottom:12px}
+.lie dt{font-weight:700;font-size:15px;margin-top:10px}.lie dd{max-width:36em}
+@media(max-width:820px){.hero{display:block}.say{padding-bottom:28px}.low{padding-top:22px}.low .btn{display:none}.lie{min-height:240px}}
+@media(min-width:821px){.hero h1{font-size:clamp(44px,5vw,84px)}.say{padding-top:clamp(28px,3.2vw,60px)}.say .btn{display:none}.say p{margin:18px 0 22px;font-size:18px}}
+</style>
+<section class="hero">
+ <div class="say">
+  <h1>I find the hazards in your golf business.</h1>
+  <p>Strategy and operations help for courses, simulators and leagues. I bring 18+ years on the business side, and I've also been the golfer standing in your check-in line.</p>
+  <a class="btn" href="#talk">Tell me what's bugging you</a>
+ </div>
+ <div class="hole" id="hole" role="group" aria-label="A golf hole with five business hazards. Choose one to read about it.">
+  <svg viewBox="0 0 800 860" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+   <defs>
+    <linearGradient id="g0" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#2a7a4c"/><stop offset="1" stop-color="#114a34"/></linearGradient>
+    <linearGradient id="gw" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#a9dbe6"/><stop offset="1" stop-color="#4c9fbd"/></linearGradient>
+    <linearGradient id="gs" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#fcedc9"/><stop offset="1" stop-color="#e6c78c"/></linearGradient>
+    <pattern id="mow" width="68" height="68" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><rect width="68" height="68" fill="#7cc46b"/><rect width="34" height="68" fill="#69b45e"/></pattern>
+    <pattern id="grn" width="26" height="26" patternUnits="userSpaceOnUse" patternTransform="rotate(-20)"><rect width="26" height="26" fill="#aee08a"/><rect width="13" height="26" fill="#a0d67e"/></pattern>
+   </defs>
+   <rect width="800" height="860" fill="url(#g0)"/>
+   <path d="M-20 560C120 500 90 330 210 250S430 60 560 -20H-20Z" fill="#0f4530" opacity=".55"/>
+   <path d="M820 330C720 400 760 520 700 600S560 760 600 880H820Z" fill="#0f4530" opacity=".45"/>
+   <path d="M60 880C80 760 60 660 130 560S250 380 330 300 440 130 470 -20" fill="none" stroke="#e9cfa6" stroke-width="13"/>
+   <g fill="none" stroke-linecap="round">
+    <path d="M205 700C205 600 250 540 350 450S520 330 600 200" stroke="#3f9355" stroke-width="196"/>
+    <path id="fw" d="M205 700C205 600 250 540 350 450S520 330 600 200" stroke="url(#mow)" stroke-width="142"/>
+   </g>
+   <rect x="150" y="762" width="112" height="66" rx="12" fill="#3f9355"/><rect x="160" y="770" width="92" height="50" rx="8" fill="url(#grn)"/>
+   <circle cx="185" cy="795" r="4.5" fill="#d81e5b"/><circle cx="228" cy="795" r="4.5" fill="#d81e5b"/>
+   <path d="M470 610C500 530 610 520 680 560S770 700 690 750 560 740 510 720 450 670 470 610Z" fill="#0f4530"/>
+   <path d="M480 616C510 542 610 532 674 570S758 694 684 740 564 730 518 710 462 670 480 616Z" fill="url(#gw)"/>
+   <path d="M530 612q34-22 72-14M600 706q40 6 66-16M552 676q20 10 40 6" stroke="#e2f5f8" stroke-width="5" stroke-linecap="round" fill="none"/>
+   <g id="sand"></g>
+   <ellipse cx="612" cy="158" rx="124" ry="98" fill="#3f9355"/>
+   <ellipse cx="612" cy="156" rx="108" ry="83" fill="url(#grn)"/>
+   <g id="trees"></g>
+   <ellipse cx="655" cy="178" rx="9" ry="6" fill="#1a3a26"/>
+   <path d="M655 178L745 128" stroke="#17593c" stroke-width="6" opacity=".35"/>
+   <path d="M655 178V54" stroke="#fff" stroke-width="6" stroke-linecap="round"/><path d="M657 54c26-12 42 12 74 2-8 16-8 28 2 42-32 12-50-12-76 0Z" fill="#d81e5b"/>
+   <ellipse id="shade" rx="13" ry="8" fill="#0b3322" opacity=".5"/>
+   <g id="rip" fill="none" stroke="#fff" stroke-width="4" transform="translate(610 672)"><ellipse rx="34" ry="22" opacity="0"/><ellipse rx="58" ry="38" opacity="0"/></g>
+   <g id="ball"><circle r="12" fill="#fff"/><path d="M-4-11.300A12 12 0 0 1 11 5 14 14 0 0 1-4-11.300Z" fill="#d9dfe0"/></g>
+  </svg>
+ </div>
+ <div class="low"><div class="lie" id="lie" aria-live="polite"></div><a class="btn" href="#talk">Tell me what's bugging you</a></div>
+</section>
+
+<style>
+.card{margin-top:clamp(32px,4vw,56px);border:2px solid var(--turf)}
+.card div{display:grid;grid-template-columns:1.05fr 1.6fr 1.15fr}
+.card div+div{border-top:2px solid var(--turf)}
+.card span,.card h3,.card p{padding:24px 24px}
+.card div>*+*{border-left:1px solid #17593c66}
+.card .top{background:var(--turf);color:#fff;font-weight:650}.card .top span{padding-block:13px}
+.card h3{font-size:clamp(21px,2vw,26px);}
+.card div:not(.top)>:last-child{background:#e9f4e2}
+.card b{display:none}
+.wk p.l{max-width:36em;margin-top:20px;font-size:19px}
+@media(max-width:760px){.card .top{display:none}.card div{display:block}.card div>*+*{border-left:0}.card h3{background:var(--turf);color:#fff;padding:16px 18px}.card p{padding:16px 18px}.card b{display:block;color:var(--turf)}}
+</style>
+<section id="work" class="wk"><div class="in">
+ <h2>Four ways to bring me in.</h2>
+ <p class="l">Pick one or stack them. Every project starts with an agreed scope, so we both know what's mine to fix and what stays with your team.</p>
+ <div class="card" id="card"><div class="top"><span>Service</span><span>What I dig into</span><span>What you keep</span></div></div>
+</div></section>
+
+<style>
+.two{background:var(--yel)}
+.two .row{display:grid;grid-template-columns:.8fr 1fr 1fr;gap:clamp(16px,3vw,44px);padding:26px 0;border-top:3px solid var(--ink)}
+.two .rows{margin-top:clamp(32px,4vw,56px)}
+.two .row p{font-size:clamp(18px,1.7vw,22px);line-height:1.38}
+.two small{display:block;font-size:15px;font-weight:700;margin-bottom:5px}
+@media(max-width:760px){.two .row{grid-template-columns:1fr 1fr}.two h3{grid-column:1/3}.two .row p{font-size:17px}}
+</style>
+<section class="two"><div class="in">
+ <h2>Same moment. Two very different rounds.</h2>
+ <div class="rows" id="rows"></div>
+</div></section>
+
+<style>
+.pf{background:var(--turf);color:#fff}
+.pf .in{display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,6vw,96px)}
+.pf .t p{margin-top:20px;max-width:34em}
+.pf .q{align-self:end}
+.pf .q div{padding:24px;font-size:20px;line-height:1.4}
+.pf .q small{display:block;font-size:15px;margin-bottom:8px}
+.pf .a{background:#0f4530;margin-right:12%}
+.pf .b{background:var(--yel);color:var(--ink);margin-left:12%;font-weight:600}
+@media(max-width:760px){.pf .in{grid-template-columns:1fr}}
+</style>
+<section class="pf" id="proof"><div class="in">
+ <div class="t">
+  <h2>I joined the league. Then I started fixing it.</h2>
+  <p>I signed up for Friday Night Lights, a Kansas City golf league, as a golfer. Registration was clunky, updates were scattered across text threads, and people were frustrated.</p>
+  <p>So I got to work. We moved updates into one place. Sponsors got something to do besides hang a banner. Putting contests gave people a reason to show up early and meet players they'd never been paired with.</p>
+  <p>Then I ran the numbers on what a league night is really worth to a course, because "everyone had fun" doesn't win over a general manager.</p>
+ </div>
+ <div class="q">
+  <div class="a"><small>The problem</small>A tournament is running long. League golfers can't tee off until it clears.</div>
+  <div class="a"><small>The easy email</small>"Please don't arrive before 4:00."</div>
+  <div class="b"><small>What we did</small>Put a contest on the practice green and the sponsors right beside it. The wait became the warm-up party.</div>
+ </div>
+</div></section>
+
+<style>
+.how ol{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);margin-top:clamp(34px,4vw,56px);gap:28px}
+.how li{border-top:10px solid var(--turf);padding-top:18px}
+.how li:nth-child(2){border-color:#3f9355}.how li:nth-child(3){border-color:#7cc46b}.how li:nth-child(4){border-color:var(--flag)}
+.how li p{margin-top:8px}
+.how .no{margin-top:clamp(36px,4vw,56px);font-size:clamp(20px,2vw,25px);line-height:1.4;max-width:34em;font-weight:600}
+@media(max-width:860px){.how ol{grid-template-columns:1fr 1fr}}@media(max-width:480px){.how ol{grid-template-columns:1fr}}
+</style>
+<section class="how"><div class="in">
+ <h2>Build it. Teach it. Hand it over.</h2>
+ <ol>
+  <li><h3>Walk it</h3><p>I go through your operation the way a golfer does, from finding you online to paying the tab.</p></li>
+  <li><h3>Price it</h3><p>We put a dollar figure on what's leaking and decide what's worth fixing first.</p></li>
+  <li><h3>Build it</h3><p>I design the fix with the people who'll have to live with it on a packed Saturday.</p></li>
+  <li><h3>Hand it over</h3><p>Your team gets trained and keeps the system. The goal is that you don't need me forever.</p></li>
+ </ol>
+ <p class="no">I'm not your event staff, and I won't hand you a 90-page deck and vanish. I'm the person who figures out why the thing isn't working.</p>
+</div></section>
+
+<style>
+.ab{background:var(--water)}
+.slot{display:flex;align-items:center;justify-content:center;text-align:center;aspect-ratio:4/3;margin-top:32px;padding:20px;border:3px dashed var(--ink);font-weight:600}
+.ab .in{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(24px,6vw,96px)}
+.ab p+p{margin-top:18px}.ab p:first-child{font-size:clamp(20px,2vw,25px);line-height:1.4;font-weight:600}
+@media(max-width:760px){.ab .in{grid-template-columns:1fr}}
+</style>
+<section class="ab" id="abby"><div class="in">
+ <div><h2>Hi, I'm Abby. I overthink golf for a living.</h2><div class="slot">Real photo of Abby on a course goes here.</div></div>
+ <div><p>I've spent 18+ years in business strategy, analytics and operations, learning how companies make money and where they quietly lose it.</p>
+ <p>One of the best business educations I ever got came from a CEO who talked shop with me on the golf course. I've been hooked on both ever since.</p>
+ <p>Most consultants know spreadsheets. Most golfers know when a night felt off. I'm fluent in both, and I'm happiest when a league feels like a social club worth paying for.</p>
+ <p>I'm based in Kansas City and I'll travel for a good problem. <a href="https://themurphystrategy.com">See my work outside golf</a>.</p></div>
+</div></section>
+
+<style>
+.tk{background:var(--ink);color:#fff}
+.tk .in{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,6vw,96px)}
+.tk .in>div>p{margin-top:20px;max-width:30em}
+form{display:grid;gap:18px}label{display:grid;gap:7px;font-weight:650}
+select,textarea,input{width:100%;font:400 17px "DM Sans",Arial,sans-serif;color:var(--ink);background:#fff;border:0;border-radius:4px;padding:13px 14px;min-height:50px}
+textarea{min-height:120px;resize:vertical}
+.go{display:flex;flex-wrap:wrap;gap:14px;align-items:center}
+.go .btn.alt{background:none;box-shadow:inset 0 0 0 2px var(--water)}
+#st{min-height:1.6em;color:var(--water)}
+footer{background:var(--deep);color:#fff}footer .in{padding-block:30px;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;font-size:15px}
+@media(max-width:760px){.tk .in{grid-template-columns:1fr}}
+</style>
+<section class="tk" id="talk"><div class="in">
+ <div><h2>What keeps going wrong?</h2><p>Give me the headache everyone has learned to live with. Those are my favorite.</p><p>Prefer to write it yourself? <a href="mailto:murphystrategy@gmail.com">murphystrategy@gmail.com</a></p></div>
+ <form id="f">
+  <label for="who">Your name<input id="who" autocomplete="name"></label>
+  <label for="run">What do you run?<select id="run"><option>A golf course</option><option>A simulator or indoor venue</option><option>A league</option><option>A golf brand or sponsor</option><option>Something else in golf</option></select></label>
+  <label for="bug">What's bugging you?<textarea id="bug" placeholder="We fill up in April and lose half the league by July."></textarea></label>
+  <div class="go"><a class="btn" id="mail" href="mailto:murphystrategy@gmail.com">Open in email</a><button class="btn alt" id="copy" type="button">Copy message</button></div>
+  <p id="st" role="status"></p>
+ </form>
+</div></section>
+</div>
+<div id="vS" hidden>
+<style>
+/* The yardage book look: deep green, contour lines, one fairway. */
+#vS,body.sgl{--dk:#19393a;--dkr:#10272a;--gold:#c6ae6d;--hi:#d8c284;--bone:#f3efe1;--sage:#a9c7b1;--sf:Gelasio,Georgia,"Times New Roman",serif;--sn:"DM Sans",Arial,sans-serif}
+body.sgl{background:var(--dkr)}
+.sgl header{background:var(--dkr);border-bottom:1px solid #c6ae6d4d}.sgl header>div{height:76px}.sgl .logo{font-family:var(--sf);color:var(--bone)}.sgl .logo small{color:var(--sage)}.sgl nav{font-size:16px}.sgl #mb{border-color:var(--gold);border-radius:99px}
+@media(max-width:1080px){.sgl nav{top:76px;background:var(--dkr)}.sgl nav a{font:400 23px var(--sf)}}
+.sgl footer{background:#0b1d1f}
+#vS{color:var(--bone);font:400 18px/1.65 var(--sn);background:radial-gradient(900px 700px at 75% 4%,#2b5c54,#0000),radial-gradient(1000px 900px at 15% 32%,#23504b,#0000),radial-gradient(1000px 900px at 85% 62%,#23504b,#0000),radial-gradient(900px 800px at 20% 88%,#21494600,#0000),#17353700}
+#vS{background-color:#173537}
+#vS h1,#vS h2,#vS h3,#vS dt{font-family:var(--sf);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
+#vS h1,#vS h2{color:var(--hi)}#vS h2{font-size:clamp(36px,4.4vw,64px);line-height:1.07}
+#vS p{text-wrap:pretty}
+#vS .btn,#vS .wait{font:600 18px var(--sn);border-radius:99px;min-height:56px;padding:0 32px}
+#vS .btn{background:var(--gold);color:#122a2b}#vS .btn:hover{background:#e2cf95}
+#vS .wait{display:inline-flex;align-items:center;border:1px solid var(--gold);color:var(--hi)}
+#vS .cta small{display:block;margin-top:16px;font-size:16px;line-height:1.55;max-width:31em;color:var(--sage)}
+#vS .in{padding-block:clamp(64px,8vw,124px)}
+.map{background:url(img/contours.webp) 50% 0/1600px}
+#sgp{background:var(--gold);color:#122a2b;padding:10px 18px;text-align:center;font-weight:700}
+.h1{position:relative;overflow:hidden}.h1 .tx{position:relative;z-index:2;width:min(1240px,100%);margin:auto;padding:clamp(34px,5vw,72px) clamp(18px,4vw,48px) clamp(60px,9vw,150px)}
+.h1 .tx>div{width:min(600px,100%)}
+#vS h1{font-size:clamp(50px,6vw,92px);line-height:1}
+.h1 .at{font:italic 400 clamp(20px,1.8vw,26px)/1.3 var(--sf);color:var(--sage);margin-top:14px}
+.h1 .big{font:400 clamp(26px,2.5vw,37px)/1.25 var(--sf);margin-top:28px}.h1 .big span{display:block;color:var(--hi)}
+.h1 .req{margin:18px 0 28px;font-size:19px}
+.h1 .sc{position:absolute;left:0;right:0;bottom:0}.h1 .run{display:block;width:100%;height:auto}.h1 .sky{position:absolute;right:4%;width:50%;bottom:100%;overflow:visible}
+.fork{display:block;width:100%;height:auto;margin-top:-1px}
+.pin g{transition:transform .35s;transform-origin:0 0}
+.ends{width:100%;display:grid;grid-template-columns:repeat(3,1fr);text-align:center;padding:30px 0 clamp(56px,7vw,104px)}
+.ends>div{padding:0 clamp(20px,3.200vw,54px)}#vS .ends h2{font-size:clamp(30px,3.1vw,46px)}.ends p{margin-top:12px}
+#vS .mk{text-align:center;font:italic 400 clamp(26px,3vw,42px)/1.3 var(--sf);color:var(--hi);padding:0 18px clamp(64px,8vw,112px)}
+.rq{background:#10272ae6;border-block:1px solid #c6ae6d59;text-align:center}#vS .rq h2{font-size:clamp(38px,5.6vw,82px);max-width:14em;margin:auto}
+.rq p{max-width:38em;margin:24px auto 0}.rq p+p{margin-top:14px;color:var(--sage)}
+.fx dl{width:min(1240px,100%);margin:auto;padding:clamp(20px,2.6vw,34px) clamp(18px,4vw,48px);display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px 28px}
+.fx dt{font-style:italic;font-size:17px;color:var(--sage)}.fx dd{font:400 21px/1.35 var(--sf)}
+.cu .in{text-align:center}#vS .cu li,.cu b,#vS .rq p{text-wrap:balance}.cu p{margin-top:14px}.cu ul{list-style:none;margin:clamp(28px,3.6vw,52px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr)}.cu li{padding:6px clamp(18px,3vw,44px);border-left:1px solid #c6ae6d59}.cu li:first-child{border:0}.cu b{display:block;font:400 clamp(23px,2vw,29px)/1.2 var(--sf);color:var(--hi);margin-bottom:8px}
+.fx{border-top:1px solid #c6ae6d59}
+.pr{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px clamp(36px,7vw,112px)}
+.ho ol{list-style:none}.ho li{padding:24px 0;border-top:1px solid #c6ae6d59}.ho li:first-child{border:0;padding-top:4px}.ho li h3{font-size:clamp(24px,2vw,29px)}.ho li p{margin-top:6px;max-width:36em}
+.sw{margin-top:32px;max-width:400px}.sw svg{display:block;width:100%;height:auto}.sw p{min-height:3.1em;margin:12px 0 14px;font:italic 400 20px/1.4 var(--sf)}.sw [data-m]{transition:transform 1s cubic-bezier(.4,.1,.2,1)}
+.sw button{min-height:46px;padding:0 24px;border:1px solid var(--gold);border-radius:99px;background:none;color:var(--hi);font:600 16px var(--sn);cursor:pointer}.sw button:hover{background:var(--gold);color:#122a2b}
+.wh{background:#10272ae6;border-block:1px solid #c6ae6d59}.wh .open{font:400 clamp(28px,3.7vw,54px)/1.2 var(--sf);color:var(--hi);max-width:21em;text-wrap:balance}.wh .r{max-width:40em;margin-top:24px}.wh .yes{font:italic 400 clamp(32px,3.6vw,50px)/1 var(--sf);color:var(--hi);margin-top:26px}
+.vn2 address{font:italic 400 22px/1.45 var(--sf);color:var(--sage);margin-top:16px}.vn2 ul{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:2px 30px}.vn2 a{display:inline-flex;align-items:center;min-height:44px;color:var(--hi);text-decoration-thickness:1px}
+.qa .in{padding-top:0!important}.qa dl{margin-top:clamp(24px,3vw,44px)}.qa dl div{display:grid;grid-template-columns:.85fr 1.15fr;gap:6px clamp(36px,7vw,112px);padding:22px 0;border-top:1px solid #c6ae6d59}.qa dt{font-size:clamp(21px,1.700vw,25px);line-height:1.3}.qa dd{max-width:38em}
+.go2{text-align:center;background:#10272ae6;border-block:1px solid #c6ae6d59}.go2 p{margin:16px auto 28px;max-width:30em}#vS .go2 h2{font-size:clamp(42px,6vw,86px)}
+.me .in{display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:clamp(28px,6vw,96px);align-items:center}.me figure{margin:0}.me img{display:block;width:100%;height:auto;border:1px solid var(--gold);padding:8px;filter:saturate(.85)}.me figcaption{font-size:15px;color:var(--sage);margin-top:10px}.me p{margin-top:18px;max-width:34em}.me .by{font-size:16px;color:var(--sage)}
+#vS :focus-visible,.sgl header :focus-visible{outline:2px solid var(--gold);outline-offset:4px;box-shadow:none}
+@media(hover:hover){.fork .pin:hover>g{transform:rotate(-5deg)}}
+@media(max-width:820px){
+ .pr,.qa dl div,.me .in{grid-template-columns:1fr}.me figure{max-width:340px}
+ .h1 .tx{padding-bottom:26px}.h1 .sc{position:static}.h1 .sky{position:static;display:block;width:calc(100% - 36px);margin:0 18px;height:auto}.h1 .run,.fork{display:none}
+ .cu ul{grid-template-columns:1fr}.cu li{border-left:0;border-top:1px solid #c6ae6d59;padding:20px 0}
+ .ends{position:relative;display:block;text-align:left;padding:34px 18px 20px 104px}
+ .ends::before{content:"";position:absolute;left:26px;top:0;bottom:18px;width:48px;border:1.500px solid var(--gold);border-top:0;border-radius:0 0 26px 26px;background:repeating-linear-gradient(#f3efe1 0 10px,#0000 10px 21px) 50% 0/2px 100% no-repeat,#255549}
+ .ends>div{position:relative;padding:0 0 38px}.ends>div::before{content:"";position:absolute;left:-63px;top:10px;width:18px;height:18px;border-radius:50%;background:var(--gold);border:2px solid var(--bone);box-shadow:0 0 0 7px #c6ae6d40}
+}
+@media(max-width:560px){.fx dl{grid-template-columns:1fr 1fr}.fx dd{font-size:18px}}
+</style>
+<p id="sgp" hidden></p>
+<div class="map">
+<section class="h1"><div class="tx"><div>
+ <h1>Singles Golf Social</h1><p class="at">at Crossroads Golf KC, Winter 2027</p>
+ <p class="big">Find a wingman. Find a date. Maybe a business link. <span>Make it what you want.</span></p>
+ <p class="req">Only requirement: you’re single and you know golf.</p>
+ <div class="cta" data-cta="Spots are limited this first season. The survey helps me put the group together, and I’ll email you about next steps."></div></div></div>
+ <div class="sc"><svg class="sky" aria-hidden="true" viewBox="0 -10 820 210" fill="none" stroke="#f3efe1"><g stroke-width="1" opacity=".22"><path d="M132 200C126 172 134 146 170 128M144 200C138 172 146 146 170 128M155 200C149 172 157 146 170 128M184 200C178 172 186 146 222 128M196 200C190 172 198 146 222 128M207 200C201 172 209 146 222 128M252.8 200V135M259.6 200V135M266.4 200V135M273.2 200V135M292.0 200V97M298.0 200V97M304.0 200V97M310.0 200V97M329.6 200V121M337.2 200V121M344.8 200V121M352.4 200V121M426.8 200V107M433.6 200V107M440.4 200V107M447.2 200V107M527.2 200V117M534.4 200V117M541.6 200V117M548.8 200V117M620.0 200V137M628.0 200V137M636.0 200V137M644.0 200V137M658.0 200V111M664.0 200V111M670.0 200V111M676.0 200V111M375 200V62M388 200V62M472 200V40M484 200V40M496 200V40M573 200V100M586 200V100M599 200V100"/></g><path d="M24 200L30 66H46L52 200M27 66H49M31 60H45M120 200C118 158 134 134 170 128 162 152 162 178 168 200M172 200C170 158 186 134 222 128 214 152 214 178 220 200M246 200V126H280V200M286 200V88H316V200M322 200V112H360V200M420 200V98H454V200M520 200V108H556V200M612 200V128H652V200M652 200V102H682V200M364 200V56L400 40V200M460 200V34L468 22 484 8 500 22 508 34V200M484 8V-6M560 200V96H566V66H573V44H580V26H586V6M586 26H592V44H599V66H606V96H612V200M706 200V92H713V200M700 90H719M703 85H716M709.5 85V72M734 200V92H741V200M728 90H747M731 85H744M737.5 85V72M762 200V92H769V200M756 90H775M759 85H772M765.5 85V72M790 200V92H797V200M784 90H803M787 85H800M793.5 85V72" stroke-width="1.300" opacity=".72"/><path d="M-40 200H1000" stroke="#c6ae6d" stroke-width="1.200"/></svg><svg class="run" viewBox="0 0 1440 560" aria-hidden="true"><path d="M1034 0C1030 120 1064 170 1010 262 950 366 672 380 672 560H768C768 440 1070 420 1110 270 1134 170 1052 100 1046 0Z" fill="#255549"/><path d="M1034 0C1030 120 1064 170 1010 262 950 366 672 380 672 560M768 560C768 440 1070 420 1110 270 1134 170 1052 100 1046 0" fill="none" stroke="#c6ae6d" stroke-width="1.800"/><path d="M1026 0C1018 120 1046 164 992 252 934 344 652 366 652 560M788 560C788 452 1092 430 1130 274 1152 172 1062 100 1054 0" fill="none" stroke="#c6ae6d" stroke-opacity=".4"/><path d="M1040 30C1044 130 1100 176 1058 268 1000 388 720 410 720 560" fill="none" stroke="#f3efe1" stroke-width="2" stroke-dasharray="11 12"/></svg></div></section>
+<section aria-label="What you might find"><svg class="fork" viewBox="0 0 1440 402" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M720-20V30C720 220 240 130 240 330M720-20V330M720-20V30C720 220 1200 130 1200 330" stroke="#c6ae6d" stroke-opacity=".4" stroke-width="136"/><path d="M720-20V30C720 220 240 130 240 330M720-20V330M720-20V30C720 220 1200 130 1200 330" stroke="#19393a" stroke-width="134"/><path d="M720-20V30C720 220 240 130 240 330M720-20V330M720-20V30C720 220 1200 130 1200 330" stroke="#c6ae6d" stroke-width="99"/><path d="M720-20V30C720 220 240 130 240 330M720-20V330M720-20V30C720 220 1200 130 1200 330" stroke="#255549" stroke-width="96"/><path d="M720-20V30C720 220 240 130 240 330M720-20V330M720-20V30C720 220 1200 130 1200 330" stroke="#f3efe1" stroke-width="2" stroke-dasharray="11 12" stroke-linecap="butt"/></g><g class="pin" transform="translate(240 330)"><ellipse rx="60" ry="19" fill="#3f8a6b" stroke="#c6ae6d" stroke-width="1.500"/><ellipse rx="7" ry="2.500" fill="#0f2628"/><g><path d="M0 0V-124" stroke="#f3efe1" stroke-width="2.500"/><path d="M1-123C20-131 31-117 54-123 47-113 48-105 55-96 34-91 22-104 1-97Z" fill="#c6ae6d"/></g></g><g class="pin" transform="translate(720 330)"><ellipse rx="60" ry="19" fill="#3f8a6b" stroke="#c6ae6d" stroke-width="1.500"/><ellipse rx="7" ry="2.500" fill="#0f2628"/><g><path d="M0 0V-124" stroke="#f3efe1" stroke-width="2.500"/><path d="M1-123C20-131 31-117 54-123 47-113 48-105 55-96 34-91 22-104 1-97Z" fill="#c6ae6d"/></g></g><g class="pin" transform="translate(1200 330)"><ellipse rx="60" ry="19" fill="#3f8a6b" stroke="#c6ae6d" stroke-width="1.500"/><ellipse rx="7" ry="2.500" fill="#0f2628"/><g><path d="M0 0V-124" stroke="#f3efe1" stroke-width="2.500"/><path d="M1-123C20-131 31-117 54-123 47-113 48-105 55-96 34-91 22-104 1-97Z" fill="#c6ae6d"/></g></g></svg>
+ <div class="ends"><div><h2>Find a wingman</h2><p>Someone who’ll make the introduction, grab a drink with you and text you about a Sunday tee time.</p></div>
+ <div><h2>Find a date</h2><p>There’s always something to talk about. What club will you defend until you die? Can you actually putt? By then, you’ve forgotten you were nervous.</p></div>
+ <div><h2>Maybe a business link</h2><p>One of the best business educations I ever got came from a CEO who talked shop with me on the golf course.</p></div></div>
+ <p class="mk">Or all three. It’s your season.</p></section>
+<section class="rq" id="singles-who"><div class="in"><h2>You’re single and you know golf. That’s it.</h2>
+ <p>You can shoot 120. You just know the lingo, like what a handicap is, and you can play your own ball and keep pace without a coach. We won’t be using handicaps in this league.</p>
+ <p>Got single friends? Join together and you can start the first week together. I can’t promise you’ll stay together after that.</p></div></section>
+<section class="cu"><div class="in"><h2>The first season is curated.</h2><p>I’m putting this group together on purpose. Here’s what I look at.</p>
+ <ul><li><b>Age groups</b>So you’re playing with people at a similar point in life.</li><li><b>Interests</b>So there’s something to talk about between shots.</li><li><b>How much golf you like to play</b>Once a month or every chance you get.</li></ul></div></section>
+<section class="fx" aria-label="First season at a glance"><dl id="sgx"></dl></section>
+<section class="ho" id="singles-how"><div class="in pr"><div><h2>How it works</h2>
+ <div class="sw"><svg viewBox="0 0 400 270" role="img" aria-label="A bay with you and three golfers. Each week the other three change."><defs><clipPath id="bay"><circle cx="200" cy="132" r="126"/></clipPath></defs><circle cx="200" cy="132" r="126" fill="#255549" stroke="#c6ae6d" stroke-width="1.500"/><g id="sgm" clip-path="url(#bay)"></g></svg>
+ <p id="sgt" role="status"></p><button id="sgs" type="button"></button></div></div><ol>
+ <li><h3>Tell me about you.</h3><p>Where you live, how you golf, and what you’re hoping to find. Are you the spontaneous flight, or twelve hours perfecting a brisket?</p></li>
+ <li><h3>Watch your inbox.</h3><p>I’ll email you myself. If I offer you a spot, you’ll get the schedule, price and registration details before you decide.</p></li>
+ <li><h3>Meet three new people every week.</h3><p>Each week you play with three new people. I set the foursomes, and we kick off with a quick icebreaker.</p></li>
+ <li><h3>Come early if you want.</h3><p>I’m planning an optional happy hour in the lounge about an hour before play.</p></li></ol></div></section>
+<section class="wh"><div class="in"><p class="open">Every long-term relationship I’ve had that really worked was with someone I could golf with.</p>
+ <p class="r">Dating is a wild animal. Golf gives us something to talk about while we figure it out. If your type is Paige Spiranac or Bryson DeChambeau, the odds may be a little tight in any given foursome. But you could leave with a tournament plus-one, a crew for a golf trip, or someone who’ll hype you up off the course, too.</p><p class="yes">Hell yes.</p></div></section>
+<section class="vn2" id="singles-venue"><div class="in pr"><div><h2>Crossroads Golf KC</h2><address>1656 Washington St, Suite 100<br>Kansas City, MO 64108</address></div>
+ <div><p>Trackman simulators, so we can play through the winter. A bar and lounge, so nobody has to leave after. They serve craft cocktails, local beer, wine and shareable bites, and there’s free street parking on Washington and nearby.</p>
+ <ul><li><a href="https://www.crossroadsgolfkc.com/">Visit the venue</a></li><li><a href="https://www.crossroadsgolfkc.com/contact">Directions and parking</a></li><li><a href="https://www.crossroadsgolfkc.com/bar-lounge">Food and drinks</a></li></ul></div></div></section>
+<section class="qa" id="singles-faq"><div class="in"><h2>Good questions</h2><dl>
+ <div><dt>Can I come solo?</dt><dd>Absolutely. I set the foursomes, so you’ll never be standing around looking for a group.</dd></div>
+ <div><dt>Can I play with my friends?</dt><dd>If you join together, you can start the first week together. After that I can’t promise it, because the point is three new people each week. Everyone needs to be single and fill out their own survey.</dd></div>
+ <div><dt>Do I have to be looking for a date?</dt><dd>No. You do have to be single. A wingman, a golf buddy or a good contact makes for a great season, too.</dd></div>
+ <div><dt>When do we play, and how much is it?</dt><dd>I’m planning five winter sessions between February and late March 2027. You’ll get confirmed dates and pricing before you register.</dd></div>
+ <div><dt>Does the survey hold my spot?</dt><dd>Not yet. Your spot is confirmed when you accept my offer and finish registering.</dd></div>
+ <div><dt>Who sees my answers?</dt><dd>Me. There’s a short dating section that helps me make better pairings, and it stays private.</dd></div>
+ <div><dt>What if my age group isn’t picked this time?</dt><dd>Adults of all ages are welcome to apply, and I’ll group the first season by age once I see who’s in. If yours isn’t picked for Winter 2027, I’ll keep your information for the next league. You can opt out then if you’re no longer interested, or no longer single (go you!).</dd></div>
+ <div><dt>Will there be an outdoor season?</dt><dd>I’m thinking about it. Tell me in the survey if you’d be in.</dd></div></dl></div></section>
+<section class="go2"><div class="in"><h2>So, are you in?</h2><p>Tell me a little about yourself and what would make this a great season for you.</p><div class="cta" data-cta=""></div></div></section>
+<section class="me"><div class="in"><figure><img src="img/hh-abby.jpg" width="534" height="737" loading="lazy" alt="Abby Murphy smiling beside her big black and white dog, Muzzie"><figcaption>Muzzie and me at the RBC Heritage. We were there as fans, not sponsors.</figcaption></figure>
+ <div><h2>Hi, I’m Abby.</h2><p>I’ve spent 18+ years in business strategy, analytics and operations. I’m based in Kansas City, and I’m happiest when a league feels like a social club worth joining.</p><p>I read every survey myself, and I build every foursome on purpose.</p><p class="by">Organized by The KC Golf Collective by Murphy Strategy<br>Hosted at Crossroads Golf KC</p></div></div></section>
+</div></div>
+<div id="vF" hidden>
+<style>
+/* Sunday Funday: the league is a record. Olive leads, burnt orange supports, walnut and butterscotch for warmth. */
+#vF,body.sfn{--ol:#363a17;--dk:#1f210d;--or:#c14d17;--bs:#eab04f;--cr:#f6ead0;--wn:#4b2512;--wh:#e9cf94;--ds:Shrikhand,Caprasimo,Georgia,serif}
+body.sfn{background:var(--dk)}
+.sfn header{background:var(--dk)}.sfn .logo{font-family:var(--ds)}.sfn .logo small{color:var(--bs)}.sfn #mb{border-color:var(--bs)}.sfn footer{background:#15160a}
+@media(max-width:1080px){.sfn nav{background:var(--dk)}}
+#vF{color:var(--cr);background:var(--ol);font-size:18px}
+#vF h1,#vF h2,#vF h3{font-family:var(--ds);font-weight:400;letter-spacing:0;line-height:1.08;text-wrap:balance}
+#vF h2{font-size:clamp(34px,4.4vw,62px)}#vF p{text-wrap:pretty}
+#vF .btn{background:var(--bs);color:var(--dk);border-radius:99px;min-height:56px;padding:0 30px;font-size:18px}#vF .btn:hover{background:#ffd07c}
+#vF :focus-visible{outline:3px solid var(--cr);outline-offset:3px;box-shadow:0 0 0 7px var(--dk)}
+.f1{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.02fr);background:radial-gradient(60% 70% at 26% 20%,#565a22,#0000),var(--ol)}
+.f1 .t{padding:clamp(36px,4.6vw,76px) clamp(18px,4vw,56px);align-self:center;justify-self:end;width:min(660px,100%)}
+#vF h1{font-size:clamp(62px,8.6vw,138px);line-height:.94;color:var(--bs);margin-left:-.03em}
+.f1 .b{font:400 clamp(24px,2.3vw,34px)/1.2 var(--ds);margin-top:26px}
+.f1 .s{margin:16px 0 28px;max-width:31em;font-size:19px}
+.f1 small{display:block;margin-top:18px;font-size:16px;color:var(--wh)}
+.f1 .d{background:repeating-linear-gradient(92deg,#0000 0 19px,#2d130766 20px 21px,#0000 22px 47px,#7a42202e 48px 50px),radial-gradient(70% 60% at 45% 40%,#8a4a22,var(--wn));display:flex;align-items:center;padding:clamp(14px,2vw,32px)}
+.f1 svg{display:block;width:100%;max-width:760px;height:auto;margin:auto}
+#sfd{transform-origin:430px 470px;transform-box:view-box}#sfa{transition:transform .8s cubic-bezier(.35,.05,.25,1)}
+@media(max-width:860px){.f1{display:block}.f1 .t{width:auto}}
+.f2{background:var(--dk)}.f2 ol{list-style:none;width:min(1360px,100%);margin:auto;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
+.f2 li{padding:14px clamp(14px,1.8vw,28px) 34px;border-left:1px solid #eab04f40}.f2 li:first-child{border:0}
+.f2 button{display:block;width:100%;text-align:left;background:none;border:0;border-top:5px solid #0000;color:inherit;cursor:pointer;padding:18px 0 10px;font:600 17px "DM Sans",Arial,sans-serif}
+.f2 button b{display:block;font:400 clamp(23px,2vw,29px)/1.12 var(--ds);margin-top:6px;color:var(--cr)}.f2 button:hover b,.f2 [aria-pressed=true] b{color:var(--bs)}.f2 [aria-pressed=true]{border-color:var(--or)}
+.f2 p{font-size:17px}
+@media(max-width:1000px){.f2 ol{grid-template-columns:1fr 1fr}.f2 li{border-left:0;padding-bottom:22px}}@media(max-width:560px){.f2 ol{grid-template-columns:1fr}}
+.f3{background:var(--or);color:#fff}.f3 .in{display:grid;grid-template-columns:1.35fr 1fr;gap:clamp(26px,5vw,80px);align-items:end}
+#vF .f3 h2{font-size:clamp(40px,6.2vw,88px);line-height:1.02}.f3 p{font-size:clamp(19px,1.6vw,22px);line-height:1.5}
+.f4{background:var(--wh);color:var(--dk)}.f4 dl{margin-top:clamp(26px,3.4vw,48px);display:grid;grid-template-columns:1fr 1fr;column-gap:clamp(28px,6vw,96px)}
+.f4 dl div{border-top:3px solid var(--dk);padding:20px 0 34px}.f4 dt{font:400 clamp(25px,2.3vw,34px)/1.12 var(--ds);color:#8f3208}.f4 dd{margin-top:10px;font-size:19px;max-width:30em}
+@media(max-width:760px){.f3 .in,.f4 dl{grid-template-columns:1fr}}
+.f5 .in{text-align:center}.f5 ul{list-style:none;margin:clamp(28px,4vw,56px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(12px,2.4vw,34px)}
+.f5 li{aspect-ratio:1;border-radius:50%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:11%;font:400 clamp(19px,2vw,28px)/1.16 var(--ds);text-wrap:balance;background:var(--c);color:var(--k);box-shadow:inset 0 0 0 9px var(--c),inset 0 0 0 12px var(--k),0 16px 30px #0f100680;transform:rotate(var(--r))}
+.f5 li span{font:600 clamp(15px,1.25vw,18px)/1.35 "DM Sans",Arial,sans-serif}
+@media(max-width:860px){.f5 ul{grid-template-columns:minmax(0,360px);justify-content:center;gap:0}.f5 li{font-size:25px}.f5 li span{font-size:17px}}
+.f6{background:var(--wn)}.f6 .in{display:grid;grid-template-columns:auto 1fr;gap:clamp(28px,6vw,100px);align-items:center}
+.f6 .p{font:400 clamp(110px,17vw,250px)/.9 var(--ds);color:var(--bs)}.f6 .p small{display:block;font:600 18px/1.4 "DM Sans",Arial,sans-serif;color:var(--cr);margin-top:22px}
+.f6 ul{list-style:none;margin:22px 0 0;padding:0}.f6 li{padding:15px 0;border-top:1px solid #eab04f66;font-size:19px}
+@media(max-width:760px){.f6 .in{grid-template-columns:1fr}}
+.f7 dl{margin-top:clamp(22px,3vw,40px)}.f7 dl div{display:grid;grid-template-columns:.8fr 1.2fr;gap:6px clamp(28px,6vw,96px);padding:22px 0;border-top:1px solid #eab04f66}
+.f7 dt{font-weight:700;font-size:21px;line-height:1.3;color:var(--bs)}.f7 dd{max-width:38em}
+.f8{background:var(--or);color:#fff}.f8 .in{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,6vw,96px)}
+#vF .f8 h2{font-size:clamp(42px,5.6vw,80px)}.f8 .in>div>p{margin-top:20px;max-width:28em}.f8 .btn.alt{background:none!important;color:#fff!important;box-shadow:inset 0 0 0 2px #fff}
+#sft{min-height:1.6em;font-weight:600}
+.f9{background:var(--wh);color:var(--dk)}.f9 .in{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:clamp(28px,6vw,96px);align-items:center}
+.f9 figure{margin:0}.f9 img{display:block;width:100%;height:auto;border-radius:170px 170px 0 0}.f9 figcaption{font-size:15px;margin-top:10px}.f9 p{margin-top:18px;max-width:36em}
+@media(max-width:760px){.f7 dl div,.f8 .in,.f9 .in{grid-template-columns:1fr}.f9 figure{max-width:300px}}
+</style>
+<section class="f1"><div class="t">
+ <h1>Sunday<br>Funday</h1>
+ <p class="b">Football is over. Your Sundays don’t have to be.</p>
+ <p class="s">Four Sundays of indoor golf at Crossroads Golf KC, with good people, good music and sponsor pop-ups. It’s a zero-judgment social club disguised as a golf league.</p>
+ <a class="btn" href="#sunday-join">Save me a Sunday</a>
+ <small id="sff"></small></div>
+ <div class="d"><svg viewBox="0 0 900 900" role="img" aria-label="A record on a walnut turntable. Its label is a putting green with a flag, and its tonearm is a putter with a golf ball at the tip.">
+  <defs><path id="sfc" d="M430 470m-139 0a139 139 0 1 1 278 0a139 139 0 1 1-278 0"/><linearGradient id="sfs" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fbd79a" stop-opacity="0"/><stop offset=".5" stop-color="#fbd79a" stop-opacity=".3"/><stop offset="1" stop-color="#fbd79a" stop-opacity="0"/></linearGradient></defs>
+  <circle cx="442" cy="486" r="412" fill="#1d0c04" opacity=".55"/><circle cx="430" cy="470" r="410" fill="#17110b"/>
+  <g id="sfg" fill="none" stroke="#6b5338"></g>
+  <path d="M430 470L160 170A404 404 0 0 1 262 103ZM430 470L700 770A404 404 0 0 1 598 837Z" fill="url(#sfs)"/>
+  <g id="sfd"><circle cx="430" cy="470" r="166" fill="#c14d17"/><text font-family="Shrikhand,Caprasimo,Georgia,serif" font-size="25" fill="#f6ead0"><textPath href="#sfc" textLength="860">Four Sundays of indoor golf ● Crossroads Golf KC ● Winter 2027 ●</textPath></text>
+  <circle cx="430" cy="470" r="122" fill="#59692a"/><circle cx="430" cy="470" r="112" fill="#8fa045"/><g fill="none" stroke="#a5b558" stroke-width="13"><circle cx="430" cy="470" r="92"/><circle cx="430" cy="470" r="66"/><circle cx="430" cy="470" r="40"/></g></g>
+  <ellipse cx="430" cy="470" rx="11" ry="9" fill="#1f210d"/><path d="M430 470L484 437" stroke="#39441a" stroke-width="7" opacity=".55" stroke-linecap="round"/><path d="M430 470L421 372" stroke="#f6ead0" stroke-width="7" stroke-linecap="round"/><path d="M420 370C440 359 451 377 476 365 469 377 470 387 479 398 455 408 441 391 423 404Z" fill="#eab04f"/>
+  <circle cx="812" cy="112" r="62" fill="#2a1207"/><circle cx="812" cy="112" r="52" fill="#b98a45"/><circle cx="812" cy="112" r="40" fill="#e2b667"/>
+  <g id="sfa"><path d="M10 12L520 12" stroke="#120803" stroke-width="12" opacity=".4"/><path d="M-58 0H80" stroke="#2a1207" stroke-width="24" stroke-linecap="round"/><path d="M80 0H524" stroke="#eadfca" stroke-width="10"/><path d="M80-3H524" stroke="#fff" stroke-width="2.500"/><path d="M516-10h24c10 0 14 6 14 14v66c0 10-6 16-16 16h-14c-10 0-14-6-14-14V-4Z" fill="#e2b667"/><path d="M546-6c6 2 8 6 8 10v66c0 10-6 16-16 16h-4c8-2 12-8 12-16Z" fill="#a87431"/><path d="M516 38h22" stroke="#4b2512" stroke-width="4"/></g>
+  <circle cx="812" cy="112" r="17" fill="#4b2512"/>
+  <g id="sfb"><circle cx="5" cy="7" r="21" fill="#0c0704" opacity=".55"/><circle r="20" fill="#fffaf0"/><path d="M8-18A20 20 0 0 1-9 18 24 24 0 0 0 8-18Z" fill="#dccdb0"/></g>
+ </svg></div></section>
+<section class="f2" id="sunday-dates" aria-label="The four Sundays"><ol id="sfl"></ol></section>
+<section class="f3"><div class="in"><h2>Is golf your entire personality? That’s okay. Come sit with us.</h2>
+ <p>If you appreciate a beautiful golf shot, a questionable golf shot, good music, new friends and the occasional perfectly rolled joint where permitted, you’ll fit right in.</p></div></section>
+<section class="f4" id="sunday-who"><div class="in"><h2>You’ve found your people if you’re…</h2><dl>
+ <div><dt>A good golfer</dt><dd>Very welcome, provided you can watch someone top a ball without offering an unsolicited swing lesson. Insufferable golfers, less so.</dd></div>
+ <div><dt>Obsessed with golf, but not great at it</dt><dd>You don’t have to be good. You do have to love it, and know what a 7-iron is for.</dd></div>
+ <div><dt>A woman who’s seen this movie before</dt><dd>You’re not an afterthought here. This isn’t secretly a men’s league with “co-ed” added to the flyer.</dd></div>
+ <div><dt>Someone who partakes, or doesn’t</dt><dd>Cannabis is part of the personality, never a requirement. You’ll fit in just fine with a soda water.</dd></div></dl></div></section>
+<section class="f5" id="sunday-rules"><div class="in"><h2>House rules</h2><ul>
+ <li style="--c:#eab04f;--k:#1f210d;--r:-5deg">No handicap required.<span>No ego recommended.</span></li>
+ <li style="--c:#c14d17;--k:#fff;--r:3deg">Leave your country-club personality in the parking lot.<span>It’ll be there when you get back.</span></li>
+ <li style="--c:#f6ead0;--k:#4b2512;--r:-2deg">You may hit the shot of your life. You may hit the ceiling.<span>Both will be celebrated appropriately.</span></li></ul></div></section>
+<section class="f6"><div class="in"><div class="p"><span id="sfp"></span><small>per person, for all four Sundays</small></div><div><h2>What that gets you</h2><ul>
+ <li>Four straight Sundays of indoor simulator golf</li><li>Sponsor pop-ups while we play</li><li>Enough competition to keep it interesting, and not enough to ruin anyone’s Sunday</li><li>New friends, without the name tags and the networking voice</li><li>A cure for the Sunday scaries, or at least a very good distraction</li></ul></div></div></section>
+<section class="f7" id="sunday-faq"><div class="in"><h2>Reasonable questions</h2><dl>
+ <div><dt>Do I have to be good at golf?</dt><dd>No, but you do have to know golf and love it. This isn’t a learn-to-play league. It’s also not an audition for the PGA Tour.</dd></div>
+ <div><dt>Can I come by myself?</dt><dd>Please do. Meeting people is the whole point, and golf gives you something to do with your hands.</dd></div>
+ <div><dt>What if I’m competitive?</dt><dd>Great, bring it. Just don’t stomp around the bay because you missed a four-foot putt.</dd></div>
+ <div><dt>What’s the cannabis situation?</dt><dd>It’s part of the culture here, and it’s always optional. Venue rules and Missouri law decide what’s allowed on site. I’ll spell that out, along with any age requirement, before you register.</dd></div>
+ <div><dt>What time do we play?</dt><dd>I’m still setting tee times. You’ll have them before you pay for anything.</dd></div>
+ <div><dt>Is this like Friday Night Lights?</dt><dd>It’s the indoor winter cousin. Same laid-back crowd energy, fewer mosquitoes. <a href="#outside">See Friday Night Lights</a>.</dd></div>
+ <div><dt>Where is it?</dt><dd>Crossroads Golf KC, 1656 Washington St, Suite 100, Kansas City, MO 64108. <a href="https://www.crossroadsgolfkc.com/contact">Directions and parking</a>.</dd></div></dl></div></section>
+<section class="f8" id="sunday-join"><div class="in"><div><h2>So, what are you doing Sunday?</h2><p>Come for the golf. Stay because winter in Kansas City is emotionally aggressive.</p><p>Spots are limited. Tell me you’re interested and I’ll email you the details and how to register. This doesn’t charge you or lock in a spot yet.</p></div>
+ <div id="sfr"><form id="sf" novalidate><label for="sfn1">Name<input id="sfn1" autocomplete="name"></label><label for="sfe">Email<input id="sfe" type="email" autocomplete="email"></label>
+ <label for="sfh">How’s your golf?<select id="sfh"><option>I love golf but I cuss a lot</option><option>I get around the course</option><option>Pretty solid</option><option>Annoyingly good, but nice about it</option></select></label>
+ <label for="sfw">Who’s coming with you?<select id="sfw"><option>Just me</option><option>Me and a friend</option><option>Me and my partner</option><option>A whole foursome</option></select></label>
+ <label for="sfm">Anything I should know?<textarea id="sfm" placeholder="I will be talking to my ball."></textarea></label>
+ <div class="go"><a class="btn" id="sfz" href="mailto:murphystrategy@gmail.com">Email it to Abby</a><button class="btn alt" id="sfy" type="button">Copy it instead</button></div><p id="sft" role="status"></p></form></div></div></section>
+<section class="f9"><div class="in"><figure><img src="img/hh-abby.jpg" width="534" height="737" loading="lazy" alt="Abby Murphy smiling beside her big black and white dog, Muzzie"><figcaption>Muzzie and me at the RBC Heritage. We were there as fans, not sponsors.</figcaption></figure>
+ <div><h2>We’re not trying to grow better golfers. We’re trying to grow a better golf community.</h2><p>Hi, I’m Abby. I’ve spent 18+ years in business strategy, analytics and operations, and I love golf. I also know exactly why a lot of people walk into a golf club and want to walk right back out.</p><p>So I’m running the league I’d want to spend my Sundays at.</p><p>Presented by The KC Golf Collective by Murphy Strategy<br>Hosted at Crossroads Golf KC</p></div></div></section>
+</div>
+<div id="vT" hidden>
+<style>
+.hh{position:relative;min-height:min(860px,calc(100svh - 68px));display:flex;color:var(--ink);background:#e9c79a url(img/hh-sunset.jpg) 50% 74%/cover}
+.hh .a{width:min(1240px,100%);margin:0 auto;padding:clamp(30px,5vw,72px) clamp(18px,4vw,48px)}
+.hh .a>div{margin-left:44%}
+.hh h1{font-size:clamp(42px,5.5vw,84px)}.hh p{margin:18px 0 24px;font-size:clamp(18px,1.6vw,22px);max-width:25em;line-height:1.42;font-weight:500}
+@media(max-width:820px){.hh{min-height:min(820px,calc(100svh - 68px));background-position:84% 0}.hh .a>div{margin:0}}
+.how2{background:var(--yel)}.how2 .in{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(28px,5vw,80px);align-items:center}
+.how2 img,.isl img,.sun video{display:block;width:100%;height:auto;border-radius:4px}
+.how2 .ch{margin:26px 0 0}.how2 .ch button{min-height:54px;font-size:17px}
+#rd{margin-top:26px;padding-top:22px;border-top:3px solid var(--ink);min-height:178px}#rd h3{font:400 clamp(26px,2.8vw,38px)/1.1 Caprasimo,"Archivo Black",Georgia,serif}#rd p{margin-top:10px;font-size:19px;max-width:31em}
+@media(max-width:820px){.how2 .in{grid-template-columns:1fr}.how2 img{aspect-ratio:4/3;object-fit:cover;object-position:50% 40%}}
+.pines{display:block;width:100%;height:clamp(260px,46vw,620px);object-fit:cover;object-position:50% 78%}
+.plan .g{display:grid;grid-template-columns:1.35fr .85fr;gap:clamp(32px,6vw,96px);margin-top:clamp(28px,4vw,48px)}
+.plan ul{margin:0;padding:0;list-style:none}.plan li{padding:18px 0;border-top:3px solid var(--turf)}.plan li b{display:block;font-size:20px}
+.plan .no{background:var(--pk);padding:clamp(22px,2.6vw,34px);align-self:start}.plan .no li{border-top:2px solid var(--ink);padding:13px 0;font-weight:650}.plan .no h3{margin-bottom:14px}.plan .no p{margin-top:14px}
+@media(max-width:820px){.plan .g{grid-template-columns:1fr}}
+.sun{background:var(--ink);color:#fff}.sun .in{display:grid;grid-template-columns:.62fr 1fr;gap:clamp(28px,7vw,110px);align-items:center}.sun p{margin-top:20px;font-size:19px;max-width:30em}
+.sun .v{position:relative}.sun .v button{position:absolute;left:12px;bottom:12px;min-height:44px;padding:0 16px;border:0;border-radius:4px;background:#fff;color:var(--ink);font:700 15px "DM Sans",Arial,sans-serif;cursor:pointer}
+@media(max-width:760px){.sun .in{grid-template-columns:1fr}.sun .v{order:2}.sun video{aspect-ratio:4/5;object-fit:cover;object-position:50% 55%}}
+.isl{background:var(--water)}.isl .in{display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(28px,6vw,96px);align-items:center}.isl p{margin-top:18px;font-size:19px;max-width:32em}.isl figure{margin:0}.isl figcaption{margin-top:10px;font-size:15px}
+@media(max-width:760px){.isl .in{grid-template-columns:1fr}.isl figure{max-width:380px}}
+#tst{min-height:1.6em;color:var(--yel);font-weight:600}
+</style>
+<section class="hh"><div class="a"><div><h1>The league trip, minus the group text.</h1><p>November 2027. I'm putting together a Hilton Head golf trip with a Kansas City crew. You pack. I'll handle the rest.</p><a class="btn" href="#triplist">Put me on the trip list</a></div></div></section>
+<section class="how2"><div class="in"><div><h2>How much golf do you want?</h2><div class="ch" id="q3" role="group" aria-label="How much golf do you want?"></div><div id="rd" aria-live="polite"></div></div><img src="img/hh-wine.jpg" width="1000" height="1200" loading="lazy" alt="A glass of red wine on a brick wall beside a sunny fairway"></div></section>
+<img class="pines" src="img/hh-pines.jpg" width="1900" height="1183" loading="lazy" alt="Tall pines and a lagoon along a Hilton Head golf course">
+<section class="plan"><div class="in"><h2>Here's what I'm building.</h2><div class="g">
+<ul><li><b>We stay near each other</b>Close enough that the group hangs out by accident.</li><li><b>There's a kickoff cocktail hour</b>So you know people's names before the first tee time.</li><li><b>You pick your version</b>Different options for how much you golf and what you want to spend.</li><li><b>You can come alone</b>Meeting people is the whole point, so nobody eats dinner by themselves.</li></ul>
+<div class="no"><h3>What isn't set yet</h3><ul><li>Price</li><li>Where we stay</li><li>Which courses</li></ul><p>The exact days come next. I'd rather plan it right than promise you something I can't deliver. The list hears first and helps me decide.</p></div></div></div></section>
+<section class="sun"><div class="in"><div class="v"><video id="clip" muted loop playsinline preload="none" poster="img/hh-clip.jpg" width="720" height="1280" src="img/hh-clip.mp4" aria-label="Sunset over the water at the edge of a golf course"></video><button id="pz" type="button">Play</button></div><div><h2>This is what "after golf" looks like.</h2><p>I shot this from the edge of the course. No plans, no reason to leave.</p></div></div></section>
+<section class="isl"><div class="in"><div><h2>I used to live here.</h2><p>So I'm not planning this off a list of top ten things to do. I know the island, I play golf, and I run leagues for a living. This is all three at once.</p><p>And if you'd rather skip golf completely, you're still invited. Somebody has to hold the beach chairs.</p></div><figure><img src="img/hh-abby.jpg" width="534" height="737" loading="lazy" alt="Abby Murphy smiling on a green beside her big black and white dog, Muzzie"><figcaption>Muzzie and me at the RBC Heritage. We were there as fans, not sponsors.</figcaption></figure></div></section>
+<section class="tk" id="triplist"><div class="in"><div><h2>Get on the trip list.</h2><p>This isn't a booking and you don't owe me anything. It tells me who's in, so I can plan a trip people actually want.</p></div>
+<form id="tf" novalidate><label for="tn">Name<input id="tn" autocomplete="name"></label><label for="te">Email<input id="te" type="email" autocomplete="email"></label>
+<label for="tg">How much golf?<select id="tg"></select></label>
+<label for="tw">Who's coming with you?<select id="tw"><option>Just me</option><option>Me and a friend</option><option>Me and my partner</option><option>A whole group</option></select></label>
+<label for="tm">When could you go, and what would make it worth it?<textarea id="tm" placeholder="Spring. Good restaurants. One round, max."></textarea></label>
+<div class="go"><a class="btn" id="ta" href="mailto:murphystrategy@gmail.com">Email it to Abby</a><button class="btn alt" id="tc" type="button">Copy it instead</button></div><p id="tst" role="status"></p></form></div></section>
+</div>
+</main>
+<footer><div class="in"><span>The KC Golf Collective by Murphy Strategy</span><span>Kansas City, Missouri</span><span>© 2026 Abby Murphy</span></div></footer>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+$('vH').hidden=false; /* measured below, then go() hides it */
+const H=[
+ {n:'Messy sign-up',x:205,y:795,lx:27,ly:85.5,a:'"I paid, but am I actually in?"',b:'How many people quit before they finish registering, and who on your staff is chasing the rest?'},
+ {n:'No-shows',x:610,y:672,lx:75,ly:67,a:'"Half the league was gone by July."',b:'What does an empty tee time cost you once it\'s too late to sell it to anyone else?'},
+ {n:'Slow play',x:330,y:392,lx:23,ly:46,a:'"We finished the last three holes in the dark."',b:'Is it really the golfers, or is it how the night was set up before they got there?'},
+ {n:'Invisible sponsors',x:452,y:196,lx:50,ly:32,a:'"There was a sponsor?"',b:'What would make them renew without you having to talk them into it?'},
+ {n:'Nobody rebooks',x:575,y:165,lx:60,ly:6,a:'"It was fun. We\'ll see about next year."',b:'You filled it once. What makes people pay to come back?'}];
+$('hole').insertAdjacentHTML('beforeend',H.map((h,i)=>`<button class="hz" style="--x:${h.lx}%;--y:${h.ly}%" data-i="${i}" aria-pressed="false">${h.n}</button>`).join(''));
+const btn=[...document.querySelectorAll('.hz')];
+const pick=i=>{const h=H[i];btn.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));
+ const bx=h.x,by=h.y;
+ $('ball').style.transform=`translate(${bx}px,${by}px)`;$('shade').style.transform=`translate(${bx+9}px,${by+7}px)`;
+ $('lie').innerHTML=`<h3>${h.n}</h3><dl><dt>What your golfers say</dt><dd>${h.a}</dd><dt>What I'd want to know</dt><dd>${h.b}</dd></dl>`};
+btn.forEach((b,i)=>b.addEventListener('click',()=>{pick(i);
+ if(i===1&&!matchMedia('(prefers-reduced-motion:reduce)').matches)document.querySelectorAll('#rip ellipse').forEach((c,k)=>c.animate([{opacity:0,transform:'scale(.3)'},{opacity:1,transform:'scale(.8)',offset:.4},{opacity:0,transform:'scale(1.4)'}],{duration:1000,delay:650+k*160}))}));pick(1);
+/* bunkers and trees */
+const S=[[330,392,1.05,-20],[452,196,.95,25],[738,250,.8,60]];
+$('sand').innerHTML=S.map(([x,y,s,r])=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})"><path d="M-66 4C-72-30-34-44-8-34S36-52 60-26 60 34 24 34-6 26-26 36-62 34-66 4Z" fill="#2f6f3f"/><path d="M-56 5C-60-20-32-32-8-24S32-38 50-19 48 25 22 25-6 17-26 26-54 26-56 5Z" fill="url(#gs)"/></g>`).join('');
+const fw=$('fw'),L=fw.getTotalLength(),P=[...Array(24)].map((_,i)=>fw.getPointAtLength(L*i/23));
+let s=11;const R=()=>(s=(s*16807)%2147483647)/2147483647;const T=[];
+for(let k=0;k<900&&T.length<74;k++){const x=R()*840-20,y=R()*900-20,r=17+R()*20;
+ if(P.some(p=>Math.hypot(p.x-x,p.y-y)<112+r)||Math.hypot(612-x,156-y)<142+r||Math.hypot(610-x,640-y)<158+r||Math.hypot(205-x,795-y)<100+r||S.some(b=>Math.hypot(b[0]-x,b[1]-y)<78+r)||T.some(t=>Math.hypot(t[0]-x,t[1]-y)<(t[2]+r)*.82))continue;T.push([x,y,r])}
+T.sort((a,b)=>a[1]-b[1]);
+$('trees').innerHTML=T.map(([x,y,r])=>`<ellipse cx="${x+r*.7}" cy="${y-r*.45}" rx="${r*1.35}" ry="${r*.8}" transform="rotate(-32 ${x+r*.7} ${y-r*.45})" fill="#0a3323" opacity=".55"/>`).join('')+T.map(([x,y,r],i)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${['#1d6b43','#246f3d','#185a3b'][i%3]}"/><circle cx="${x-r*.22}" cy="${y+r*.2}" r="${r*.68}" fill="${['#2f8a50','#3a8f49','#287a49'][i%3]}"/><circle cx="${x-r*.38}" cy="${y+r*.36}" r="${r*.3}" fill="#6db35e"/>`).join('');
+/* scorecard + two views */
+$('card').insertAdjacentHTML('beforeend',[
+ ['League design and rescue','Format, schedule, sign-up, communication and the reasons people quit halfway through.','A league your staff can run again next season'],
+ ['Revenue and tee sheet analysis','What each night, bay or time slot really earns, and what your quiet hours could be doing.','A decision tool you can update yourself'],
+ ['Golfer experience review','Every step a customer takes with you, including the ones you stopped noticing years ago.','A ranked list of what to fix first'],
+ ['Sponsor and partner programs','What sponsors want, what golfers will enjoy, and where those overlap.','A sponsor offer worth renewing']
+].map(r=>`<div><h3>${r[0]}</h3><p>${r[1]}</p><p><b>What you keep</b>${r[2]}</p></div>`).join(''));
+$('rows').innerHTML=[
+ ['A gap on the tee sheet','"Sweet, nobody behind us."','"That slot is gone and I can\'t resell it."'],
+ ['A 20-minute wait','"I could be at the bar."','"They could be at the bar."'],
+ ['Last night of the season','"Best Friday of the month."','"How do I get them to say yes for spring?"']
+].map(r=>`<div class="row"><h3>${r[0]}</h3><p><small>The golfer</small>${r[1]}</p><p><small>The operator</small>${r[2]}</p></div>`).join('');
+/* SINGLES GOLF SOCIAL: everything Abby may need to change is in this block. Leave a value as '' to hide it.
+   status: 'open', 'soon' or 'closed'. Preview the others at #singles-soon and #singles-closed. */
+const SG={status:'open',
+ form:'https://docs.google.com/forms/d/e/1FAIpQLSe1AWeM0ROUx4dohqESEgNp4Xw2ikyXJoPslsGROVC0LN7gpw/viewform',
+ season:'Winter 2027 · Dates to come',start:'',early:'Optional, about an hour before play',capacity:'Limited first-season spots',price:'Shared before you register',deadline:'',contact:''};
+$('sgx').innerHTML=[['When',SG.season],['Play starts',SG.start],['Happy hour',SG.early],['Spots',SG.capacity],['Price',SG.price],['Apply by',SG.deadline],['Questions',SG.contact]].filter(r=>r[1]).map(r=>`<div><dt>${r[0]}</dt><dd>${r[1]}</dd></div>`).join('');
+let sgNow='';
+const sgState=h=>{const p=/^singles-(open|soon|closed)$/.exec(h);if(p)sgNow=p[1];const s=sgNow||SG.status;
+ $('sgp').hidden=s===SG.status;$('sgp').textContent=`Preview only: this is how the page looks when applications are ${s==='soon'?'opening soon':s}.`;
+ document.querySelectorAll('[data-cta]').forEach(e=>{const x=e.dataset.cta,n=s==='open'?x:!x?'':s==='soon'?'I\'m finishing the first-season survey. Check back here to take it.':'If you already applied, watch your inbox. I\'ll email you about next steps.';
+  e.innerHTML=(s==='open'?`<a class="btn" href="${SG.form}">Take the first-season survey</a>`:`<span class="wait">${s==='soon'?'Survey opens soon':'First-season applications are closed'}</span>`)+(n?`<small>${n}</small>`:'')})};
+/* you stay, the other three change each week */
+const WK=['First week: you and three new people.','Next week: three more new people.','Week after that: three more.'];let wk=0;
+const SP=[[148,84],[252,84],[148,180],[252,180]];
+$('sgm').innerHTML=[0,1,2].map(w=>`<g data-m="${w}">${SP.slice(1).map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="31" fill="${['#c6ae6d','#a9c7b1','#e39a86'][w]}"/>`).join('')}</g>`).join('')+'<circle cx="148" cy="84" r="31" fill="#f3efe1"/><text x="148" y="91" text-anchor="middle" font-family="Gelasio,Georgia,serif" font-size="20" fill="#122a2b">You</text>';
+const sgDraw=()=>{document.querySelectorAll('[data-m]').forEach((g,i)=>{g.style.transform=`translateX(${(i-wk)*300}px)`});$('sgt').textContent=WK[wk];$('sgs').textContent=wk<2?'Next week':'Start over'};
+$('sgs').onclick=()=>{wk=(wk+1)%3;sgDraw()};sgDraw();
+/* SUNDAY FUNDAY: everything Abby may need to change is in this block.
+   register: paste the registration link here and it replaces the interest form. */
+const SF={register:'',price:'$150',facts:'Starts February 21, 2027. $150 for all four. Co-ed, limited spots. Love golf, good at it or not.',
+ tracks:[['February 21','Now what?','The first Sunday without football. You could sit on the couch contemplating Monday. Or you could be here.'],
+ ['February 28','Oh, it’s you again','You know people’s names now. You also know who talks to their ball.'],
+ ['March 7','Somebody gets competitive','It happens to the best of us. We’ll love them through it.'],
+ ['March 14','Wait, that’s it?','Daylight saving steals an hour of your sleep. Show up anyway. You’ve got people here now.']]};
+$('sff').textContent=SF.facts;$('sfp').textContent=SF.price;
+{const R=[372,320,268,216],cx=430,cy=470,px=812,py=112,L=520,d=Math.hypot(px-cx,py-cy),base=Math.atan2(cy-py,cx-px);
+ let g='';for(let r=186;r<404;r+=6.5)if(!R.some((x,i)=>i&&Math.abs(r-(x+26))<5))g+=`<circle cx="430" cy="470" r="${r}" stroke-width="1.200" opacity="${(.35+.3*Math.abs(Math.sin(r))).toFixed(2)}"/>`;
+ $('sfg').innerHTML=g+R.map((r,i)=>`<circle data-g="${i}" cx="430" cy="470" r="${r}" stroke="#eab04f" stroke-width="2.500"/>`).join('');
+ $('sfl').innerHTML=SF.tracks.map(t=>`<li><button type="button">${t[0]}<b>${t[1]}</b></button><p>${t[2]}</p></li>`).join('');
+ const bs=[...$('sfl').querySelectorAll('button')],still=matchMedia('(prefers-reduced-motion:reduce)').matches;let turn=0;
+ const play=i=>{bs.forEach((b,j)=>b.setAttribute('aria-pressed',i===j));document.querySelectorAll('[data-g]').forEach((c,j)=>c.style.opacity=i===j?1:0);
+  /* swing the putter so the ball lands on that track */
+  const a=base-Math.acos((d*d+L*L-R[i]**2)/(2*d*L)),x=px+L*Math.cos(a),y=py+L*Math.sin(a);
+  $('sfa').style.transform=`translate(${px}px,${py}px) rotate(${a*180/Math.PI-2.3}deg)`;$('sfb').style.transform=`translate(${x-23*Math.cos(a)*0}px,${y}px)`;
+  if(!still&&$('sfd').animate){$('sfd').animate([{transform:`rotate(${turn}deg)`},{transform:`rotate(${turn+360}deg)`}],{duration:5200,easing:'cubic-bezier(.2,.4,.2,1)'})}};
+ $('sfb').style.transition='transform .8s cubic-bezier(.35,.05,.25,1)';bs.forEach((b,i)=>b.onclick=()=>play(i));play(0)}
+if(SF.register)$('sfr').innerHTML=`<a class="btn" href="${SF.register}">Register for Sunday Funday</a>`;
+else{const TO='murphystrategy@gmail.com',m=()=>`Hi Abby,\n\nI'm interested in Sunday Funday.\n\nName: ${$('sfn1').value.trim()}\nEmail: ${$('sfe').value.trim()}\nMy golf: ${$('sfh').value}\nComing with me: ${$('sfw').value}\n\nAnything else: ${$('sfm').value.trim()}`;
+ const good=()=>{const x=!$('sfn1').value.trim()?['sfn1','Add your name first.']:!/^\S+@\S+\.\S+$/.test($('sfe').value.trim())?['sfe','Add a working email so I can write back.']:0;if(x){$('sft').textContent=x[1];$(x[0]).focus()}return !x};
+ $('sf').addEventListener('submit',e=>e.preventDefault());
+ $('sfz').addEventListener('click',e=>{if(!good())return e.preventDefault();$('sfz').href=`mailto:${TO}?subject=${encodeURIComponent('Sunday Funday: '+$('sfn1').value.trim())}&body=${encodeURIComponent(m())}`;$('sft').textContent=`Hit send in your email app to finish. If it didn't open, copy this and send it to ${TO}.`});
+ $('sfy').onclick=async()=>{if(!good())return;try{await navigator.clipboard.writeText(m());$('sft').textContent=`Copied. Paste it into an email to ${TO} to finish.`}catch{$('sft').textContent=`Copying is blocked here. Email ${TO} directly.`}}}
+/* views: consulting and singles have their own hashes, everything else is the matchmaker homepage. */
+const CON=['consulting','work','proof','abby','talk'];
+const go=()=>{const h=location.hash.slice(1);if(/^singles(-|$)/.test(h))return location.replace('/singles');const v=CON.includes(h)?'vH':/^singles(-|$)/.test(h)?'vS':/^sunday(-|$)/.test(h)?'vF':h==='hiltonhead'||h==='triplist'?'vT':'vL',sw=$(v).hidden;
+ for(const x of['vH','vS','vF','vT','vL'])$(x).hidden=x!==v;$('nH').hidden=v!=='vH';$('nS').hidden=v!=='vS';$('nF').hidden=v!=='vF';$('nL').hidden=['vH','vS','vF'].includes(v);document.body.classList.toggle('sfn',v==='vF');document.body.classList.toggle('sgl',v==='vS');sgState(h);
+ const t=h&&!['consulting','singles','sunday','hiltonhead','main'].includes(h)&&$(h);t?t.scrollIntoView({behavior:sw?'instant':'auto'}):scrollTo({top:0,behavior:'instant'})};
+addEventListener('hashchange',go);go();
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(!a)return;
+ if(a.dataset.l)document.querySelectorAll('[name=lg]').forEach(x=>{if(x.value===a.dataset.l)x.click()});
+ if(a.hash===location.hash){e.preventDefault();go()}});
+/* menu */
+const nav=$('nav'),mb=$('mb'),set=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'};
+mb.onclick=()=>set(!nav.classList.contains('open'));nav.onclick=()=>set(false);
+addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});
+/* matchmaker */
+const W=[['friend','A best friend'],['biz','A business partner'],['love','A love interest'],['any','Surprise me']],PL=[['in','Inside with a drink'],['out','Outside on the grass'],['girls','With the girls']];
+const LG={sun:['Sunday Funday','Sunday Funday League','Apply for Sunday Funday'],sin:['Singles League','Singles League','Apply for Singles'],fnl:['Friday Night Lights','Friday Night Lights','Get on the list'],gp:['Girly Pop Golf']};
+const M={in:{friend:['sun','Nobody is keeping score, so there is plenty of time to talk.','fnl'],biz:['sun','You learn a lot about a person from how they handle a bad shot. Do it over a drink.','fnl'],love:['sin','Everyone here is single, and dating is part of the point. Worst case, you still played golf.','sun'],any:['sun','It is the easiest room to walk into. Come as you are and see who you end up next to.','sin']},
+ out:{friend:['fnl','A coed crowd full of people who never thought of themselves as golfers either.','sun'],biz:['fnl','Nine holes beats a coffee meeting, and this group is anything but stuffy.','sun'],love:['fnl','Coed, social and no country club energy. For now, the league that is only singles plays indoors.','sin'],any:['fnl','Skaters, misfits and a vintage golf shop. You will not be bored.','sun']},
+ girls:{friend:['gp','Mostly beginners, zero judgment, and golf is only half the calendar.','sun'],biz:['gp','A big group of women who show up for each other. Good people to know.','sun'],love:['gp','Start with the girls. They make excellent wing women.','sin'],any:['gp','Unhinged, classy and mostly beginners. Bring an outfit.','sun']}};
+const ball='<circle r="54" fill="#fff"/><path d="M20-50A54 54 0 0 1-8 53 64 64 0 0 0 20-50Z" fill="#d9dfe0"/><g fill="#c6d0d0"><circle cx="-26" cy="16" r="4"/><circle cx="-10" cy="26" r="4"/><circle cx="8" cy="18" r="4"/><circle cx="-24" cy="34" r="4"/></g>';
+const A={friend:[ball+'<path d="M-42-18C-40-58-24-70 0-70S40-58 42-18Z" fill="#f8e750"/><path d="M-42-26C-20-34 20-34 42-26L43-14H-43Z" fill="#d81e5b"/><path d="M-66-4C-52-26 52-26 66-4 44-12-44-12-66-4Z" fill="#f8e750"/>',''],
+ biz:[ball+'<g fill="none" stroke="#0b3324" stroke-width="6"><circle cx="-20" cy="-10" r="15"/><circle cx="20" cy="-10" r="15"/><path d="M-5-10H5"/></g><path d="M-9 34H9L5 46 14 74 0 88-14 74-5 46Z" fill="#14663f"/>','<rect x="-34" y="-22" width="68" height="44" rx="5" fill="#a8714a"/><path d="M-14-22v-10h28v10" fill="none" stroke="#7a4d2e" stroke-width="6"/><path d="M-34-3H34" stroke="#7a4d2e" stroke-width="4"/><rect x="-6" y="-8" width="12" height="11" fill="#f8e750"/>'],
+ love:[ball+'<g fill="#d81e5b"><path d="M-22 6C-48-10-38-32-22-20-6-32 4-10-22 6Z"/><path d="M22 6C-4-10 6-32 22-20 38-32 48-10 22 6Z"/></g>','<path d="M0 30L-26-10H26Z" fill="#fff"/><path d="M0 30L10-10H26Z" fill="#d5e4e0"/><g fill="#d81e5b"><circle cx="-17" cy="-18" r="13"/><circle cx="17" cy="-18" r="13"/><circle cx="0" cy="-30" r="14"/></g><g fill="#a8123f"><circle cx="-17" cy="-18" r="5"/><circle cx="17" cy="-18" r="5"/><circle cx="0" cy="-30" r="5"/></g>'],
+ any:['<circle r="54" fill="#0b3324"/><path d="M-19-14C-19-42 21-42 21-14 21 6 0 4 0 22" fill="none" stroke="#f8e750" stroke-width="12" stroke-linecap="round"/><circle cy="39" r="7" fill="#f8e750"/>','']};
+let who='friend',where='in';
+const cta=k=>k==='sun'?'<a class="btn" href="#sunday">Meet Sunday Funday</a>':k==='sin'?'<a class="btn" href="#singles">Meet the Singles League</a>':k==='gp'?'<a class="btn" href="https://girlypopgolf.com">Visit Girly Pop Golf</a>':`<a class="btn" href="#apply" data-l="${LG[k][1]}">${LG[k][2]}</a>`;
+const draw=mv=>{for(const[id,arr,v]of[['q1',W,who],['q2',PL,where]])[...$(id).children].forEach((b,i)=>b.setAttribute('aria-pressed',arr[i][0]===v));
+ const m=M[where][who],o=m[2];$('res').innerHTML=`<small>Your match</small><h2>${LG[m[0]][0]}</h2><p>${m[1]}</p>${cta(m[0])}<p class="also">Also worth a look: <a href="${{fnl:'#outside',sin:'#singles',sun:'#sunday'}[o]||'#leagues'}">${LG[o][0]}</a></p>`;
+ $('hm').value=W.find(w=>w[0]===who)[1];
+ if(mv){$('pas').innerHTML=A[who][0];$('dash').innerHTML=A[who][1];if(mv===2&&!matchMedia('(prefers-reduced-motion:reduce)').matches)for(const i of['pas','dash'])$(i).animate([{transform:'translate(0,-46px)',opacity:0},{transform:'translate(0,7px)',opacity:1,offset:.7},{transform:'none'}],{duration:380,easing:'ease-out'})}};
+$('hm').innerHTML=W.map(w=>`<option>${w[1]}</option>`).join('');
+for(const[id,arr]of[['q1',W],['q2',PL]]){$(id).innerHTML=arr.map(a=>`<button type="button">${a[1]}</button>`).join('');[...$(id).children].forEach((b,i)=>b.onclick=()=>{if(id==='q1'){who=arr[i][0];draw(2)}else{where=arr[i][0];draw(0)}al()})}
+/* Hilton Head */
+const G=[['None, thanks','You are here for the beach','Pool, beach, dinner, repeat. Nobody will hand you a club.'],['One round','You want to say you did it','One relaxed round with no pressure. A great pick if you are new to golf.'],['Two rounds','You want both','Golf in the morning, vacation by lunch.'],['All of it','Bring the good clubs','You want the premium courses and every tee time I can find.']];
+$('q3').innerHTML=G.map(g=>`<button type="button">${g[0]}</button>`).join('');$('tg').innerHTML=G.map(g=>`<option>${g[0]}</option>`).join('');
+const gp=i=>{[...$('q3').children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j));$('rd').innerHTML=`<h3>${G[i][1]}</h3><p>${G[i][2]}</p>`;$('tg').value=G[i][0]};
+[...$('q3').children].forEach((b,i)=>b.onclick=()=>gp(i));gp(2);
+{const v=$('clip'),b=$('pz');let user=false;const lab=()=>b.textContent=v.paused?'Play':'Pause';v.onplay=v.onpause=lab;b.onclick=()=>{user=true;v.paused?v.play().catch(()=>{}):v.pause()};
+ const quiet=matchMedia('(prefers-reduced-motion:reduce)').matches;const io=new IntersectionObserver(e=>{if(quiet||user)return;e[0].isIntersecting?v.play().catch(()=>{}):v.pause()},{threshold:.35});io.observe(v)}
+const TE='murphystrategy@gmail.com',tmsg=()=>`Hi Abby,\n\nPut me on the Hilton Head list.\n\nName: ${$('tn').value.trim()}\nEmail: ${$('te').value.trim()}\nGolf: ${$('tg').value}\nComing with me: ${$('tw').value}\n\nTiming and wish list: ${$('tm').value.trim()}`;
+const tok=()=>{const m=!$('tn').value.trim()?['tn','Add your name first.']:!/^\S+@\S+\.\S+$/.test($('te').value.trim())?['te','Add a working email so I can write back.']:0;if(m){$('tst').textContent=m[1];$(m[0]).focus()}return !m};
+$('tf').addEventListener('submit',e=>e.preventDefault());
+$('ta').addEventListener('click',e=>{if(!tok())return e.preventDefault();$('ta').href=`mailto:${TE}?subject=${encodeURIComponent('Hilton Head trip list: '+$('tn').value.trim())}&body=${encodeURIComponent(tmsg())}`;$('tst').textContent=`Hit send in your email app to finish. If it didn't open, copy this and send it to ${TE}.`});
+$('tc').onclick=async()=>{if(!tok())return;try{await navigator.clipboard.writeText(tmsg());$('tst').textContent=`Copied. Paste it into an email to ${TE} to finish.`}catch{$('tst').textContent=`Copying is blocked here. Email ${TE} directly.`}};
+/* message */
+const E='murphystrategy@gmail.com';
+const msg=()=>`Hi Abby,\n\nI run: ${$('run').value}\n\nWhat's bugging me:\n${$('bug').value.trim()||'(tell me more here)'}\n\n${$('who').value.trim()}`.trim();
+const link=()=>{$('mail').href=`mailto:${E}?subject=${encodeURIComponent('Golf Collective inquiry')}&body=${encodeURIComponent(msg())}`};
+$('f').addEventListener('input',link);$('f').addEventListener('submit',e=>e.preventDefault());link();
+$('mail').addEventListener('click',()=>{link();$('st').textContent=`If your email app doesn't open, copy the message and send it to ${E}.`});
+const app=()=>`Hi Abby,\n\nI'd like to apply for: ${document.querySelector('[name=lg]:checked').value}\n\nName: ${$('an').value.trim()}\nEmail: ${$('ae').value.trim()}\nPhone: ${$('ap').value.trim()}\nHoping to meet: ${$('hm').value}\nMy golf: ${$('al').value}\nClubs: ${$('ac').value}\n\nAbout me: ${$('aw').value.trim()}`;
+const ok=()=>{const m=!$('an').value.trim()?['an','Add your name first.']:!/^\S+@\S+\.\S+$/.test($('ae').value.trim())?['ae','Add a working email so I can write back.']:0;if(m){$('ast').textContent=m[1];$(m[0]).focus()}return !m};
+const al=()=>{$('am').href=`mailto:${E}?subject=${encodeURIComponent('League application: '+($('an').value.trim()||'new'))}&body=${encodeURIComponent(app())}`};
+$('af').addEventListener('input',al);$('af').addEventListener('submit',e=>e.preventDefault());draw(1);al();
+$('am').addEventListener('click',e=>{al();if(!ok())e.preventDefault();else $('ast').textContent=`Hit send in your email app to finish. If it didn't open, copy your application and send it to ${E}.`});
+$('aq').onclick=async()=>{if(!ok())return;try{await navigator.clipboard.writeText(app());$('ast').textContent=`Copied. Paste it into an email to ${E} to finish.`}catch{$('ast').textContent=`Copying is blocked here. Email ${E} directly.`}};
+$('copy').onclick=async()=>{try{await navigator.clipboard.writeText(msg());$('st').textContent=`Copied. Paste it into an email to ${E}.`}catch{$('st').textContent=`Copying is blocked here. Email ${E} directly.`}};
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b){if(b===!!b){if(b)e.click()}else{e.value=b;for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))}}})})</script>
+</body></html>

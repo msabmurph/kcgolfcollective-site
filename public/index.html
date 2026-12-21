@@ -1,171 +1,187 @@
 <!DOCTYPE html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Singles Golf Social | The Golf Collective</title><meta name="description" content="Find a wingman. Find a date. Maybe a business link. Make it what you want. Only requirement: you’re single and you know golf. Wednesdays at Crossroads Golf KC, starting February 17, 2027."><link rel="canonical" href="https://kcgolfcollective.com/">
-<meta property="og:type" content="website"><meta property="og:url" content="https://kcgolfcollective.com/"><meta property="og:title" content="Singles Golf Social"><meta property="og:description" content="Find a wingman. Find a date. Maybe a business link. Make it what you want. Only requirement: you’re single and you know golf. Wednesdays at Crossroads Golf KC, starting February 17, 2027."><meta property="og:image" content="https://kcgolfcollective.com/img/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#10272a">
+<html lang="en"><head><meta charset="utf-8">
+<title>The KC Golf Collective</title>
+<meta name="description" content="Golf leagues in Kansas City for singles, Sunday Funday, Girly Pop Golf and Friday Night Lights, plus a Hilton Head trip in November 2027.">
 <link rel="icon" href="img/icon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gelasio:ital,wght@0,400;1,400&family=DM+Sans:opsz,wght@9..40,400..800&display=swap">
+<meta name="claude:search" content="A scroll story for a golf league matchmaker. Scrolling moves the visitor down an illustrated golf hole with the Kansas City skyline in the distance, from tee to clubhouse, dawn to night to a sunny beach, with a golf league, a group trip or consulting help at each stop and side dots to jump between them. Visitors can load their own course video or photo to test it as the background.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Caprasimo&family=DM+Sans:opsz,wght@9..40,400..800&display=swap">
 <style>
-/* Plan: the hole is the one loud thing. Its own brand: pond blue leads, rough-green ink, range-ball yellow, and flag pink for action only. Caprasimo headlines, DM Sans body. */
-:root{color-scheme:light;--water:#8fd6f0;--ink:#0b3324;--deep:#072419;--turf:#14663f;--flag:#d81e5b;--yel:#f8e750;--pk:#ffc3da;--paper:#fff}
+:root{color-scheme:light;--ink:#0b3324;--flag:#d81e5b;--yel:#f8e750}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.55 "DM Sans",Arial,sans-serif;overflow-x:clip}
-h1,h2,h3,p,dl,dd,ol{margin:0;padding:0}
-h1,h2,.logo,.lie h3,.card h3,.pickl h3{font-family:Caprasimo,"Archivo Black",Georgia,serif;font-weight:400}
-h1,h2{line-height:1.03;letter-spacing:-.01em;text-wrap:balance}
-h1{font-size:clamp(44px,6.3vw,92px)}h2{font-size:clamp(36px,5.2vw,72px)}
-h3{font-size:21px;font-weight:700;line-height:1.2}
-a{color:inherit;text-underline-offset:4px}
-.in{width:min(1240px,100%);margin:auto;padding:clamp(60px,8vw,116px) clamp(18px,4vw,48px)}
-.btn{display:inline-flex;align-items:center;min-height:50px;padding:0 24px;background:var(--flag);color:#fff;border:0;border-radius:4px;font:700 17px "DM Sans",Arial,sans-serif;text-decoration:none;cursor:pointer}
+html{scroll-behavior:smooth;background:#8fd6f0}
+body{margin:0;color:var(--ink);font:400 18px/1.5 "DM Sans",Arial,sans-serif;overflow-x:clip}
+h1,h2,p{margin:0}h1,h2,.logo{font-family:Caprasimo,"Archivo Black",Georgia,serif;font-weight:400;line-height:1.02;text-wrap:balance}
+#cv,#own{position:fixed;inset:0;width:100%;height:100%}
+#own{object-fit:cover;display:none;transform-origin:50% 60%}
+.own #own.on{display:block}.own #cv,.own #pt{display:none}
+.own::before{content:"";position:fixed;inset:0;z-index:1;background:linear-gradient(#04140edd,#04140e88 50%,#04140e00 78%)}
+#pt{position:fixed;inset:0;z-index:1;pointer-events:none;opacity:.5}
+header{position:fixed;inset:0 0 auto;z-index:4;text-align:center;padding:20px 70px;pointer-events:none}
+.logo{font-size:23px;color:inherit;text-decoration:none;pointer-events:auto}
+main{position:relative;z-index:2}
+section{height:230vh}
+.st{position:sticky;top:0;height:100vh;height:100svh;padding:clamp(84px,13vh,132px) clamp(20px,7vw,110px) 0;display:flex;flex-direction:column;align-items:center;text-align:center}
+h1{font-size:clamp(42px,6vw,88px);max-width:12em}h2{font-size:clamp(42px,6vw,84px)}
+.st p{margin-top:14px;max-width:31em;font-size:clamp(18px,1.55vw,22px);line-height:1.42}
+.st .w{font-weight:700;margin:0 0 6px;font-size:17px}
+.btn{display:inline-flex;align-items:center;min-height:50px;margin-top:20px;padding:0 24px;border-radius:4px;background:var(--flag);color:#fff;font-weight:700;text-decoration:none}
 .btn:hover{background:#a8123f}
-:focus-visible{outline:3px solid #fff;outline-offset:2px;box-shadow:0 0 0 6px var(--ink)}
-.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:9;background:#fff;padding:12px}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
-</style></head><body class="sgl"><a class="skip" href="#main">Skip to content</a>
-<style>
-header{position:sticky;top:0;z-index:5;background:var(--ink);color:#fff}
-header>div{display:flex;align-items:center;gap:28px;height:68px;padding:0 clamp(18px,4vw,48px)}
-.logo{margin-right:auto;text-decoration:none;line-height:1.1;font-size:21px}
-.logo small{display:block;font:400 14px "DM Sans",Arial,sans-serif;margin-top:3px;color:var(--water)}
-nav{display:flex}nav span{display:flex;gap:28px}nav a{text-decoration:none;padding:12px 0}nav a:hover{text-decoration:underline}
-#mb{display:none}
-@media(max-width:1080px){
- #mb{display:block;background:none;border:1.5px solid var(--water);border-radius:4px;color:#fff;font:600 16px "DM Sans",Arial,sans-serif;min-height:44px;padding:0 16px}
- nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--ink);flex-direction:column;gap:0;padding:4px 18px 20px}
- nav.open{display:flex}nav span{flex-direction:column;gap:0}nav a{font-size:22px;font-weight:700;padding:13px 0;border-top:1px solid #ffffff2e}
-}
-</style>
-<header><div>
- <a class="logo" href="#main">The Golf Collective<small>by Murphy Strategy</small></a>
- <button id="mb" aria-expanded="false" aria-controls="nav">Menu</button>
- <nav id="nav"><span id="nS"><a href="#singles-how">How it works</a><a href="#singles-who">Who can play</a><a href="#singles-venue">Venue</a><a href="#singles-faq">FAQ</a></span></nav>
-</div></header><style>footer{color:#fff}footer .in{padding-block:30px;display:flex;flex-wrap:wrap;gap:8px 32px;justify-content:space-between;font-size:15px}[hidden]{display:none!important}</style><main id="main"><div id="vS">
-<style>
-/* The yardage book look: deep green, contour lines, one fairway. */
-#vS,body.sgl{--dk:#19393a;--dkr:#10272a;--gold:#c6ae6d;--hi:#d8c284;--bone:#f3efe1;--sage:#a9c7b1;--sf:Gelasio,Georgia,"Times New Roman",serif;--sn:"DM Sans",Arial,sans-serif}
-body.sgl{background:var(--dkr)}
-.sgl header{background:var(--dkr);border-bottom:1px solid #c6ae6d4d}.sgl header>div{height:76px}.sgl .logo{font-family:var(--sf);color:var(--bone)}.sgl .logo small{color:var(--sage)}.sgl nav{font-size:16px}.sgl #mb{border-color:var(--gold);border-radius:99px}
-@media(max-width:1080px){.sgl nav{top:76px;background:var(--dkr)}.sgl nav a{font:400 23px var(--sf)}}
-.sgl footer{background:#0b1d1f}
-#vS{color:var(--bone);font:400 18px/1.65 var(--sn);background:radial-gradient(900px 700px at 75% 4%,#2b5c54,#0000),radial-gradient(1000px 900px at 15% 32%,#23504b,#0000),radial-gradient(1000px 900px at 85% 62%,#23504b,#0000),radial-gradient(900px 800px at 20% 88%,#21494600,#0000),#17353700}
-#vS{background-color:#173537}
-#vS h1,#vS h2,#vS h3,#vS dt{font-family:var(--sf);font-weight:400;letter-spacing:-.012em;text-wrap:balance}
-#vS h1,#vS h2{color:var(--hi)}#vS h2{font-size:clamp(36px,4.4vw,64px);line-height:1.07}
-#vS p{text-wrap:pretty}
-#vS .btn,#vS .wait{font:600 18px var(--sn);border-radius:99px;min-height:56px;padding:0 32px}
-#vS .btn{background:var(--gold);color:#122a2b}#vS .btn:hover{background:#e2cf95}
-#vS .wait{display:inline-flex;align-items:center;border:1px solid var(--gold);color:var(--hi)}
-#vS .cta small{display:block;margin-top:16px;font-size:16px;line-height:1.55;max-width:31em;color:var(--sage)}
-#vS .in{padding-block:clamp(64px,8vw,124px)}
-.map{background:url(img/contours.webp) 50% 0/1600px}
-#sgp{background:var(--gold);color:#122a2b;padding:10px 18px;text-align:center;font-weight:700}
-.h1{position:relative;overflow:hidden}.h1 .tx{position:relative;z-index:2;width:min(1240px,100%);margin:auto;padding:clamp(34px,5vw,72px) clamp(18px,4vw,48px) clamp(60px,9vw,150px)}
-.h1 .tx>div{width:min(600px,100%)}
-#vS h1{font-size:clamp(50px,6vw,92px);line-height:1}
-.h1 .at{font:italic 400 clamp(20px,1.8vw,26px)/1.3 var(--sf);color:var(--sage);margin-top:14px}
-.h1 .big{font:400 clamp(26px,2.5vw,37px)/1.25 var(--sf);margin-top:28px}.h1 .big span{display:block;color:var(--hi)}
-.h1 .req{margin:18px 0 28px;font-size:19px}
-.h1 .sc{position:absolute;left:0;right:0;bottom:0}.h1 .run{display:block;width:100%;height:auto}.h1 .sky{position:absolute;right:4%;width:min(50%,calc(96% - 600px));bottom:100%;overflow:visible}
-.fork{display:block;width:100%;height:auto;margin-top:-1px}
-.pin g{transition:transform .35s;transform-origin:0 0}
-.ends{width:100%;display:grid;grid-template-columns:repeat(3,1fr);text-align:center;padding:30px 0 clamp(56px,7vw,104px)}
-.ends>div{padding:0 clamp(20px,3.200vw,54px)}#vS .ends h2{font-size:clamp(30px,3.1vw,46px)}.ends p{margin-top:12px}
-#vS .mk{text-align:center;font:italic 400 clamp(26px,3vw,42px)/1.3 var(--sf);color:var(--hi);padding:0 18px clamp(64px,8vw,112px)}
-.rq{background:#10272ae6;border-block:1px solid #c6ae6d59;text-align:center}#vS .rq h2{font-size:clamp(38px,5.6vw,82px);max-width:14em;margin:auto}
-.rq p{max-width:38em;margin:24px auto 0}.rq p+p{margin-top:14px;color:var(--sage)}
-.fx dl{width:min(1240px,100%);margin:auto;padding:clamp(20px,2.6vw,34px) clamp(18px,4vw,48px);display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:20px 28px}
-.fx dt{font-style:italic;font-size:17px;color:var(--sage)}.fx dd{font:400 21px/1.35 var(--sf)}
-.cu .in{text-align:center}#vS .cu li,.cu b,#vS .rq p{text-wrap:balance}.cu p{margin-top:14px}.cu ul{list-style:none;margin:clamp(28px,3.6vw,52px) 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr)}.cu li{padding:6px clamp(18px,3vw,44px);border-left:1px solid #c6ae6d59}.cu li:first-child{border:0}.cu b{display:block;font:400 clamp(23px,2vw,29px)/1.2 var(--sf);color:var(--hi);margin-bottom:8px}
-.fx{border-top:1px solid #c6ae6d59}
-.pr{display:grid;grid-template-columns:.85fr 1.15fr;gap:28px clamp(36px,7vw,112px)}
-.ho ol{list-style:none}.ho li{padding:24px 0;border-top:1px solid #c6ae6d59}.ho li:first-child{border:0;padding-top:4px}.ho li h3{font-size:clamp(24px,2vw,29px)}.ho li p{margin-top:6px;max-width:36em}
-.sw{margin-top:32px;max-width:400px}.sw svg{display:block;width:100%;height:auto}.sw p{min-height:3.1em;margin:12px 0 14px;font:italic 400 20px/1.4 var(--sf)}.sw [data-m]{transition:transform 1s cubic-bezier(.4,.1,.2,1)}
-.sw button{min-height:46px;padding:0 24px;border:1px solid var(--gold);border-radius:99px;background:none;color:var(--hi);font:600 16px var(--sn);cursor:pointer}.sw button:hover{background:var(--gold);color:#122a2b}
-.wh{background:#10272ae6;border-block:1px solid #c6ae6d59}.wh .open{font:400 clamp(28px,3.7vw,54px)/1.2 var(--sf);color:var(--hi);max-width:21em;text-wrap:balance}.wh .r{max-width:40em;margin-top:24px}.wh .yes{font:italic 400 clamp(32px,3.6vw,50px)/1 var(--sf);color:var(--hi);margin-top:26px}
-.vn2 address{font:italic 400 22px/1.45 var(--sf);color:var(--sage);margin-top:16px}.vn2 ul{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:2px 30px}.vn2 a{display:inline-flex;align-items:center;min-height:44px;color:var(--hi);text-decoration-thickness:1px}
-.qa .in{padding-top:0!important}.qa dl{margin-top:clamp(24px,3vw,44px)}.qa dl div{display:grid;grid-template-columns:.85fr 1.15fr;gap:6px clamp(36px,7vw,112px);padding:22px 0;border-top:1px solid #c6ae6d59}.qa dt{font-size:clamp(21px,1.700vw,25px);line-height:1.3}.qa dd{max-width:38em}
-.go2{text-align:center;background:#10272ae6;border-block:1px solid #c6ae6d59}.go2 p{margin:16px auto 28px;max-width:30em}#vS .go2 h2{font-size:clamp(42px,6vw,86px)}
-.me .in{display:grid;grid-template-columns:minmax(0,380px) 1fr;gap:clamp(28px,6vw,96px);align-items:center}.me figure{margin:0}.me img{display:block;width:100%;height:auto;border:1px solid var(--gold);padding:8px;filter:saturate(.85)}.me figcaption{font-size:15px;color:var(--sage);margin-top:10px}.me p{margin-top:18px;max-width:34em}.me .by{font-size:16px;color:var(--sage)}
-#vS :focus-visible,.sgl header :focus-visible{outline:2px solid var(--gold);outline-offset:4px;box-shadow:none}
-@media(hover:hover){.fork .pin:hover>g{transform:rotate(-5deg)}}
-@media(max-width:820px){
- .pr,.qa dl div,.me .in{grid-template-columns:1fr}.me figure{max-width:340px}
- .h1 .tx{padding-bottom:26px}.h1 .sc{position:static}.h1 .sky{position:static;display:block;width:calc(100% - 36px);margin:0 18px;height:auto}.h1 .run,.fork{display:none}
- .cu ul{grid-template-columns:1fr}.cu li{border-left:0;border-top:1px solid #c6ae6d59;padding:20px 0}
- .ends{position:relative;display:block;text-align:left;padding:34px 18px 20px 104px}
- .ends::before{content:"";position:absolute;left:26px;top:0;bottom:18px;width:48px;border:1.500px solid var(--gold);border-top:0;border-radius:0 0 26px 26px;background:repeating-linear-gradient(#f3efe1 0 10px,#0000 10px 21px) 50% 0/2px 100% no-repeat,#255549}
- .ends>div{position:relative;padding:0 0 38px}.ends>div::before{content:"";position:absolute;left:-63px;top:10px;width:18px;height:18px;border-radius:50%;background:var(--gold);border:2px solid var(--bone);box-shadow:0 0 0 7px #c6ae6d40}
-}
-@media(max-width:560px){.fx dl{grid-template-columns:1fr 1fr}.fx dd{font-size:18px}}
-</style>
-<p id="sgp" hidden></p>
-<div class="map">
-<section class="h1"><div class="tx"><div>
- <h1>Singles Golf Social</h1><p class="at">at Crossroads Golf KC, Wednesdays starting Feb 17</p>
- <p class="big">Find a wingman. Find a date. Maybe a business link. <span>Make it what you want.</span></p>
- <p class="req">Only requirement: you’re single and you know golf.</p>
- <div class="cta" data-cta="Spots are limited this first season. The survey helps me put the group together, and I’ll email you about next steps."></div></div></div>
- <div class="sc"><svg class="sky" aria-hidden="true" viewBox="0 -10 820 210" fill="none" stroke="#f3efe1"><g stroke-width="1" opacity=".22"><path d="M132 200C126 172 134 146 170 128M144 200C138 172 146 146 170 128M155 200C149 172 157 146 170 128M184 200C178 172 186 146 222 128M196 200C190 172 198 146 222 128M207 200C201 172 209 146 222 128M252.8 200V135M259.6 200V135M266.4 200V135M273.2 200V135M292.0 200V97M298.0 200V97M304.0 200V97M310.0 200V97M329.6 200V121M337.2 200V121M344.8 200V121M352.4 200V121M426.8 200V107M433.6 200V107M440.4 200V107M447.2 200V107M527.2 200V117M534.4 200V117M541.6 200V117M548.8 200V117M620.0 200V137M628.0 200V137M636.0 200V137M644.0 200V137M658.0 200V111M664.0 200V111M670.0 200V111M676.0 200V111M375 200V62M388 200V62M472 200V40M484 200V40M496 200V40M573 200V100M586 200V100M599 200V100"/></g><path d="M24 200L30 66H46L52 200M27 66H49M31 60H45M120 200C118 158 134 134 170 128 162 152 162 178 168 200M172 200C170 158 186 134 222 128 214 152 214 178 220 200M246 200V126H280V200M286 200V88H316V200M322 200V112H360V200M420 200V98H454V200M520 200V108H556V200M612 200V128H652V200M652 200V102H682V200M364 200V56L400 40V200M460 200V34L468 22 484 8 500 22 508 34V200M484 8V-6M560 200V96H566V66H573V44H580V26H586V6M586 26H592V44H599V66H606V96H612V200M706 200V92H713V200M700 90H719M703 85H716M709.5 85V72M734 200V92H741V200M728 90H747M731 85H744M737.5 85V72M762 200V92H769V200M756 90H775M759 85H772M765.5 85V72M790 200V92H797V200M784 90H803M787 85H800M793.5 85V72" stroke-width="1.300" opacity=".72"/><path d="M-40 200H1000" stroke="#c6ae6d" stroke-width="1.200"/></svg><svg class="run" viewBox="0 0 1440 560" aria-hidden="true"><path d="M1034 0C1030 120 1064 170 1010 262 950 366 672 380 672 560H768C768 440 1070 420 1110 270 1134 170 1052 100 1046 0Z" fill="#255549"/><path d="M1034 0C1030 120 1064 170 1010 262 950 366 672 380 672 560M768 560C768 440 1070 420 1110 270 1134 170 1052 100 1046 0" fill="none" stroke="#c6ae6d" stroke-width="1.800"/><path d="M1026 0C1018 120 1046 164 992 252 934 344 652 366 652 560M788 560C788 452 1092 430 1130 274 1152 172 1062 100 1054 0" fill="none" stroke="#c6ae6d" stroke-opacity=".4"/><path d="M1040 30C1044 130 1100 176 1058 268 1000 388 720 410 720 560" fill="none" stroke="#f3efe1" stroke-width="2" stroke-dasharray="11 12"/></svg></div></section>
-<section aria-label="What you might find"><svg class="fork" viewBox="0 0 1440 402" aria-hidden="true"><g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M720-20V30C720 220 240 130 240 330M720-20V330M720-20V30C720 220 1200 130 1200 330" stroke="#c6ae6d" stroke-opacity=".4" stroke-width="136"/><path d="M720-20V30C720 220 240 130 240 330M720-20V330M720-20V30C720 220 1200 130 1200 330" stroke="#19393a" stroke-width="134"/><path d="M720-20V30C720 220 240 130 240 330M720-20V330M720-20V30C720 220 1200 130 1200 330" stroke="#c6ae6d" stroke-width="99"/><path d="M720-20V30C720 220 240 130 240 330M720-20V330M720-20V30C720 220 1200 130 1200 330" stroke="#255549" stroke-width="96"/><path d="M720-20V30C720 220 240 130 240 330M720-20V330M720-20V30C720 220 1200 130 1200 330" stroke="#f3efe1" stroke-width="2" stroke-dasharray="11 12" stroke-linecap="butt"/></g><g class="pin" transform="translate(240 330)"><ellipse rx="60" ry="19" fill="#3f8a6b" stroke="#c6ae6d" stroke-width="1.500"/><ellipse rx="7" ry="2.500" fill="#0f2628"/><g><path d="M0 0V-124" stroke="#f3efe1" stroke-width="2.500"/><path d="M1-123C20-131 31-117 54-123 47-113 48-105 55-96 34-91 22-104 1-97Z" fill="#c6ae6d"/></g></g><g class="pin" transform="translate(720 330)"><ellipse rx="60" ry="19" fill="#3f8a6b" stroke="#c6ae6d" stroke-width="1.500"/><ellipse rx="7" ry="2.500" fill="#0f2628"/><g><path d="M0 0V-124" stroke="#f3efe1" stroke-width="2.500"/><path d="M1-123C20-131 31-117 54-123 47-113 48-105 55-96 34-91 22-104 1-97Z" fill="#c6ae6d"/></g></g><g class="pin" transform="translate(1200 330)"><ellipse rx="60" ry="19" fill="#3f8a6b" stroke="#c6ae6d" stroke-width="1.500"/><ellipse rx="7" ry="2.500" fill="#0f2628"/><g><path d="M0 0V-124" stroke="#f3efe1" stroke-width="2.500"/><path d="M1-123C20-131 31-117 54-123 47-113 48-105 55-96 34-91 22-104 1-97Z" fill="#c6ae6d"/></g></g></svg>
- <div class="ends"><div><h2>Find a wingman</h2><p>Someone who’ll make the introduction, grab a drink with you and text you about a Sunday tee time.</p></div>
- <div><h2>Find a date</h2><p>There’s always something to talk about. What club will you defend until you die? Can you actually putt? By then, you’ve forgotten you were nervous.</p></div>
- <div><h2>Maybe a business link</h2><p>One of the best business educations I ever got came from a CEO who talked shop with me on the golf course.</p></div></div>
- <p class="mk">Or all three. It’s your season.</p></section>
-<section class="rq" id="singles-who"><div class="in"><h2>You’re single and you know golf. That’s it.</h2>
- <p>You can shoot 120. You just know the lingo, like what a handicap is, and you can play your own ball and keep pace without a coach. We won’t be using handicaps in this league.</p>
- <p>Got single friends? Join together and you can start the first week together. I can’t promise you’ll stay together after that.</p></div></section>
-<section class="cu"><div class="in"><h2>The first season is curated.</h2><p>I’m putting this group together on purpose, with spots split evenly between women and men. Here’s what I look at.</p>
- <ul><li><b>Age groups</b>So you’re playing with people at a similar point in life.</li><li><b>Interests</b>So there’s something to talk about between shots.</li><li><b>How much golf you like to play</b>Once a month or every chance you get.</li></ul></div></section>
-<section class="fx" aria-label="First season at a glance"><dl id="sgx"></dl></section>
-<section class="ho" id="singles-how"><div class="in pr"><div><h2>How it works</h2>
- <div class="sw"><svg viewBox="0 0 400 270" role="img" aria-label="A bay with you and three golfers. Each week the other three change."><defs><clipPath id="bay"><circle cx="200" cy="132" r="126"/></clipPath></defs><circle cx="200" cy="132" r="126" fill="#255549" stroke="#c6ae6d" stroke-width="1.500"/><g id="sgm" clip-path="url(#bay)"></g></svg>
- <p id="sgt" role="status"></p><button id="sgs" type="button"></button></div></div><ol>
- <li><h3>Tell me about you.</h3><p>Where you live, how you golf, and what you’re hoping to find. Are you the spontaneous flight, or twelve hours perfecting a brisket?</p></li>
- <li><h3>Watch your inbox.</h3><p>I’ll email you myself. If I offer you a spot, you’ll get the schedule, price and registration details before you decide.</p></li>
- <li><h3>Meet three new people every week.</h3><p>Each week you play with three new people. I set the foursomes, and we kick off with a quick icebreaker.</p></li>
- <li><h3>Come early if you want.</h3><p>I’m planning an optional happy hour in the lounge about an hour before play.</p></li></ol></div></section>
-<section class="wh"><div class="in"><p class="open">Every long-term relationship I’ve had that really worked was with someone I could golf with.</p>
- <p class="r">Dating is a wild animal. Golf gives us something to talk about while we figure it out. If your type is Paige Spiranac or Bryson DeChambeau, the odds may be a little tight in any given foursome. But you could leave with a tournament plus-one, a crew for a golf trip, or someone who’ll hype you up off the course, too.</p><p class="yes">Hell yes.</p></div></section>
-<section class="vn2" id="singles-venue"><div class="in pr"><div><h2>Crossroads Golf KC</h2><address>1656 Washington St, Suite 100<br>Kansas City, MO 64108</address></div>
- <div><p>Trackman simulators, so we can play through the winter. A bar and lounge, so nobody has to leave after. They serve craft cocktails, local beer, wine and shareable bites, and there’s free street parking on Washington and nearby.</p>
- <ul><li><a href="https://www.crossroadsgolfkc.com/">Visit the venue</a></li><li><a href="https://www.crossroadsgolfkc.com/contact">Directions and parking</a></li><li><a href="https://www.crossroadsgolfkc.com/bar-lounge">Food and drinks</a></li></ul></div></div></section>
-<section class="qa" id="singles-faq"><div class="in"><h2>Good questions</h2><dl>
- <div><dt>Can I come solo?</dt><dd>Absolutely. I set the foursomes, so you’ll never be standing around looking for a group.</dd></div>
- <div><dt>Can I play with my friends?</dt><dd>If you join together, you can start the first week together. After that I can’t promise it, because the point is three new people each week. Everyone needs to be single and fill out their own survey.</dd></div>
- <div><dt>Do I have to be looking for a date?</dt><dd>No. You do have to be single. A wingman, a golf buddy or a good contact makes for a great season, too.</dd></div>
- <div><dt>When do we play, and how much is it?</dt><dd>Five Wednesday evenings: February 17 and 24, and March 3, 10 and 17, 2027. It’s $200 per person for all five weeks. You’ll get the start time and registration details with your offer.</dd></div>
- <div><dt>Does the survey hold my spot?</dt><dd>Not yet. Your spot is confirmed when you accept my offer and finish registering.</dd></div>
- <div><dt>Who sees my answers?</dt><dd>Me. There’s a short dating section that helps me make better pairings, and it stays private.</dd></div>
- <div><dt>What if my age group isn’t picked this time?</dt><dd>Adults of all ages are welcome to apply, and I’ll group the first season by age once I see who’s in. If yours isn’t picked for Winter 2027, I’ll keep your information for the next league. You can opt out then if you’re no longer interested, or no longer single (go you!).</dd></div>
- <div><dt>Will there be an outdoor season?</dt><dd>I’m thinking about it. Tell me in the survey if you’d be in.</dd></div></dl></div></section>
-<section class="go2"><div class="in"><h2>So, are you in?</h2><p>Tell me a little about yourself and what would make this a great season for you.</p><div class="cta" data-cta=""></div></div></section>
-<section class="me"><div class="in"><figure><img src="img/hh-abby.jpg" width="534" height="737" loading="lazy" alt="Abby Murphy smiling beside her big black and white dog, Muzzie"><figcaption>Muzzie and me at the RBC Heritage. We were there as fans, not sponsors.</figcaption></figure>
- <div><h2>Hi, I’m Abby.</h2><p>I’ve spent 18+ years in business strategy, analytics and operations. I’m based in Kansas City, and I’m happiest when a league feels like a social club worth joining.</p><p>I read every survey myself, and I build every foursome on purpose.</p><p class="by">Organized by The Golf Collective by Murphy Strategy<br>Hosted at Crossroads Golf KC</p></div></div></section>
-</div></div>
-</main><footer><div class="in"><span>The Golf Collective by Murphy Strategy</span><span>Kansas City, Missouri</span><span>© 2026 Abby Murphy</span></div></footer>
+.n,body.dark header,body.own section,body.own header{color:#fff}
+#dots{position:fixed;right:clamp(8px,1.6vw,26px);top:50%;translate:0 -50%;z-index:5;display:grid;justify-items:end}
+#dots a{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 8px;color:var(--ink);text-decoration:none;font-weight:700;font-size:15px}
+#dots a::after{content:"";width:13px;height:13px;border:2.5px solid currentColor;border-radius:50%}
+#dots a[aria-current]::after{background:currentColor;height:26px;border-radius:9px}
+#dots span{opacity:0;background:#fff;color:var(--ink);padding:4px 9px;border-radius:3px}#dots a:hover span,#dots a:focus-visible span,#dots a[aria-current] span{opacity:1}
+.dark #dots a,.own #dots a{color:#fff}
+#try{position:fixed;left:14px;bottom:14px;z-index:5;display:flex;flex-wrap:wrap;gap:8px;align-items:center;max-width:calc(100vw - 28px)}
+#try label,#try button{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border:0;border-radius:4px;background:#fff;color:var(--ink);font:700 15px "DM Sans",Arial,sans-serif;cursor:pointer}
+#try input{position:absolute;opacity:0;width:1px;height:1px}#try input:focus-visible+span{outline:3px solid var(--flag);outline-offset:6px}
+#msg{background:var(--ink);color:#fff;padding:9px 13px;border-radius:4px;font-size:15px}#msg:empty{display:none}
+:focus-visible{outline:3px solid var(--flag);outline-offset:3px}[hidden]{display:none!important}
+@media(max-width:700px){#dots span{display:none}#dots a{min-height:38px}.st{padding-left:20px;padding-right:38px;padding-top:82px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+#try{display:none!important}
+</style></head>
+<body>
+<canvas id="cv" aria-hidden="true"></canvas><video id="own" muted playsinline preload="auto"></video><img id="pic" alt="" hidden>
+<div id="pt"></div><header><a class="logo" href="#tee">The KC Golf Collective</a></header>
+<main>
+<section id="tee" data-n="First tee"><div class="st"><h1>Your people are out here somewhere.</h1><p>Four leagues, one beach trip, one very organized matchmaker. Scroll and I'll walk you there.</p></div></section>
+<section id="singles" data-n="Singles League"><div class="st"><h2>Singles League</h2><p>Meet a new wingman for tournament season.<br>Meet someone worth asking on a date.<br>Icebreakers come preloaded: what’s your favorite Kansas City course?</p><a class="btn" href="/singles">Meet the Singles League</a></div></section>
+<section id="sunday" data-n="Sunday Funday"><div class="st"><h2>Sunday Funday</h2><p>Football’s over. Your Sundays don’t have to be. Cocktails, friends and four Sundays of golf, so you roll into spring warmed up and ready to rock ’n’ roll.</p><a class="btn" href="/club#sunday">Save me a spot</a></div></section>
+<section id="girlypop" data-n="Girly Pop"><div class="st"><h2>Girly Pop Golf</h2><p>Why wait for golf weather? The golf keeps going at yoga, wineries and simulators all over the city. Meet your new best friends before it warms up.</p><a class="btn" href="https://girlypopgolf.com">Meet the girls</a></div></section>
+<section id="friday" data-n="Friday Night Lights" class="n"><div class="st"><h2>Friday Night Lights</h2><p>Skaters, misfits and anyone who assumed golf wasn't for them. With Mulligan's Country Club, which is not a country club.</p><a class="btn" href="/club#apply">Get on the list</a></div></section>
+<section id="hiltonhead" data-n="Hilton Head"><div class="st"><h2>Take the league to Hilton Head.</h2><p>November 2027. Golf if you want it, beach if you don’t. I plan it, you pack.<br><b>League members get first dibs.</b></p><a class="btn" href="/club#hiltonhead">See the trip</a></div></section>
+<section id="hire" data-n="Hire me"><div class="st"><h2>Run a course? Hire me.</h2><p>I'm Abby. I bring 18+ years of strategy, analytics and operations to golf. Give me the headache everyone has learned to live with.</p><a class="btn" href="/club#consulting">See how I work</a></div></section>
+</main>
+<nav id="dots" aria-label="Stops on the course"></nav>
+<div id="try"><label><input type="file" id="file" accept="video/*,image/*"><span>Try my own video or photo</span></label><button id="undo" hidden>Back to the drawing</button><span id="msg" role="status"></span></div>
 <script>
-{const $=i=>document.getElementById(i);
-/* SINGLES GOLF SOCIAL: everything Abby may need to change is in this block. Leave a value as '' to hide it.
-   status: 'open', 'soon' or 'closed'. Preview the others at #singles-soon and #singles-closed. */
-const SG={status:'open',
- form:'https://docs.google.com/forms/d/e/1FAIpQLSe1AWeM0ROUx4dohqESEgNp4Xw2ikyXJoPslsGROVC0LN7gpw/viewform',
- season:'Wednesday evenings, Feb 17 to Mar 17, 2027',start:'',early:'Optional, about an hour before play',capacity:'Limited, split evenly between women and men',price:'$200 per person for all five weeks',deadline:'',contact:''};
-$('sgx').innerHTML=[['When',SG.season],['Play starts',SG.start],['Happy hour',SG.early],['Spots',SG.capacity],['Price',SG.price],['Apply by',SG.deadline],['Questions',SG.contact]].filter(r=>r[1]).map(r=>`<div><dt>${r[0]}</dt><dd>${r[1]}</dd></div>`).join('');
-let sgNow='';
-const sgState=h=>{const p=/^singles-(open|soon|closed)$/.exec(h);if(p)sgNow=p[1];const s=sgNow||SG.status;
- $('sgp').hidden=s===SG.status;$('sgp').textContent=`Preview only: this is how the page looks when applications are ${s==='soon'?'opening soon':s}.`;
- document.querySelectorAll('[data-cta]').forEach(e=>{const x=e.dataset.cta,n=s==='open'?x:!x?'':s==='soon'?'I\'m finishing the first-season survey. Check back here to take it.':'If you already applied, watch your inbox. I\'ll email you about next steps.';
-  e.innerHTML=(s==='open'?`<a class="btn" href="${SG.form}">Take the first-season survey</a>`:`<span class="wait">${s==='soon'?'Survey opens soon':'First-season applications are closed'}</span>`)+(n?`<small>${n}</small>`:'')})};
-/* you stay, the other three change each week */
-const WK=['First week: you and three new people.','Next week: three more new people.','Week after that: three more.'];let wk=0;
-const SP=[[148,84],[252,84],[148,180],[252,180]];
-$('sgm').innerHTML=[0,1,2].map(w=>`<g data-m="${w}">${SP.slice(1).map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="31" fill="${['#c6ae6d','#a9c7b1','#e39a86'][w]}"/>`).join('')}</g>`).join('')+'<circle cx="148" cy="84" r="31" fill="#f3efe1"/><text x="148" y="91" text-anchor="middle" font-family="Gelasio,Georgia,serif" font-size="20" fill="#122a2b">You</text>';
-const sgDraw=()=>{document.querySelectorAll('[data-m]').forEach((g,i)=>{g.style.transform=`translateX(${(i-wk)*300}px)`});$('sgt').textContent=WK[wk];$('sgs').textContent=wk<2?'Next week':'Start over'};
-$('sgs').onclick=()=>{wk=(wk+1)%3;sgDraw()};sgDraw();
-
-const go=()=>sgState(location.hash.slice(1));addEventListener('hashchange',go);go();
-const nav=$('nav'),mb=$('mb'),set=o=>{nav.classList.toggle('open',o);mb.setAttribute('aria-expanded',o);mb.textContent=o?'Close':'Menu'};
-mb.onclick=()=>set(!nav.classList.contains('open'));nav.onclick=()=>set(false);addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});}
+{
+const ART={"drink": "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" width=\"700\" height=\"760\" viewBox=\"110 10 350 380\">\n  \u003cellipse cx=\"290\" cy=\"374\" rx=\"120\" ry=\"12\" fill=\"#ee8db3\"/>\n  \u003cpath d=\"M272 236h16v112h-16Z\" fill=\"#fff\"/>\u003cpath d=\"M282 236h6v112h-6Z\" fill=\"#f3c9d8\"/>\n  \u003cpath d=\"M206 366c6-16 44-22 74-22s68 6 74 22c-20 8-128 8-148 0Z\" fill=\"#fff\"/>\n  \u003cpath d=\"M120 96H440C436 190 370 246 280 246S124 190 120 96Z\" fill=\"#fff\" opacity=\".75\"/>\n  \u003cpath d=\"M138 134H422C408 196 352 230 280 230S152 196 138 134Z\" fill=\"#d81e5b\"/>\u003cpath d=\"M342 134H422C408 196 352 230 280 230 320 214 344 180 342 134Z\" fill=\"#a8123f\"/>\n  \u003cellipse cx=\"280\" cy=\"134\" rx=\"142\" ry=\"17\" fill=\"#f0588a\"/>\n  \u003cpath d=\"M196 158L384 22\" stroke=\"#0b3324\" stroke-width=\"7\" stroke-linecap=\"round\"/>\u003cpath d=\"M384 22c26-6 34 16 64 14-10 12-12 22-4 36-26 4-34-14-58-12Z\" fill=\"#17593c\"/>\n  \u003ccircle cx=\"276\" cy=\"102\" r=\"40\" fill=\"#fff\"/>\u003cpath d=\"M292 65a40 40 0 0 1-22 77 46 46 0 0 0 22-77Z\" fill=\"#dcd3d6\"/>\u003cg fill=\"#d5cbce\">\u003ccircle cx=\"258\" cy=\"88\" r=\"4\"/>\u003ccircle cx=\"274\" cy=\"82\" r=\"4\"/>\u003ccircle cx=\"254\" cy=\"104\" r=\"4\"/>\u003ccircle cx=\"270\" cy=\"98\" r=\"4\"/>\u003ccircle cx=\"262\" cy=\"118\" r=\"4\"/>\u003c/g>\n \u003c/svg>", "board": "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" width=\"1040\" height=\"584\" viewBox=\"20 50 520 292\">\n  \u003cellipse cx=\"290\" cy=\"322\" rx=\"236\" ry=\"16\" fill=\"#0f4530\"/>\n  \u003cg transform=\"rotate(-6 280 240)\">\n   \u003cpath d=\"M150 262h60l-10 26h-40ZM350 262h60l-10 26h-40Z\" fill=\"#c9ced0\"/>\n   \u003cg fill=\"#f3ddb0\">\u003ccircle cx=\"180\" cy=\"296\" r=\"27\"/>\u003ccircle cx=\"380\" cy=\"296\" r=\"27\"/>\u003c/g>\u003cg fill=\"#cda76c\">\u003cpath d=\"M180 269a27 27 0 0 1 0 54 32 32 0 0 0 0-54ZM380 269a27 27 0 0 1 0 54 32 32 0 0 0 0-54Z\"/>\u003c/g>\u003ccircle cx=\"180\" cy=\"296\" r=\"9\" fill=\"#0b3324\"/>\u003ccircle cx=\"380\" cy=\"296\" r=\"9\" fill=\"#0b3324\"/>\n   \u003cpath d=\"M36 204c-14-6-6-24 12-18 34 12 48 44 96 44h272c48 0 62-32 96-44 18-6 26 12 12 18-34 16-52 60-104 60H140c-52 0-70-44-104-60Z\" fill=\"#d81e5b\"/>\n   \u003cpath d=\"M36 204c-14-6-6-24 12-18 34 12 48 44 96 44h272c48 0 62-32 96-44 18-6 26 12 12 18-2-8-10-6-18-2-28 14-46 40-88 40H142c-42 0-60-26-88-40-8-4-16-6-18 2Z\" fill=\"#0b3324\"/>\n   \u003cpath d=\"M268 230h24l-7-12 3-36h-16l3 36Z\" fill=\"#f7c6cb\"/>\n   \u003ccircle cx=\"280\" cy=\"124\" r=\"60\" fill=\"#fff\"/>\u003cpath d=\"M302 68a60 60 0 0 1-30 116 68 68 0 0 0 30-116Z\" fill=\"#d9dfe0\"/>\n   \u003cg fill=\"#cfd6d7\">\u003ccircle cx=\"252\" cy=\"100\" r=\"5\"/>\u003ccircle cx=\"274\" cy=\"92\" r=\"5\"/>\u003ccircle cx=\"246\" cy=\"122\" r=\"5\"/>\u003ccircle cx=\"268\" cy=\"115\" r=\"5\"/>\u003ccircle cx=\"290\" cy=\"108\" r=\"5\"/>\u003ccircle cx=\"256\" cy=\"145\" r=\"5\"/>\u003ccircle cx=\"279\" cy=\"138\" r=\"5\"/>\u003c/g>\n  \u003c/g>\n \u003c/svg>", "bros": "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" width=\"432\" height=\"412\" viewBox=\"50 126 216 206\">\u003cg fill=\"#0b3324\">\u003cpath d=\"M95.0 170.0C91.0 172.0 89.0 180.0 90.0 190.0L97.0 230.0L99.0 234.0L101.0 326.0L114.0 326.0L117.0 268.0L119.0 268.0L122.0 326.0L135.0 326.0L137.0 234.0L139.0 230.0L146.0 190.0C147.0 180.0 145.0 172.0 141.0 170.0L125.0 164.0L111.0 164.0ZM99.0 324.0h-4.0v6.0h17.0v-6.0ZM122.0 324.0v6.0h19.0v-6.0Z\"/>\u003ccircle cx=\"118\" cy=\"148\" r=\"13\"/>\u003cpath d=\"M113.0 158.0h10v8h-10Z\"/>\u003cpath d=\"M142.0 190.0L168.0 182.0L194.0 176.0\" fill=\"none\" stroke=\"#0b3324\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\u003cpath d=\"M91.0 192.0L84.0 240.0L90.0 262.0\" fill=\"none\" stroke=\"#0b3324\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\u003c/g>\u003cpath d=\"M104.0 142.0C106.0 130.0 130.0 130.0 132.0 142.0L145.0 143.0L132.0 146.0L104.0 145.0Z\" fill=\"#f8e750\"/>\u003cg fill=\"#a8123f\">\u003cpath d=\"M219.0 170.0C223.0 172.0 225.0 180.0 224.0 190.0L217.0 230.0L215.0 234.0L213.0 326.0L200.0 326.0L197.0 268.0L195.0 268.0L192.0 326.0L179.0 326.0L177.0 234.0L175.0 230.0L168.0 190.0C167.0 180.0 169.0 172.0 173.0 170.0L189.0 164.0L203.0 164.0ZM215.0 324.0h4.0v6.0h-17.0v-6.0ZM192.0 324.0v6.0h-19.0v-6.0Z\"/>\u003ccircle cx=\"196\" cy=\"148\" r=\"13\"/>\u003cpath d=\"M201.0 158.0h-10v8h10Z\"/>\u003cpath d=\"M172.0 190.0L150.0 183.0L128.0 178.0\" fill=\"none\" stroke=\"#a8123f\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\u003cpath d=\"M222.0 188.0L240.0 160.0L252.0 130.0\" fill=\"none\" stroke=\"#a8123f\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\u003c/g>\u003cpath d=\"M210.0 142.0C208.0 130.0 184.0 130.0 182.0 142.0L169.0 143.0L182.0 146.0L210.0 145.0Z\" fill=\"#f8e750\"/>\u003cpath d=\"M84 262L60 330\" stroke=\"#0b3324\" stroke-width=\"3\" stroke-linecap=\"round\"/>\u003c/svg>", "couple": "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" width=\"332\" height=\"392\" viewBox=\"240 136 166 196\">\u003cg fill=\"#24526b\">\u003cpath d=\"M259.0 170.0C255.0 172.0 253.0 180.0 254.0 190.0L261.0 230.0L263.0 234.0L265.0 326.0L278.0 326.0L281.0 268.0L283.0 268.0L286.0 326.0L299.0 326.0L301.0 234.0L303.0 230.0L310.0 190.0C311.0 180.0 309.0 172.0 305.0 170.0L289.0 164.0L275.0 164.0ZM263.0 324.0h-4.0v6.0h17.0v-6.0ZM286.0 324.0v6.0h19.0v-6.0Z\"/>\u003ccircle cx=\"282\" cy=\"148\" r=\"13\"/>\u003cpath d=\"M277.0 158.0h10v8h-10Z\"/>\u003cpath d=\"M305.0 192.0L318.0 222.0L330.0 206.0\" fill=\"none\" stroke=\"#24526b\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\u003cpath d=\"M259.0 192.0L255.0 240.0L259.0 262.0\" fill=\"none\" stroke=\"#24526b\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\u003c/g>\u003cpath d=\"M268.0 142.0C270.0 130.0 294.0 130.0 296.0 142.0L309.0 143.0L296.0 146.0L268.0 145.0Z\" fill=\"#f8e750\"/>\u003cg fill=\"#d81e5b\">\u003cpath d=\"M388.0 176.0C392.0 178.0 393.0 185.0 392.0 194.0L385.0 226.0L394.0 258.0L380.0 258.0L382.0 326.0L373.0 326.0L371.0 258.0L369.0 258.0L367.0 326.0L358.0 326.0L360.0 258.0L346.0 258.0L355.0 226.0L348.0 194.0C347.0 185.0 348.0 178.0 352.0 176.0L365.0 170.0L375.0 170.0ZM382.0 324.0h3.0v6.0h-14.0v-6.0ZM367.0 324.0v6.0h-14.0v-6.0Z\"/>\u003ccircle cx=\"370\" cy=\"155\" r=\"12\"/>\u003cpath d=\"M374.0 164.0h-8v8h8Z\"/>\u003cpath d=\"M379.0 147.0C390.0 148.0 394.0 162.0 391.0 178.0C387.0 170.0 384.0 162.0 379.0 158.0Z\"/>\u003cpath d=\"M352.0 194.0L344.0 222.0L334.0 206.0\" fill=\"none\" stroke=\"#d81e5b\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\u003cpath d=\"M388.0 194.0L392.0 236.0L388.0 258.0\" fill=\"none\" stroke=\"#d81e5b\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/>\u003c/g>\u003cpath d=\"M383.0 150.0C381.0 138.0 359.0 138.0 357.0 150.0L345.0 152.0L357.0 154.0Z\" fill=\"#f8e750\"/>\u003cg fill=\"none\" stroke=\"#0b3324\" stroke-width=\"2.500\">\u003cpath d=\"M326 186l4 14 6-12M331 200v8M327 208h8\"/>\u003cpath d=\"M332 186l4 12 4-12M336 198v10M332 208h8\"/>\u003c/g>\u003c/svg>", "golfer": "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" width=\"300\" height=\"432\" viewBox=\"138 136 150 216\">\u003cpath d=\"M179.0 250.0L177.0 290.0L178.0 344.0L190.0 344.0L192.0 292.0L198.0 268.0L204.0 290.0L196.0 318.0L204.0 340.0L212.0 338.0L214.0 314.0L218.0 280.0L218.0 250.0Z\" fill=\"#1f210d\"/>\u003cpath d=\"M174.0 342.0L194.0 342.0L194.0 350.0L172.0 350.0ZM202.0 336.0L213.0 334.0L217.0 344.0L204.0 346.0Z\" fill=\"#f6ead0\"/>\u003cpath d=\"M173.0 192.0L177.0 250.0L219.0 250.0L223.0 192.0L208.0 184.0L188.0 184.0Z\" fill=\"#f6ead0\"/>\u003cpath d=\"M173 192L158 172M223 192L184 150\" stroke=\"#f6ead0\" stroke-width=\"15\" stroke-linecap=\"round\"/>\u003cpath d=\"M158 170L168 145M188 154L172 144\" stroke=\"#d39a72\" stroke-width=\"9\" stroke-linecap=\"round\"/>\u003cpath d=\"M160 166L167 149M185 153L175 146\" stroke=\"#2c3a3a\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-dasharray=\"4 3\"/>\u003ccircle cx=\"214\" cy=\"200\" r=\"3\" fill=\"#2c3a3a\"/>\u003cpath d=\"M170 143L264 210\" stroke=\"#2a2a22\" stroke-width=\"3\" stroke-linecap=\"round\"/>\u003cpath d=\"M260 208l14 8-3 5-14-7Z\" fill=\"#9aa0a0\"/>\u003cpath d=\"M192 184h12v-8h-12Z\" fill=\"#d39a72\"/>\u003ccircle cx=\"198\" cy=\"166\" r=\"13\" fill=\"#3a2414\"/>\u003cpath d=\"M184 164C186 150 210 150 212 164Z\" fill=\"#c14d17\"/>\u003cpath d=\"M192 163h12l2 5h-16Z\" fill=\"#8f3208\"/>\u003c/svg>", "tv": "\u003csvg xmlns=\"http://www.w3.org/2000/svg\" width=\"168\" height=\"184\" viewBox=\"30 224 84 92\">\u003cg>\u003crect x=\"36\" y=\"244\" width=\"72\" height=\"56\" rx=\"10\" fill=\"#c14d17\"/>\u003crect x=\"44\" y=\"251\" width=\"48\" height=\"40\" rx=\"6\" fill=\"#1f210d\"/>\u003crect x=\"47\" y=\"254\" width=\"42\" height=\"34\" rx=\"4\" fill=\"#4f8a3c\"/>\u003cpath d=\"M54 254v34M61 254v34M68 254v34M75 254v34M82 254v34\" stroke=\"#f6ead0\" stroke-opacity=\".7\"/>\u003cellipse cx=\"70\" cy=\"271\" rx=\"6\" ry=\"3.6\" fill=\"#7a3f1c\"/>\u003ccircle cx=\"100\" cy=\"262\" r=\"3\" fill=\"#eab04f\"/>\u003ccircle cx=\"100\" cy=\"274\" r=\"3\" fill=\"#eab04f\"/>\u003cpath d=\"M52 244L44 228M90 244L100 230\" stroke=\"#1f210d\" stroke-width=\"2\"/>\u003c/g>\u003cpath d=\"M40 300l-4 14M104 300l4 14\" stroke=\"#1f210d\" stroke-width=\"4\"/>\u003c/svg>"};
+const $=i=>document.getElementById(i),cv=$('cv'),c=cv.getContext('2d'),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const secs=[...document.querySelectorAll('section')],N=secs.length,STOP=165,Z=STOP*(N-1)+60;
+const img={};for(const k in ART){img[k]=new Image();img[k].onload=()=>paint();img[k].src='data:image/svg+xml,'+encodeURIComponent(ART[k])}
+/* the light at each stop: sky top, sky bottom, far hills, near hills, rough, fairway, fairway stripe, cart path, tree dark, tree light, sun */
+const hex=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16));
+const PAL=[
+ ['#a9bdf0','#ffe2cc','#c3b7cf','#7f9f93','#4a9660','#97cc7c','#89c06f','#f3d3a8','#246c49','#62ab5e','#fff3d6'],
+ ['#f0809f','#ffdc8c','#d98f82','#8a8a60','#4d8a4a','#b0c65f','#a1b954','#f6cf94','#2c5c38','#8a9c45','#fff0c0'],
+ ['#8f9aa3','#f0d3b0','#b0a58c','#6f7448','#55663a','#a3b26a','#96a65f','#e8cfa2','#3f5a2c','#7a8a40','#f3a35c'],
+ ['#ffb3d0','#fff1dc','#d9b6c0','#8fae8e','#4b9a5c','#93d07c','#84c56e','#f3d9b4','#2a7049','#67b062','#ffffff'],
+ ['#1a2a5e','#c95f8c','#5a4478','#2d4560','#1f5a45','#3f8459','#38794f','#c9a98f','#0f3a33','#2b6a4c','#ffd9b0'],
+ ['#4fc3e8','#eafaf0','#58bfd2','#3aa7c4','#4fa968','#93d67f','#85ca72','#fff0cb','#1f7a4d','#5dbb5a','#fff3b0'],
+ ['#7fcdec','#f3f6e4','#9cc9b4','#5fa47c','#3f9355','#86cc72','#78c065','#ecd3a4','#1d6b43','#4fa757','#fff6cf']].map(p=>p.map(hex));
+let pal,skyB;const mix=(a,b,t)=>a.map((v,i)=>v+(b[i]-v)*t),rgb=(a,o=1)=>`rgba(${a[0]|0},${a[1]|0},${a[2]|0},${o})`;
+/* the hole itself */
+const at=k=>k*STOP+74,bump=(z,k,w)=>{const v=Math.max(0,1-Math.abs(z-at(k)-14)/w);return Math.min(1,v*2.4)};
+const X=z=>Math.sin(z/118)*26+Math.sin(z/47)*6,Y=z=>(Math.sin(z/83+1)*4.2+Math.sin(z/37)*1.1)*(1-bump(z,5,120)),FW=z=>13+Math.sin(z/61)*3,FX=z=>X(z)+Math.sin(z/70)*4;
+let sd=7;const R=()=>(sd=sd*16807%2147483647)/2147483647;
+const T=[];
+for(let z=8;z<Z+190;z+=3.4){for(const m of[-1,1]){if(R()<.62){const x=m*(FW(z)+9+R()*R()*62);const sea=bump(z,5,92)>.05;if(!(sea&&x>0))T.push({z:z+R()*3,x,k:sea?'palm':'tree',h:8+R()*8,v:R()})}}}
+const near=(z,r)=>[1,2,3,4,5].some(k=>Math.abs(at(k)-z)<r);
+for(let i=T.length;i--;)if((Math.abs(T[i].x)<27&&near(T[i].z,22))||T[i].z>Z+6&&Math.abs(T[i].x)<34)T.splice(i,1);
+const put=(z,x,k,o={})=>T.push({z,x,k,...o});
+put(at(3),6.6,'pic',{i:'drink',w:6.6});put(at(3)+5,-7,'pic',{i:'drink',w:5});for(const d of[-24,-12,14,26])put(at(3)+d,d%8?-9:9,'flag',{f:'#d81e5b',h:5});
+put(at(2)+34,0,'bay');put(at(2)+25,1.2,'pic',{i:'golfer',w:4.6});put(at(2)+6,-7.4,'pic',{i:'tv',w:5.4});
+put(at(1),-7.2,'pic',{i:'bros',w:8.4});put(at(1),7,'pic',{i:'couple',w:6.6});put(at(5)+54,-20,'light');for(const[d,x,q]of[[-30,17.5,0],[-6,16.5,1],[16,18.5,0],[40,17,1]])put(at(5)+d,x,'shade',{q});put(at(5)-14,-7.5,'flag',{f:'#d81e5b',h:5});
+put(at(4),6.6,'pic',{i:'board',w:8.4});for(let d=-52;d<62;d+=15)put(at(4)+d,0,'bulbs');
+for(const[z,x,rx,rz]of[[48,-10,4,6],[120,11,5,6],[214,-11,5,5],[300,-10,4,7],[402,11,5,5],[470,-11,4,6],[640,11,5,6],[790,-11,5,6],[Z+18,-10,4,5]])put(z-rz,x,'sand',{rx,rz,c:z});
+for(const[z,x,rx,rz]of[[96,-33,15,18],[372,34,17,22],[552,-33,15,20]])put(z-rz,x,'pond',{rx,rz,c:z});
+put(28,-4.4,'flag',{f:'#f8e750',h:4});put(Z+20,-10,'green',{rx:9,rz:11,c:Z+31});put(Z+33,-8,'flag',{f:'#d81e5b',h:8});put(Z+78,0,'club');put(Z+22,8,'chart');
+T.sort((a,b)=>b.z-a.z);
+let W,H,f,hz,cz=0,cx,cy,sx,sy,last=-1;
+const P=(x,y,z)=>{const d=Math.max(z-cz,.7);return[W/2+(x-cx-sx*d)/d*f,hz-(y-cy-sy*d)/d*f,f/d]};
+const up=p=>[p[0],p[1]-2.2];const poly=(pts,col)=>{c.beginPath();pts.forEach((p,i)=>i?c.lineTo(p[0],p[1]):c.moveTo(p[0],p[1]));c.closePath();c.fillStyle=col;c.fill()};
+const oval=(t,g,col)=>poly([...Array(30)].map((_,i)=>{const a=i/30*6.2832,w=1+.12*Math.sin(a*3+t.z),z=t.c+Math.sin(a)*t.rz*g*w;return P(X(t.c)+t.x+Math.cos(a)*t.rx*g*w,Y(z)+.03,z)}),col);
+const fog=(col,d)=>mix(col,skyB,Math.min(.82,Math.max(0,(d-30)/300)));
+const blob=(x,y,r,col)=>{c.fillStyle=col;c.beginPath();c.arc(x,y,r,0,7);c.fill()};
+const draw={
+ palm(t,b,s,d){const h=t.h*s*.95,q=(t.v-.5)*h*.3,tx=b[0]+q,ty=b[1]-h;c.strokeStyle=rgb(fog([176,128,84],d));c.lineWidth=Math.max(1.5,h*.045);c.lineCap='round';c.beginPath();c.moveTo(b[0],b[1]);c.quadraticCurveTo(b[0]+q*.1,b[1]-h*.55,tx,ty);c.stroke();
+  for(let i=0;i<8;i++){const a=-3.3+i*.52,l=h*.36,ex=tx+Math.cos(a)*l*1.1,ey=ty+Math.sin(a)*l*.55+l*.42;c.fillStyle=rgb(fog(i%2?pal[8]:pal[9],d));c.beginPath();c.moveTo(tx,ty);c.quadraticCurveTo((tx+ex)/2,ty+Math.sin(a)*l*.75-l*.16,ex,ey);c.quadraticCurveTo((tx+ex)/2,ty+Math.sin(a)*l*.45+l*.12,tx,ty);c.fill()}},
+ light(t,b,s,d){const h=17*s,w=2.1*s;for(let i=0;i<6;i++){const u=i/6,v=(i+1)/6,a=w*(1-.38*u),e=w*(1-.38*v);poly([[b[0]-a,b[1]-h*.82*u],[b[0]+a,b[1]-h*.82*u],[b[0]+e,b[1]-h*.82*v-1],[b[0]-e,b[1]-h*.82*v-1]],i%2?'#fff':'#d81e5b');poly([[b[0]+a*.35,b[1]-h*.82*u],[b[0]+a,b[1]-h*.82*u],[b[0]+e,b[1]-h*.82*v-1],[b[0]+e*.35,b[1]-h*.82*v-1]],'rgba(11,51,36,.14)')}
+  const y=b[1]-h*.82;c.fillStyle='#0b3324';c.fillRect(b[0]-w*.85,y-.3*s,w*1.7,.35*s);c.fillStyle='#f8e750';c.fillRect(b[0]-w*.45,y-1.9*s,w*.9,1.6*s);poly([[b[0]-w*.75,y-1.8*s],[b[0],y-3.3*s],[b[0]+w*.75,y-1.8*s]],'#0b3324')},
+ shade(t,b,s){const h=4*s,w=2.5*s,y=b[1]-h*.72,A=t.q?'#f8e750':'#d81e5b';c.strokeStyle='#fff';c.lineWidth=Math.max(1.5,.13*s);c.beginPath();c.moveTo(b[0],b[1]);c.lineTo(b[0],b[1]-h);c.stroke();for(let i=0;i<5;i++){const u=x=>b[0]-w+x/5*2*w;c.fillStyle=i%2?'#fff':A;c.beginPath();c.moveTo(b[0],b[1]-h*1.02);c.quadraticCurveTo(u(i)+(b[0]-u(i))*.25,b[1]-h*.98,u(i),y);c.quadraticCurveTo(u(i+.5),y+.28*s,u(i+1),y);c.quadraticCurveTo(u(i+1)+(b[0]-u(i+1))*.25,b[1]-h*.98,b[0],b[1]-h*1.02);c.fill()}
+  poly([[b[0]+.5*s,b[1]],[b[0]+3*s,b[1]],[b[0]+3.7*s,b[1]-1.1*s],[b[0]+3.4*s,b[1]-1.1*s],[b[0]+2.8*s,b[1]-.3*s],[b[0]+.5*s,b[1]-.3*s]],'#8fd6f0')},
+ chart(t,b,s,d){const w=5.2*s,h=5.4*s,x=b[0]-w,y=b[1]-h-1.5*s;c.fillStyle='#072419';c.fillRect(x+w*.3,y+h-2,.4*s,1.6*s);c.fillRect(x+w*1.6,y+h-2,.4*s,1.6*s);c.fillRect(x-.3*s,y-.3*s,w*2+.6*s,h+.6*s);c.fillStyle='#fff';c.fillRect(x,y,w*2,h);
+  const g=Math.min(1,Math.max(.12,(105-d)/60)),v=[.28,.42,.38,.6,.9];v.forEach((q,i)=>{const bh=h*.82*q*g;c.fillStyle=i===4?'#d81e5b':i%2?'#5dbb5a':'#14663f';c.fillRect(x+w*(.14+i*.36),y+h*.92-bh,w*.26,bh)});c.fillStyle='#0b3324';c.fillRect(x+w*.08,y+h*.92,w*1.84,.12*s)},
+ tree(t,b,s,d){const h=t.h*s,r=h*.36,k=t.v;c.fillStyle=rgb(fog(pal[8],d));c.fillRect(b[0]-h*.035,b[1]-h*.42,h*.07,h*.43);
+  c.beginPath();c.ellipse(b[0]+r*.7,b[1],r*1.25,r*.17,0,0,7);c.fillStyle=rgb(pal[8],.32);c.fill();
+  const D=rgb(fog(pal[8],d)),L=rgb(fog(mix(pal[8],pal[9],.55+k*.25),d)),G=rgb(fog(pal[9],d));
+  blob(b[0]-r*.5,b[1]-h*.52,r*.78,D);blob(b[0]+r*.56,b[1]-h*.5,r*.74,D);blob(b[0],b[1]-h*.7,r*.92,D);
+  blob(b[0]-r*.56,b[1]-h*.56,r*.55,L);blob(b[0]-r*.12,b[1]-h*.76,r*.66,L);blob(b[0]+r*.42,b[1]-h*.55,r*.42,L);blob(b[0]-r*.32,b[1]-h*.84,r*.34,G);blob(b[0]-r*.72,b[1]-h*.6,r*.24,G)},
+ pic(t,b,s,d){const m=img[t.i];if(!m.complete||!m.width)return;const w=t.w*s*(W<700?.8:1),h=w*m.height/m.width;c.globalAlpha=Math.min(1,Math.max(0,(d-3)/4));c.drawImage(m,b[0]-w/2,b[1]-h*.985,w,h);c.globalAlpha=1},
+ flag(t,b,s,d){const h=t.h*s;c.strokeStyle='#fff';c.lineWidth=Math.max(1.5,h*.022);c.lineCap='round';c.beginPath();c.moveTo(b[0],b[1]);c.lineTo(b[0],b[1]-h);c.stroke();
+  const w=h*.36,y=b[1]-h;c.beginPath();c.moveTo(b[0],y);c.bezierCurveTo(b[0]+w*.4,y-h*.05,b[0]+w*.6,y+h*.05,b[0]+w,y+h*.01);c.quadraticCurveTo(b[0]+w*.84,y+h*.11,b[0]+w*1.02,y+h*.21);c.bezierCurveTo(b[0]+w*.6,y+h*.26,b[0]+w*.4,y+h*.15,b[0],y+h*.21);c.fillStyle=t.f;c.fill()},
+ sand(t,b,s,d){oval(t,1.18,rgb(fog(mix(pal[4],pal[8],.35),d)));oval(t,1,rgb(fog(mix(pal[7],[255,246,220],.35),d)))},
+ pond(t,b,s,d){oval(t,1.1,rgb(fog(mix(pal[8],pal[4],.45),d)));oval(t,1,rgb(fog(mix(pal[0],[255,255,255],.12),d)));oval({...t,rx:t.rx*.5,rz:t.rz*.3,c:t.c+t.rz*.25},1,rgb(mix(pal[1],[255,255,255],.3),.5))},
+ green(t,b,s,d){oval(t,1.25,rgb(pal[6]));oval(t,1,rgb(mix(pal[5],[190,240,150],.35)))},
+ bulbs(t,b,s,d){c.globalAlpha=Math.min(1,Math.max(0,(d-13)/12));const w=9*s,h=6.4*s,x0=b[0]-w,x1=b[0]+w,y=b[1]-h;c.strokeStyle='#06141f';c.lineWidth=Math.max(1.5,.16*s);c.beginPath();c.moveTo(x0,b[1]);c.lineTo(x0,y);c.moveTo(x1,b[1]);c.lineTo(x1,y);c.stroke();c.lineWidth=Math.max(1,.05*s);c.beginPath();c.moveTo(x0,y);c.quadraticCurveTo(b[0],y+h*.42,x1,y);c.stroke();
+  for(let i=1;i<12;i++){const u=i/12,bx=x0+(x1-x0)*u,by=y+h*.42*2*u*(1-u);blob(bx,by+.2*s,.62*s,'rgba(255,214,120,.2)');blob(bx,by+.2*s,Math.max(1.5,.2*s),'#ffe9a8')}c.globalAlpha=1},
+ bay(t,b,s,d){const w=10.5*s,h=9*s,x=b[0]-w,y=b[1]-h,o=Math.min(1,Math.max(0,(d-9)/22)),p=.75*s;c.save();c.globalAlpha=o;c.beginPath();c.rect(x,y,w*2,h);c.clip();
+  const g=c.createLinearGradient(0,y,0,b[1]);g.addColorStop(0,'#f08a7d');g.addColorStop(1,'#f9d3b0');c.fillStyle=g;c.fillRect(x,y,w*2,h);blob(b[0]+w*.42,y+h*.36,h*.13,'#fff0d2');
+  c.fillStyle='#2b7a4c';c.beginPath();c.moveTo(x,y+h*.6);c.bezierCurveTo(x+w*.6,y+h*.42,x+w*1.3,y+h*.66,x+w*2,y+h*.5);c.lineTo(x+w*2,b[1]);c.lineTo(x,b[1]);c.fill();
+  c.fillStyle='#7cc46b';c.beginPath();c.moveTo(b[0]-w*.55,b[1]);c.quadraticCurveTo(b[0]-w*.1,y+h*.8,b[0]-w*.12,y+h*.6);c.lineTo(b[0]+w*.12,y+h*.6);c.quadraticCurveTo(b[0]+w*.2,y+h*.8,b[0]+w*.55,b[1]);c.fill();
+  c.restore();if(o>.05)draw.flag({h:3.6,f:'#d81e5b'},[b[0],y+h*.62],s*o);c.strokeStyle='#04211a';c.lineWidth=p;c.lineJoin='round';c.strokeRect(x,y,w*2,h+p)},
+ club(t,b,s){const w=17*s,h=5*s,x=b[0]-w,y=b[1]-h;c.fillStyle='#dfe6ea';c.fillRect(x,y,w*2,h);c.fillStyle='#b7c5cf';c.fillRect(b[0]+w*.3,y,w*.7,h);poly([[x-s,y],[x+w*.18,y-3.6*s],[b[0]+w*.82,y-3.6*s],[b[0]+w+s,y]],'#d81e5b');poly([[b[0]-4*s,y],[b[0],y-6.2*s],[b[0]+4*s,y]],'#a8123f');
+  for(let i=0;i<8;i++){const wx=x+w*(.1+i*.235);c.fillStyle='rgba(255,226,140,.28)';c.fillRect(wx-.35*s,y+.9*s,3*s,3*s);c.fillStyle='#ffe28c';c.fillRect(wx,y+1.2*s,2.3*s,2.3*s);c.fillStyle='#dfe6ea';c.fillRect(wx+1.05*s,y+1.2*s,.2*s,2.3*s)}}
+};
+/* downtown Kansas City, simplified: [left, width, height, top] in fractions of the skyline */
+const KC=[[.0,.012,.6,'py'],[.045,.012,.6,'py'],[.09,.012,.6,'py'],[.135,.012,.6,'py'],[.27,.05,.44],[.33,.045,.62],[.36,.06,.5],[.43,.055,.86,'slant'],[.475,.05,.58],[.51,.062,1,'crown'],[.57,.055,.7],[.615,.05,.52],[.655,.052,.8,'deco'],[.71,.06,.48],[.76,.05,.6],[.8,.06,.4],[.955,.022,.62,'mem']];
+function skyline(u,sea,nt){const o=1-Math.min(1,sea*1.6);if(o<=0)return;const m=W<1000,w=m?Math.min(W*.8,H*.62):Math.min(W*.38,H*.8),h=H*(m?.125:.205),x0=W*(m?.43:.23)-w/2-sx*W*.45,y=hz-H*.012,base=mix(pal[3],[38,58,98],.45);c.save();c.globalAlpha=o;
+ KC.forEach(([l,bw,bh,k],i)=>{const x=x0+l*w,q=bw*w,t=h*bh,top=y-t,col=rgb(mix(base,skyB,i%2?.34:.2));c.fillStyle=col;
+  if(k==='py'){c.fillRect(x,top,q,t);c.fillRect(x-q*.7,top+t*.05,q*2.4,t*.035);c.fillRect(x-q*.35,top-t*.05,q*1.7,t*.05);return}
+  if(k==='mem'){poly([[x,y],[x+q*.16,top],[x+q*.84,top],[x+q,y]],col);c.fillRect(x-q*.1,top-t*.03,q*1.2,t*.05);if(nt)blob(x+q/2,top-t*.07,q*.5,`rgba(255,190,110,${nt*.8})`);return}
+  if(k==='crown'){c.fillRect(x,top+t*.12,q,t);c.fillRect(x+q*.12,top+t*.06,q*.76,t*.1);poly([[x+q*.2,top+t*.07],[x+q*.5,top-t*.03],[x+q*.8,top+t*.07]],col)}
+  else if(k==='slant')poly([[x,y],[x,top+t*.1],[x+q,top],[x+q,y]],col);
+  else if(k==='deco'){c.fillRect(x,top+t*.42,q,t*.58);c.fillRect(x+q*.14,top+t*.22,q*.72,t*.4);c.fillRect(x+q*.28,top+t*.1,q*.44,t*.3);c.fillRect(x+q*.4,top-t*.03,q*.2,t*.2);c.fillStyle=nt?`rgba(255,140,90,${.35+nt*.6})`:rgb(mix(base,skyB,.6));c.fillRect(x+q*.4,top+t*.02,q*.2,t*.08)}
+  else c.fillRect(x,top,q,t);
+  const gx=q/4.4,gy=h*.052;for(let r=0;r<14;r++)for(let n=0;n<3;n++){const wy=top+t*(k==='deco'?.46:.18)+r*gy;if(wy>y-h*.1)break;const on=Math.abs(Math.sin(i*13.7+r*7.1+n*3.3)*999)%1;c.fillStyle=nt>.05?`rgba(255,226,140,${on>.35?nt*.9:.08})`:rgb(mix(base,skyB,.55),.7);c.fillRect(x+gx*(.75+n*1.15),wy,gx*.62,gy*.5)}});
+ /* the performing arts center's two shells */
+ for(const[l,r]of[[.185,.05],[.245,.05]]){const x=x0+l*w,q=r*w,t=h*.36;c.fillStyle=rgb(mix(base,skyB,.5));c.beginPath();c.moveTo(x-q*.62,y);c.bezierCurveTo(x-q*.62,y-t*.9,x-q*.1,y-t*1.1,x+q*.62,y-t);c.quadraticCurveTo(x+q*.42,y-t*.45,x+q*.62,y);c.fill();c.strokeStyle=rgb(mix(base,skyB,.25));c.lineWidth=1;for(let n=1;n<4;n++){c.beginPath();c.moveTo(x-q*.6+q*.3*n,y);c.quadraticCurveTo(x-q*.45+q*.22*n,y-t*.6,x+q*.2+q*.1*n,y-t*.98);c.stroke()}}
+ c.restore()}
+function paint(){
+ if(!W||document.body.classList.contains('own'))return;
+ const u=Math.min(N-1.001,Math.max(0,(cz-20)/STOP)),k=u|0,t=Math.min(1,Math.max(0,((u-k)-.45)/.55));pal=PAL[k].map((a,i)=>mix(a,PAL[k+1][i],t));skyB=pal[1];
+ cx=X(cz);cy=Y(cz)+3.3;sx=(X(cz+26)-X(cz))/26;sy=(Y(cz+34)-Y(cz))/34*.8;f=Math.max(H*.92,W*.5);hz=H*(W<700?.63:.6);
+ const g=c.createLinearGradient(0,0,0,hz);g.addColorStop(0,rgb(pal[0]));g.addColorStop(1,rgb(pal[1]));c.fillStyle=g;c.fillRect(0,0,W,H);
+ const S=Math.min(W,H),nt=Math.max(0,Math.min(1,(u-3.45)*2.2,(4.95-u)*3)),sea=Math.max(0,1-Math.abs(u-5.1)*1.5);const sn=Math.max(0,1-Math.abs(u-2.05)*1.6);if(sn)for(let i=0;i<140;i++){const a=(Math.abs(Math.sin(i*12.9898)*43758.5)%1+cz*.0003*(i%3+1))%1,b=(Math.abs(Math.sin(i*78.233)*12345.6)%1+cz*.004*(1+i%4))%1;c.fillStyle=`rgba(255,255,255,${sn*(.5+.4*(i%2))})`;c.beginPath();c.arc(a*W,b*H,1.6+(i%4)*.9,0,7);c.fill()}
+ if(nt)for(let i=0;i<70;i++){const a=Math.abs(Math.sin(i*91.7)*4375.5)%1,b=Math.abs(Math.sin(i*47.3)*9631.2)%1;c.fillStyle=`rgba(255,255,255,${nt*(.35+b*.5)})`;c.fillRect(a*W,b*hz*.72,2,2)}
+ const sy0=[.62,.74,.42,.36,.16,.3,.2],sunX=W*(W<700?.86+.09*nt:.88+.05*nt)-sx*W*.1,sunY=hz*(sy0[k]+(sy0[k+1]-sy0[k])*t),sr=S*(.09-.03*nt);blob(sunX,sunY,sr*1.45,rgb(pal[10],.25));blob(sunX,sunY,sr,rgb(pal[10],.92));
+ for(let i=0;i<4;i++){const q=[.03,.93,.12,.8][i]-sx*.12-cz*.00004,qy=hz*[.16,.5,.6,.1][i],r=S*(.035+.012*(i%2));c.fillStyle=rgb(mix(mix(pal[0],pal[1],.35+qy/hz*.5),[255,255,255],nt>.4?.12:.4));for(const[a,b,m]of[[-1.5,.2,.8],[-.5,-.2,1.1],[.7,0,1],[1.7,.3,.65]]){c.beginPath();c.ellipse(q*W+a*r,qy+b*r,r*m*1.25,r*m*.8,0,0,7);c.fill()}}
+ for(const[ci,am,ba,ph,pr]of[[2,.075,.055,0,.55],[3,.05,.02,2,.95]]){if(ci===3)skyline(u,sea,nt);c.fillStyle=rgb(mix(pal[ci],skyB,ci===2?.35:.12));c.beginPath();c.moveTo(0,H);for(let x=0;x<=W+20;x+=20){const v=(x/W*3.2)+sx*pr*3+ph;c.lineTo(x,hz-H*(ba*(1-.55*sea)+am*(1-sea)*(.5+.5*Math.sin(v*1.7)*Math.cos(v*.8+ph))))}c.lineTo(W+20,H);c.fill()}
+ const D=4,z1=Math.floor((cz+300)/D)*D,z0=Math.floor(cz/D)*D;let i=T.findIndex(o=>o.z<z1+D);if(i<0)i=T.length;
+ for(let z=z1;z>=z0;z-=D){const a=Math.max(z,cz+.7),b=z+D+.05;if(b<=a)continue;const d=a-cz,A=P(0,Y(a),a),B=P(0,Y(b),b),e=(z/D)&1;
+  poly([[0,A[1]+1],[W,A[1]+1],[W,B[1]-1],[0,B[1]-1]],rgb(fog(e?pal[4]:mix(pal[4],pal[8],.07),d)));
+  const strip=(o,w,col)=>poly([P(o(a)-w(a),Y(a),a),P(o(a)+w(a),Y(a),a),up(P(o(b)+w(b),Y(b),b)),up(P(o(b)-w(b),Y(b),b))],col);
+  const sh=bump(z+D/2,5,100);if(sh>0){const e1=q=>X(q)+15+(1-sh)*40+Math.sin(q/9)*1.2;strip(q=>e1(q)+110,()=>110,rgb(fog([246,226,176],d)));strip(q=>e1(q)+118.4,()=>110,rgb(fog([255,255,255],d)));strip(q=>e1(q)+119.4,()=>110,rgb(fog(e?[74,190,212]:[66,182,206],d)))}
+  if(z<Z+20){strip(FX,q=>FW(q)+2.4,rgb(fog(mix(pal[4],pal[5],.4),d)));strip(FX,FW,rgb(fog((z/D>>2)&1?pal[5]:pal[6],d)));}
+  if(z<Z+14){strip(X,()=>1.75,rgb(fog(mix(pal[7],pal[4],.3),d)));strip(X,()=>1.45,rgb(fog(pal[7],d)))}
+  for(;i<T.length&&T[i].z>=z;i++){const o=T[i],od=o.z-cz;if(od<1.5&&!o.c)continue;const p=P(X(o.z)+o.x*(W<700&&!o.c&&o.k!=='tree'&&o.k!=='palm'&&o.k!=='shade'?.62:1),Y(o.z),o.z);if(!o.c&&(p[0]<-o.h*p[2]-200||p[0]>W+(o.h||0)*p[2]+200)&&o.h&&o.k!=='flag')continue;draw[o.k](o,p,p[2],od)}
+ }
+ for(;i<T.length&&T[i].z>cz-60;i++){const o=T[i];if(o.c&&o.c+o.rz>cz+1)draw[o.k](o)}
+}
+/* one still layer of brush marks over the drawing */
+{const q=document.createElement('canvas');q.width=q.height=512;const x=q.getContext('2d');x.lineCap='round';for(let i=0;i<620;i++){const a=R()*512,b=R()*512,l=20+R()*70;x.strokeStyle=R()<.5?`rgba(255,255,255,${.03+R()*.07})`:`rgba(10,50,36,${.02+R()*.045})`;x.lineWidth=4+R()*15;for(const dx of[-512,0,512]){x.beginPath();x.moveTo(a+dx,b);x.quadraticCurveTo(a+dx+l/2,b-6+R()*12,a+dx+l,b+R()*8);x.stroke()}}$('pt').style.backgroundImage=`url(${q.toDataURL()})`}
+/* scrolling drives everything */
+const dots=$('dots');dots.innerHTML=secs.map(s=>`<a href="#${s.id}"><span>${s.dataset.n}</span></a>`).join('');
+const links=[...dots.children],st=secs.map(s=>s.firstElementChild);let tz=0,run=0,own=null,url='',busy=false;
+const max=()=>document.documentElement.scrollHeight-innerHeight,pr=()=>Math.min(1,Math.max(0,scrollY/max()));
+const read=()=>{const L=secs[0].offsetHeight,q=scrollY/L,k=Math.min(N-1,Math.max(0,Math.floor(q+.12)));
+ tz=Math.min(Z,(still?k:q)*STOP);links.forEach((a,i)=>i===k?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'));document.body.classList.toggle('dark',k===4);
+ if(!still)st.forEach((e,i)=>{const v=q-i,o=Math.min(i?Math.max(0,Math.min(1,(v+.16)/.2)):1,i<N-1?Math.max(0,Math.min(1,(.56-v)/.14)):1);e.style.opacity=o;e.style.visibility=o<.02?'hidden':'visible'});
+ if(!run)run=requestAnimationFrame(step)};
+const step=()=>{run=0;cz+=(tz-cz)*(still?1:.14);if(Math.abs(tz-cz)<.03)cz=tz;own?feed():paint();if(cz!==tz)run=requestAnimationFrame(step)};
+const feed=()=>{const p=cz/Z;if(own==='pic'){$('pic').style.transform=`scale(${1+p*.7})`}else{const v=$('own');if(v.duration&&!busy&&Math.abs(v.currentTime-p*(v.duration-.05))>.02){busy=true;v.currentTime=p*(v.duration-.05)}}};
+$('own').addEventListener('seeked',()=>{busy=false;feed()});
+const size=()=>{const r=Math.min(devicePixelRatio||1,1.6);W=innerWidth;H=cv.clientHeight;cv.width=W*r;cv.height=H*r;c.setTransform(r,0,0,r,0,0);read();paint()};
+addEventListener('scroll',read,{passive:true});addEventListener('resize',size);size();
+/* try your own footage: stays in this browser, nothing is uploaded */
+const back=m=>{own=null;busy=false;document.body.classList.remove('own');$('own').className='';$('pic').hidden=true;$('undo').hidden=true;$('file').value='';$('msg').textContent=m||'';if(url)URL.revokeObjectURL(url);url='';paint()};
+$('file').onchange=e=>{const x=e.target.files[0];if(!x)return;back();url=URL.createObjectURL(x);const go=k=>{own=k;document.body.classList.add('own');$('undo').hidden=false;$('msg').textContent='Now scroll.';setTimeout(()=>{if(own)$('msg').textContent=''},4000);feed()};
+ if(x.type.startsWith('image/')){const p=$('pic');p.onload=()=>{p.hidden=false;p.style.cssText='position:fixed;inset:0;width:100%;height:100%;object-fit:cover;transform-origin:50% 60%';go('pic')};p.onerror=()=>back("This browser can't open that photo. Try a JPG.");p.src=url}
+ else{const v=$('own');v.onloadeddata=()=>{v.className='on';go('vid')};v.onerror=()=>{if(url)back("This browser can't play that video. Send it to me in the chat and I'll convert it.")};v.src=url;v.load()}};
+$('undo').onclick=()=>back();
+}
 </script></body></html>
