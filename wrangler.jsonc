@@ -2,5 +2,12 @@
   // Tells Cloudflare to publish the files in the public folder.
   "name": "kcgolfcollective-site",
   "compatibility_date": "2026-12-01",
-  "assets": { "directory": "./public" }
+  "assets": { "directory": "./public" },
+  // The web addresses for the site. Cloudflare sets up the DNS and certificate for each.
+  "routes": [
+    { "pattern": "kcgolfcollective.com", "custom_domain": true },
+    { "pattern": "www.kcgolfcollective.com", "custom_domain": true }
+  ],
+  // Keeps the workers.dev address working as a backup.
+  "workers_dev": true
 }
