@@ -47,7 +47,7 @@ nav{display:flex}nav span{display:flex;gap:28px}nav a{text-decoration:none;paddi
 <header><div>
  <a class="logo" href="/">The KC Golf Collective<small>by Murphy Strategy</small></a>
  <button id="mb" aria-expanded="false" aria-controls="nav">Menu</button>
- <nav id="nav"><span id="nL"><a href="#leagues">Winter leagues</a><a href="#singles">Singles</a><a href="#sunday">Sunday Funday</a><a href="#outside">Friday Night Lights</a><a href="#girlypop">Girly Pop</a><a href="#hiltonhead">Hilton Head Island</a><a href="#apply">Apply</a><a href="#consulting">Consulting</a></span><span id="nH" hidden><a href="#leagues">Leagues</a><a href="#work">What I do</a><a href="#proof">The league story</a><a href="#abby">Meet Abby</a><a href="#talk">Let's talk</a></span><span id="nS" hidden><a href="#singles-how">How it works</a><a href="#singles-who">Who can play</a><a href="#singles-venue">Venue</a><a href="#singles-faq">FAQ</a><a href="#main">All leagues</a></span><span id="nF" hidden><a href="#sunday-dates">Dates</a><a href="#sunday-who">Who fits in</a><a href="#sunday-rules">House rules</a><a href="#sunday-faq">Questions</a><a href="#sunday-join">Join</a><a href="#main">All leagues</a></span></nav>
+ <nav id="nav"><span id="nL"><a href="#leagues">Winter leagues</a><a href="#singles">Singles</a><a href="#sunday">Sunday Funday</a><a href="#outside">Friday Night Lights</a><a href="#girlypop">Girly Pop</a><a href="/hilton-head">Hilton Head Island</a><a href="#apply">Apply</a><a href="#consulting">Consulting</a></span><span id="nH" hidden><a href="#leagues">Leagues</a><a href="#work">What I do</a><a href="#proof">The league story</a><a href="#abby">Meet Abby</a><a href="#talk">Let's talk</a></span><span id="nS" hidden><a href="#singles-how">How it works</a><a href="#singles-who">Who can play</a><a href="#singles-venue">Venue</a><a href="#singles-faq">FAQ</a><a href="#main">All leagues</a></span><span id="nF" hidden><a href="#sunday-dates">Dates</a><a href="#sunday-who">Who fits in</a><a href="#sunday-rules">House rules</a><a href="#sunday-faq">Questions</a><a href="#sunday-join">Join</a><a href="#main">All leagues</a></span></nav>
 </div></header>
 
 <style>
@@ -214,7 +214,7 @@ nav{display:flex}nav span{display:flex;gap:28px}nav a{text-decoration:none;paddi
  </svg>
 </div></section>
 <style>.hht{background:var(--water);display:grid;grid-template-columns:.8fr 1.2fr}.hht>div{padding:clamp(40px,6vw,96px) clamp(18px,4vw,48px);align-self:center}.hht p{margin:16px 0 24px;font-size:20px;max-width:24em}.hht img{display:block;width:100%;height:100%;min-height:280px;object-fit:cover;object-position:50% 80%}@media(max-width:760px){.hht{display:block}.hht img{height:280px}}</style>
-<section class="hht"><div><h2>Then we all go to Hilton Head Island.</h2><p>November 2027 at The Sea Pines Resort, home of Harbour Town. Golf optional.</p><a class="btn" href="#hiltonhead">See the trip</a></div><img src="img/hh-pines.jpg" width="1900" height="1183" loading="lazy" alt="Tall pines and a lagoon along a Hilton Head Island golf course"></section>
+<section class="hht"><div><h2>Then we all go to Hilton Head Island.</h2><p>November 2027 at The Sea Pines Resort, home of Harbour Town. Golf optional.</p><a class="btn" href="/hilton-head">See the trip</a></div><img src="img/hh-pines.jpg" width="1900" height="1183" loading="lazy" alt="Tall pines and a lagoon along a Hilton Head Island golf course"></section>
 <style>
 .apx{background:#fff}.apx .in{display:grid;grid-template-columns:.85fr 1.15fr;gap:clamp(28px,6vw,96px)}
 .apx select,.apx textarea,.apx input:not([type=radio]){box-shadow:inset 0 0 0 1.5px #5b7a6d}
@@ -762,7 +762,7 @@ else{const TO='murphystrategy@gmail.com',m=()=>`Hi Abby,\n\nI'm interested in Su
  $('sfy').onclick=async()=>{if(!good())return;try{await navigator.clipboard.writeText(m());$('sft').textContent=`Copied. Paste it into an email to ${TO} to finish.`}catch{$('sft').textContent=`Copying is blocked here. Email ${TO} directly.`}}}
 /* views: consulting and singles have their own hashes, everything else is the matchmaker homepage. */
 const CON=['consulting','work','proof','abby','talk'];
-const go=()=>{const h=location.hash.slice(1);if(/^singles(-|$)/.test(h))return location.replace('/singles');const v=CON.includes(h)?'vH':/^singles(-|$)/.test(h)?'vS':/^sunday(-|$)/.test(h)?'vF':h==='hiltonhead'||h==='triplist'?'vT':'vL',sw=$(v).hidden;
+const go=()=>{const h=location.hash.slice(1);if(/^singles(-|$)/.test(h))return location.replace('/singles');if(h==='hiltonhead'||h==='triplist')return location.replace('/hilton-head');const v=CON.includes(h)?'vH':/^singles(-|$)/.test(h)?'vS':/^sunday(-|$)/.test(h)?'vF':h==='hiltonhead'||h==='triplist'?'vT':'vL',sw=$(v).hidden;
  for(const x of['vH','vS','vF','vT','vL'])$(x).hidden=x!==v;$('nH').hidden=v!=='vH';$('nS').hidden=v!=='vS';$('nF').hidden=v!=='vF';$('nL').hidden=['vH','vS','vF'].includes(v);document.body.classList.toggle('sfn',v==='vF');document.body.classList.toggle('sgl',v==='vS');sgState(h);
  const t=h&&!['consulting','singles','sunday','hiltonhead','main'].includes(h)&&$(h);t?t.scrollIntoView({behavior:sw?'instant':'auto'}):scrollTo({top:0,behavior:'instant'})};
 addEventListener('hashchange',go);go();
