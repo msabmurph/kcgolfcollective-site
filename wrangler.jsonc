@@ -1,0 +1,6 @@
+{
+  // Tells Cloudflare to publish the files in the public folder.
+  "name": "kcgolfcollective-site",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./public" }
+}
