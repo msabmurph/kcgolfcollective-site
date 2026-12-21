@@ -38,7 +38,7 @@ header>div{display:flex;align-items:center;gap:28px;height:68px;padding:0 clamp(
 .logo small{display:block;font:400 14px "DM Sans",Arial,sans-serif;margin-top:3px;color:var(--water)}
 nav{display:flex}nav span{display:flex;gap:28px}nav a{text-decoration:none;padding:12px 0}nav a:hover{text-decoration:underline}
 #mb{display:none}
-@media(max-width:1080px){
+@media(max-width:1300px){
  #mb{display:block;background:none;border:1.5px solid var(--water);border-radius:4px;color:#fff;font:600 16px "DM Sans",Arial,sans-serif;min-height:44px;padding:0 16px}
  nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--ink);flex-direction:column;gap:0;padding:4px 18px 20px}
  nav.open{display:flex}nav span{flex-direction:column;gap:0}nav a{font-size:22px;font-weight:700;padding:13px 0;border-top:1px solid #ffffff2e}
@@ -530,7 +530,8 @@ body.sgl{background:var(--dkr)}
  <div><dt>Will there be an outdoor season?</dt><dd>I’m thinking about it. Tell me in the survey if you’d be in.</dd></div></dl></div></section>
 <section class="go2"><div class="in"><h2>So, are you in?</h2><p>Tell me a little about yourself and what would make this a great season for you.</p><div class="cta" data-cta=""></div></div></section>
 <section class="me"><div class="in"><figure><img src="img/hh-abby.jpg" width="534" height="737" loading="lazy" alt="Abby Murphy smiling beside her big black and white dog, Muzzie"><figcaption>Muzzie and me at the RBC Heritage. We were there as fans, not sponsors.</figcaption></figure>
- <div><h2>Hi, I’m Abby.</h2><p>I’ve spent 18+ years in business strategy, analytics and operations. I’m based in Kansas City, and I’m happiest when a league feels like a social club worth joining.</p><p>I read every survey myself, and I build every foursome on purpose.</p><p class="by">Organized by The KC Golf Collective by Murphy Strategy<br>Hosted at Crossroads Golf KC</p></div></div>
+ <div><h2>Hi, I’m Abby.</h2><p>I’ve spent 18+ years in business strategy, analytics and operations. I’m based in Kansas City, and I’m happiest when a league feels like a social club worth joining.</p><p>I read every survey myself, and I build every foursome on purpose.</p><p class="by">Organized by The KC Golf Collective by Murphy Strategy<br>Hosted at Crossroads Golf KC</p></div></div></section>
+</div></div>
 <div id="vF" hidden>
 <style>
 /* Sunday Funday: the league is a record. Olive leads, burnt orange supports, walnut and butterscotch for warmth. */
@@ -646,7 +647,7 @@ body.sfn{background:var(--dk)}
 .pines{display:block;width:100%;height:clamp(260px,46vw,620px);object-fit:cover;object-position:50% 78%}
 .plan .g{display:grid;grid-template-columns:1.35fr .85fr;gap:clamp(32px,6vw,96px);margin-top:clamp(28px,4vw,48px)}
 .plan ul{margin:0;padding:0;list-style:none}.plan li{padding:18px 0;border-top:3px solid var(--turf)}.plan li b{display:block;font-size:20px}
-.plan .no{background:var(--pk);padding:clamp(22px,2.6vw,34px);align-self:start}.plan .no li{border-top:2px solid var(--ink);padding:13px 0;font-weight:650}.plan .no h3{margin-bottom:14px}.plan .no p{margin-top:14px}
+.plan .no{background:#e6dcc4;padding:clamp(22px,2.6vw,34px);align-self:start}.plan .no li{border-top:2px solid var(--ink);padding:13px 0;font-weight:650}.plan .no h3{margin-bottom:14px}.plan .no p{margin-top:14px}
 @media(max-width:820px){.plan .g{grid-template-columns:1fr}}
 .sun{background:var(--ink);color:#fff}.sun .in{display:grid;grid-template-columns:.62fr 1fr;gap:clamp(28px,7vw,110px);align-items:center}.sun p{margin-top:20px;font-size:19px;max-width:30em}
 .sun .v{position:relative}.sun .v button{position:absolute;left:12px;bottom:12px;min-height:44px;padding:0 16px;border:0;border-radius:4px;background:#fff;color:var(--ink);font:700 15px "DM Sans",Arial,sans-serif;cursor:pointer}
@@ -654,6 +655,7 @@ body.sfn{background:var(--dk)}
 .isl{background:var(--water)}.isl .in{display:grid;grid-template-columns:1.3fr .7fr;gap:clamp(28px,6vw,96px);align-items:center}.isl p{margin-top:18px;font-size:19px;max-width:32em}.isl figure{margin:0}.isl figcaption{margin-top:10px;font-size:15px}
 @media(max-width:760px){.isl .in{grid-template-columns:1fr}.isl figure{max-width:380px}}
 #tst{min-height:1.6em;color:var(--yel);font-weight:600}
+#vT .btn{background:var(--turf)}#vT .btn:hover{background:var(--ink)}#vT .tk .btn{background:var(--water);color:var(--ink)}#vT .tk .btn:hover{background:#fff}#vT .tk .btn.alt{background:none;color:#fff;box-shadow:inset 0 0 0 2px #fff}
 </style>
 <section class="hh"><div class="a"><div><h1>The league trip, minus the group text.</h1><p>November 2027. I'm putting together a Hilton Head Island golf trip with a Kansas City crew. You pack. I'll handle the rest.</p><a class="btn" href="#triplist">Put me on the trip list</a></div></div></section>
 <section class="how2"><div class="in"><div><h2>How much golf do you want?</h2><div class="ch" id="q3" role="group" aria-label="How much golf do you want?"></div><div id="rd" aria-live="polite"></div></div><img src="img/hh-wine.jpg" width="1000" height="1200" loading="lazy" alt="A glass of red wine on a brick wall beside a sunny fairway"></div></section>
@@ -787,7 +789,7 @@ const draw=mv=>{for(const[id,arr,v]of[['q1',W,who],['q2',PL,where]])[...$(id).ch
 $('hm').innerHTML=W.map(w=>`<option>${w[1]}</option>`).join('');
 for(const[id,arr]of[['q1',W],['q2',PL]]){$(id).innerHTML=arr.map(a=>`<button type="button">${a[1]}</button>`).join('');[...$(id).children].forEach((b,i)=>b.onclick=()=>{if(id==='q1'){who=arr[i][0];draw(2)}else{where=arr[i][0];draw(0)}al()})}
 /* Hilton Head Island */
-const G=[['None, thanks','You are here for the beach','Pool, beach, dinner, repeat. Nobody will hand you a club.'],['One round','You want to say you did it','One relaxed round with no pressure. A great pick if you are new to golf.'],['Two rounds','You want both','Golf in the morning, vacation by lunch.'],['All of it','Bring the good clubs','You want the premium courses and every tee time I can find.']];
+const G=[['None, thanks','You are here for the beach','Pool, beach, dinner, repeat. Nobody will hand you a club.'],['One round','You want to say you did it','One relaxed round with no pressure. A great pick if you are new to golf.'],['Two rounds','You want both','Golf in the morning, vacation by lunch.'],['Three rounds','Now it’s a golf trip','Golf most days, with enough downtime to actually enjoy the island.'],['All of it','Bring the good clubs','You want the premium courses and every tee time I can find.']];
 $('q3').innerHTML=G.map(g=>`<button type="button">${g[0]}</button>`).join('');$('tg').innerHTML=G.map(g=>`<option>${g[0]}</option>`).join('');
 const gp=i=>{[...$('q3').children].forEach((b,j)=>b.setAttribute('aria-pressed',i===j));$('rd').innerHTML=`<h3>${G[i][1]}</h3><p>${G[i][2]}</p>`;$('tg').value=G[i][0]};
 [...$('q3').children].forEach((b,i)=>b.onclick=()=>gp(i));gp(2);
