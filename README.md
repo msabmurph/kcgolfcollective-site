@@ -1,2 +1,21 @@
 # kcgolfcollective-site
 Website for golf consulting 
+# KC Golf Collective
+
+The website for kcgolfcollective.com, home of The Golf Collective by Murphy Strategy.
+
+First page up: Singles Golf Social, an indoor golf league at Crossroads Golf KC, Winter 2027.
+
+Find a wingman. Find a date. Maybe a business link. Make it what you want.
+Only requirement: you're single and you know golf.
+
+## How this site works
+
+- The website files live in the `public` folder.
+- Cloudflare publishes the site from the `main` branch.
+- Any change to `main` updates the live site.
+
+## Contact
+
+Abby Murphy
+murphystrategy@gmail.com
