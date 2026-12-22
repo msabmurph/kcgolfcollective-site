@@ -99,6 +99,23 @@ header .btn{white-space:nowrap;flex:none;min-height:44px;padding:0 18px;font-siz
 <div id="st" role="group" aria-label="Choose a house"></div></section>
 <section class="hd"><div class="in"><div aria-live="polite" id="h1x"></div><div id="h2x"></div><p class="pl"><a class="btn" href="/hilton-head-homes">Want a peek inside?</a></p></div></section>
 <style>
+.tg{background:#24606a;color:#fff}.tg .in{display:grid;grid-template-columns:.72fr 1.28fr;gap:clamp(30px,6vw,96px);align-items:center}
+.tg .v{position:relative}.tg video{height:auto;aspect-ratio:9/15;object-fit:cover;border-radius:4px;background:#e9b58d}
+.tg .v button{position:absolute;left:12px;bottom:12px;min-height:44px;padding:0 16px;border:0;border-radius:4px;background:#fff;color:var(--ink);font:700 15px "DM Sans",Arial,sans-serif;cursor:pointer}
+.tg .l{margin-top:18px;max-width:34em}.tg dl{margin-top:26px}.tg dl div{display:grid;grid-template-columns:.8fr 1.2fr;gap:2px 28px;padding:14px 0;border-top:1px solid #ffffff40}
+.tg dt{font-weight:700;color:var(--glow)}
+@media(max-width:820px){.tg .in{grid-template-columns:1fr}.tg .v{order:2;max-width:440px}}@media(max-width:520px){.tg dl div{grid-template-columns:1fr}}
+</style>
+<section class="tg" id="together"><div class="in"><div class="v"><video id="vd" muted loop playsinline preload="none" poster="/img/hh-new.jpg" src="/img/hh-new.mp4" width="720" height="1280" aria-label="Following a golf cart down the path at sunset, past bright green fairways, bunkers and palms"></video><button id="vb" type="button">Play</button></div>
+<div><h2>Island life gets you here. The people make it a trip.</h2><p class="l">You may know three people when you land. Good luck leaving without twelve new friends. Here’s what I’m working on:</p><dl>
+<div><dt>Welcome to the island</dt><dd>A cocktail hour, so you know some names before breakfast.</dd></div>
+<div><dt>The Kansas City Takeover</dt><dd>The big one. Every house, every kind of golfer, one party.</dd></div>
+<div><dt>Poolside socials</dt><dd>Show up, float around, leave when you feel like it.</dd></div>
+<div><dt>Foodie nights</dt><dd>Small dinners, picked by people who eat there.</dd></div>
+<div><dt>Golf meetups</dt><dd>Meet your group before the first tee, not on it.</dd></div>
+<div><dt>Nothing at all</dt><dd>Whole afternoons with no plan. This is not a cruise ship, and I will not be herding you onto a bus.</dd></div>
+<div><dt>One last hurrah</dt><dd>Everybody back together before we go home.</dd></div></dl></div></div></section>
+<style>
 .who{background:var(--peach)}.who .o{margin-top:18px;max-width:34em;font-size:clamp(18px,1.6vw,21px)}.who ul{margin-top:clamp(28px,4vw,52px)}
 .who li{display:grid;grid-template-columns:1fr 1.15fr;gap:6px clamp(20px,4vw,60px);align-items:baseline;padding:20px 0;border-top:2px solid var(--ink)}
 .who li b{font:400 clamp(29px,3.5vw,50px)/1.06 Caprasimo,"Archivo Black",Georgia,serif;text-wrap:balance}.who li span{font-size:clamp(18px,1.7vw,23px);line-height:1.45}
@@ -113,23 +130,6 @@ header .btn{white-space:nowrap;flex:none;min-height:44px;padding:0 18px;font-siz
 <li><b>Mostly Millennials</b><span>The fun kind. We’ll stay out late, then talk about our backs at breakfast.</span></li>
 <li><b>A few from the other generations</b><span>The less superior ones. We let them in because we’re generous.</span></li></ul>
 <div class="cap"><div><h3>There’s a cap on this crew.</h3><p>The rates I’m offering only stretch so far. When the spots are gone, so are the rates.</p></div><a class="btn" href="#list">Put me on the list</a></div></div></section>
-<style>
-.tg{background:var(--deep);color:#fff}.tg .in{display:grid;grid-template-columns:.72fr 1.28fr;gap:clamp(30px,6vw,96px);align-items:center}
-.tg .v{position:relative}.tg video{height:auto;aspect-ratio:9/15;object-fit:cover;border-radius:4px;background:#e9b58d}
-.tg .v button{position:absolute;left:12px;bottom:12px;min-height:44px;padding:0 16px;border:0;border-radius:4px;background:#fff;color:var(--ink);font:700 15px "DM Sans",Arial,sans-serif;cursor:pointer}
-.tg .l{margin-top:18px;max-width:34em}.tg dl{margin-top:26px}.tg dl div{display:grid;grid-template-columns:.8fr 1.2fr;gap:2px 28px;padding:14px 0;border-top:1px solid #ffffff40}
-.tg dt{font-weight:700;color:var(--glow)}
-@media(max-width:820px){.tg .in{grid-template-columns:1fr}.tg .v{order:2;max-width:440px}}@media(max-width:520px){.tg dl div{grid-template-columns:1fr}}
-</style>
-<section class="tg" id="together"><div class="in"><div class="v"><video id="vd" muted loop playsinline preload="none" poster="/img/hh-new.jpg" src="/img/hh-new.mp4" width="720" height="1280" aria-label="Following a golf cart down the path at sunset, past bright green fairways, bunkers and palms"></video><button id="vb" type="button">Play</button></div>
-<div><h2>Golf gets you here. The people make it a trip.</h2><p class="l">You may know three people when you land. Good luck leaving without twelve new friends. Here’s what I’m working on:</p><dl>
-<div><dt>Welcome to the island</dt><dd>A cocktail hour, so you know some names before breakfast.</dd></div>
-<div><dt>The Kansas City Takeover</dt><dd>The big one. Every house, every kind of golfer, one party.</dd></div>
-<div><dt>Poolside socials</dt><dd>Show up, float around, leave when you feel like it.</dd></div>
-<div><dt>Foodie nights</dt><dd>Small dinners, picked by people who eat there.</dd></div>
-<div><dt>Golf meetups</dt><dd>Meet your group before the first tee, not on it.</dd></div>
-<div><dt>Nothing at all</dt><dd>Whole afternoons with no plan. This is not a cruise ship, and I will not be herding you onto a bus.</dd></div>
-<div><dt>One last hurrah</dt><dd>Everybody back together before we go home.</dd></div></dl></div></div></section>
 <style>
 .pp{background:var(--sand)}.pp .in{display:grid;grid-template-columns:1.25fr .75fr;gap:clamp(30px,6vw,96px);align-items:center}
 .pp p{margin-top:20px;max-width:34em}.pp .pg{margin-top:32px;padding:24px 26px 26px;background:var(--flag);color:#fff;border-radius:4px;max-width:620px}.pp .pg p{margin-top:8px;font-size:clamp(19px,1.6vw,22px);font-weight:600;line-height:1.4}.pp img{height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
