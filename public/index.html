@@ -25,6 +25,8 @@ section{height:120vh}
 h1{font-size:clamp(42px,6vw,88px);max-width:12em}h2{font-size:clamp(42px,6vw,84px)}
 .st p{margin-top:14px;max-width:31em;font-size:clamp(18px,1.55vw,22px);line-height:1.42}
 .st .w{font-weight:700;margin:0 0 6px;font-size:17px}
+.when{margin-top:16px;padding:6px 14px;border-radius:4px;background:#ffffffd9;color:var(--ink);font-weight:800;font-size:16px}
+body.dark .when{background:#0b3324d9;color:#fff}
 .btn{display:inline-flex;align-items:center;min-height:50px;margin-top:20px;padding:0 24px;border-radius:4px;background:var(--flag);color:#fff;font-weight:700;text-decoration:none}
 .btn:hover{background:#a8123f}
 .n,body.dark header,body.own section,body.own header{color:#fff}
@@ -48,11 +50,11 @@ h1{font-size:clamp(42px,6vw,88px);max-width:12em}h2{font-size:clamp(42px,6vw,84p
 <div id="pt"></div><header><a class="logo" href="#tee">The KC Golf Collective</a></header>
 <main>
 <section id="tee" data-n="First tee"><div class="st"><h1>Your people are out here somewhere.</h1><p>Four leagues, one beach trip, one very organized matchmaker. Scroll and I'll walk you there.</p></div></section>
-<section id="singles" data-n="Singles League"><div class="st"><h2>Singles League</h2><p>Meet a new wingman for tournament season.<br>Meet someone worth asking on a date.<br>Icebreakers come preloaded: what’s your favorite Kansas City course?</p><a class="btn" href="/singles">Meet the Singles League</a></div></section>
-<section id="sunday" data-n="Sunday Funday"><div class="st"><h2>Sunday Funday</h2><p>Football’s over. Your Sundays don’t have to be. Cocktails, friends and four Sundays of golf, so you roll into spring warmed up and ready to rock ’n’ roll.</p><a class="btn" href="/club#sunday">Save me a spot</a></div></section>
+<section id="singles" data-n="Singles League"><div class="st"><h2>Singles League</h2><p>Meet a new wingman for tournament season.<br>Meet someone worth asking on a date.<br>Icebreakers come preloaded: what’s your favorite Kansas City course?</p><p class="when">Wednesdays for 5 weeks, starting Feb 17</p><a class="btn" href="/singles">Meet the Singles League</a></div></section>
+<section id="sunday" data-n="Sunday Funday"><div class="st"><h2>Sunday Funday</h2><p>Football’s over. Your Sundays don’t have to be. Cocktails, friends and four Sundays of golf, so you roll into spring warmed up and ready to rock ’n’ roll.</p><p class="when">Sundays for 4 weeks, starting Feb 21</p><a class="btn" href="/club#sunday">Save me a spot</a></div></section>
 <section id="girlypop" data-n="Girly Pop"><div class="st"><h2>Girly Pop Golf</h2><p>Why wait for golf weather? The golf keeps going at yoga, wineries and simulators all over the city. Meet your new best friends before it warms up.</p><a class="btn" href="https://girlypopgolf.com">Meet the girls</a></div></section>
-<section id="friday" data-n="Friday Night Lights" class="n"><div class="st"><h2>Friday Night Lights</h2><p>Skaters, misfits and anyone who assumed golf wasn't for them. With Mulligan's Country Club, which is not a country club.</p><a class="btn" href="/club#apply">Get on the list</a></div></section>
-<section id="hiltonhead" data-n="Hilton Head Island"><div class="st"><h2>Take the league to Hilton Head Island.</h2><p>November 2027 at The Sea Pines Resort, home of Harbour Town. Golf if you want it, beach if you don’t. I plan it, you pack.<br><b>League members get first dibs.</b></p><a class="btn" href="/hilton-head">See the trip</a></div></section>
+<section id="friday" data-n="Friday Night Lights" class="n"><div class="st"><h2>Friday Night Lights</h2><p>Skaters, misfits and anyone who assumed golf wasn't for them. With Mulligan's Country Club, which is not a country club.</p><p class="when">Starts early April</p><a class="btn" href="/club#apply">Get on the list</a></div></section>
+<section id="hiltonhead" data-n="Hilton Head Island"><div class="st"><h2>Take the league to Hilton Head Island.</h2><p>At The Sea Pines Resort, home of Harbour Town. Golf if you want it, beach if you don’t. I plan it, you pack.<br><b>League members get first dibs.</b></p><p class="when">November 2027</p><a class="btn" href="/hilton-head">See the trip</a></div></section>
 <section id="hire" data-n="Hire me"><div class="st"><h2>Run a course? Hire me.</h2><p>I'm Abby. I bring 18+ years of strategy, analytics and operations to golf. Give me the headache everyone has learned to live with.</p><a class="btn" href="/club#consulting">See how I work</a></div></section>
 </main>
 <nav id="dots" aria-label="Stops on the course"></nav>
