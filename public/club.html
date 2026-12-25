@@ -577,6 +577,9 @@ body.sfn{background:var(--dk)}
 .f7 dt{font-weight:700;font-size:21px;line-height:1.3;color:var(--bs)}.f7 dd{max-width:38em}
 .f8{background:var(--or);color:#fff}.f8 .in{display:grid;grid-template-columns:.9fr 1.1fr;gap:clamp(28px,6vw,96px)}
 #vF .f8 h2{font-size:clamp(42px,5.6vw,80px)}.f8 .in>div>p{margin-top:20px;max-width:28em}.f8 .btn.alt{background:none!important;color:#fff!important;box-shadow:inset 0 0 0 2px #fff}
+.fb{background:var(--dk);color:var(--cr);padding:clamp(20px,2.4vw,32px);margin-bottom:28px;border-radius:6px}#vF .fb h3{font-size:clamp(25px,2.3vw,33px);color:var(--bs)}.fb p{margin-top:8px}
+.fb ul{list-style:none;margin:20px 0 0;padding:0;display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:8px;max-width:400px}.fb li{aspect-ratio:1;border-radius:50%;box-shadow:inset 0 0 0 2px #eab04f8c}.fb li.on{background:var(--bs);box-shadow:none}
+.fb .v{margin-top:18px;padding-top:16px;border-top:1px solid #eab04f66}.fb a{color:var(--bs);font-weight:700}
 #sft{min-height:1.6em;font-weight:600}
 .f9{background:var(--wh);color:var(--dk)}.f9 .in{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:clamp(28px,6vw,96px);align-items:center}
 .f9 figure{margin:0}.f9 img{display:block;width:100%;height:auto;border-radius:170px 170px 0 0}.f9 figcaption{font-size:15px;margin-top:10px}.f9 p{margin-top:18px;max-width:36em}
@@ -620,15 +623,17 @@ body.sfn{background:var(--dk)}
  <div><dt>Can I come by myself?</dt><dd>Please do. Meeting people is the whole point, and golf gives you something to do with your hands.</dd></div>
  <div><dt>What if I’m competitive?</dt><dd>Great, bring it. Just don’t stomp around the bay because you missed a four-foot putt.</dd></div>
  <div><dt>What’s the cannabis situation?</dt><dd>It’s part of the culture here, and it’s always optional. Venue rules and Missouri law decide what’s allowed on site. I’ll spell that out, along with any age requirement, before you register.</dd></div>
- <div><dt>What time do we play?</dt><dd>I’m still setting tee times. You’ll have them before you pay for anything.</dd></div>
+ <div><dt>What time do we play?</dt><dd>I’m still setting tee times. I’ll email them to you as soon as they’re set.</dd></div>
  <div><dt>Is this like Friday Night Lights?</dt><dd>It’s the indoor winter cousin. Same laid-back crowd energy, fewer mosquitoes. <a href="#outside">See Friday Night Lights</a>.</dd></div>
  <div><dt>Where is it?</dt><dd>Crossroads Golf KC, 1656 Washington St, Suite 100, Kansas City, MO 64108. <a href="https://www.crossroadsgolfkc.com/contact">Directions and parking</a>.</dd></div></dl></div></section>
-<section class="f8" id="sunday-join"><div class="in"><div><h2>So, what are you doing Sunday?</h2><p>Come for the golf. Stay because winter in Kansas City is emotionally aggressive.</p><p>Spots are limited. Tell me you’re interested and I’ll email you the details and how to register. This doesn’t charge you or lock in a spot yet.</p></div>
+<section class="f8" id="sunday-join"><div class="in"><div><h2>So, what are you doing Sunday?</h2><p>Come for the golf. Stay because winter in Kansas City is emotionally aggressive.</p><p>I’m capping it at 20 people. Tell me you want in and I’ll email you the details. The form itself doesn’t charge you.</p></div>
+ <div><div class="fb"><h3>Starts the Sunday after the Super Bowl</h3><p id="sfi"></p><ul id="sfo" role="img"></ul><p id="sfu"></p><p class="v">Venmo: <a href="https://venmo.com/u/msabmurph">@msabmurph</a><br><b>Paying locks in your spot.</b> Fill out the form too, so I know who you are.</p></div>
  <div id="sfr"><form id="sf" novalidate><label for="sfn1">Name<input id="sfn1" autocomplete="name"></label><label for="sfe">Email<input id="sfe" type="email" autocomplete="email"></label>
+ <label for="sfk">What are you after?<select id="sfk"><option>A spot</option><option>The waitlist</option></select></label>
  <label for="sfh">How’s your golf?<select id="sfh"><option>I love golf but I cuss a lot</option><option>I get around the course</option><option>Pretty solid</option><option>Annoyingly good, but nice about it</option></select></label>
  <label for="sfw">Who’s coming with you?<select id="sfw"><option>Just me</option><option>Me and a friend</option><option>Me and my partner</option><option>A whole foursome</option></select></label>
  <label for="sfm">Anything I should know?<textarea id="sfm" placeholder="I will be talking to my ball."></textarea></label>
- <div class="go"><a class="btn" id="sfz" href="mailto:murphystrategy@gmail.com">Email it to Abby</a><button class="btn alt" id="sfy" type="button">Copy it instead</button></div><p id="sft" role="status"></p></form></div></div></section>
+ <div class="go"><a class="btn" id="sfz" href="mailto:murphystrategy@gmail.com">Email it to Abby</a><button class="btn alt" id="sfy" type="button">Copy it instead</button></div><p id="sft" role="status"></p></form></div></div></div></section>
 <section class="f9"><div class="in"><figure><img src="img/hh-abby.jpg" width="534" height="737" loading="lazy" alt="Abby Murphy smiling beside her big black and white dog, Muzzie"><figcaption>Muzzie and me at the RBC Heritage. We were there as fans, not sponsors.</figcaption></figure>
  <div><h2>We’re not trying to grow better golfers. We’re trying to grow a better golf community.</h2><p>Hi, I’m Abby. I’ve spent 18+ years in business strategy, analytics and operations, and I love golf. I also know exactly why a lot of people walk into a golf club and want to walk right back out.</p><p>So I’m running the league I’d want to spend my Sundays at.</p><p>Presented by The KC Golf Collective by Murphy Strategy<br>Hosted at Crossroads Golf KC</p></div></div></section>
 </div>
@@ -737,12 +742,15 @@ const sgDraw=()=>{document.querySelectorAll('[data-m]').forEach((g,i)=>{g.style.
 $('sgs').onclick=()=>{wk=(wk+1)%3;sgDraw()};sgDraw();
 /* SUNDAY FUNDAY: everything Abby may need to change is in this block.
    register: paste the registration link here and it replaces the interest form. */
-const SF={register:'',price:'$150',facts:'Starts February 21, 2027. $150 for all four. Co-ed, limited spots. Love golf, good at it or not.',
+const SF={register:'',price:'$125',spots:20,filled:5,facts:'Starts February 21, 2027. $125 for all four. Co-ed, 20 spots max. Love golf, good at it or not.',
  tracks:[['February 21','Now what?','The first Sunday without football. You could sit on the couch contemplating Monday. Or you could be here.'],
  ['February 28','Oh, it’s you again','You know people’s names now. You also know who talks to their ball.'],
  ['March 7','Somebody gets competitive','It happens to the best of us. We’ll love them through it.'],
  ['March 14','Wait, that’s it?','Daylight saving steals an hour of your sleep. Show up anyway. You’ve got people here now.']]};
 $('sff').textContent=SF.facts;$('sfp').textContent=SF.price;
+$('sfi').textContent=`${SF.tracks[0][0]}, for ${SF.tracks.length} weeks. ${SF.price} per person.`;
+$('sfo').innerHTML=Array.from({length:SF.spots},(_,i)=>`<li${i<SF.filled?' class="on"':''}></li>`).join('');$('sfo').setAttribute('aria-label',`${SF.filled} of ${SF.spots} spots filled`);
+$('sfu').textContent=`${Math.round(SF.filled/SF.spots*100)}% full. Max of ${SF.spots} spots, and I’m taking a waitlist too.`;
 {const R=[372,320,268,216],cx=430,cy=470,px=812,py=112,L=520,d=Math.hypot(px-cx,py-cy),base=Math.atan2(cy-py,cx-px);
  let g='';for(let r=186;r<404;r+=6.5)if(!R.some((x,i)=>i&&Math.abs(r-(x+26))<5))g+=`<circle cx="430" cy="470" r="${r}" stroke-width="1.200" opacity="${(.35+.3*Math.abs(Math.sin(r))).toFixed(2)}"/>`;
  $('sfg').innerHTML=g+R.map((r,i)=>`<circle data-g="${i}" cx="430" cy="470" r="${r}" stroke="#eab04f" stroke-width="2.500"/>`).join('');
@@ -755,7 +763,7 @@ $('sff').textContent=SF.facts;$('sfp').textContent=SF.price;
   if(!still&&$('sfd').animate){$('sfd').animate([{transform:`rotate(${turn}deg)`},{transform:`rotate(${turn+360}deg)`}],{duration:5200,easing:'cubic-bezier(.2,.4,.2,1)'})}};
  $('sfb').style.transition='transform .8s cubic-bezier(.35,.05,.25,1)';bs.forEach((b,i)=>b.onclick=()=>play(i));play(0)}
 if(SF.register)$('sfr').innerHTML=`<a class="btn" href="${SF.register}">Register for Sunday Funday</a>`;
-else{const TO='murphystrategy@gmail.com',m=()=>`Hi Abby,\n\nI'm interested in Sunday Funday.\n\nName: ${$('sfn1').value.trim()}\nEmail: ${$('sfe').value.trim()}\nMy golf: ${$('sfh').value}\nComing with me: ${$('sfw').value}\n\nAnything else: ${$('sfm').value.trim()}`;
+else{const TO='murphystrategy@gmail.com',m=()=>`Hi Abby,\n\nI'm interested in Sunday Funday.\n\nI want: ${$('sfk').value}\nName: ${$('sfn1').value.trim()}\nEmail: ${$('sfe').value.trim()}\nMy golf: ${$('sfh').value}\nComing with me: ${$('sfw').value}\n\nAnything else: ${$('sfm').value.trim()}`;
  const good=()=>{const x=!$('sfn1').value.trim()?['sfn1','Add your name first.']:!/^\S+@\S+\.\S+$/.test($('sfe').value.trim())?['sfe','Add a working email so I can write back.']:0;if(x){$('sft').textContent=x[1];$(x[0]).focus()}return !x};
  $('sf').addEventListener('submit',e=>e.preventDefault());
  $('sfz').addEventListener('click',e=>{if(!good())return e.preventDefault();$('sfz').href=`mailto:${TO}?subject=${encodeURIComponent('Sunday Funday: '+$('sfn1').value.trim())}&body=${encodeURIComponent(m())}`;$('sft').textContent=`Hit send in your email app to finish. If it didn't open, copy this and send it to ${TO}.`});
